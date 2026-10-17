@@ -28,8 +28,12 @@ PATTERN = re.compile(r"PPLOAD,([\w.-]+),([\w-]+),([01]),(\d+);")
 SUMMARY = re.compile(r"PPLOADSUMMARY,([\w.-]+),(\d+),(\d+),(\d+),(\d+),(\d+);")
 
 
-def records(text, label):
+def records(text, label, require_closed=False):
     text = text.replace("\r", "").replace("\n", "")
+    if require_closed:
+        closed = re.findall(r"PPLOADCLOSED,([\w.-]+),(-?\d+);", text)
+        if closed != [(label, "0")]:
+            raise AssertionError("Native loader log did not close successfully")
     rows, summary = PATTERN.findall(text), SUMMARY.findall(text)
     if [r[1] for r in rows] != list(CASES) or len(summary) != 1:
         raise AssertionError("Native loader cases missing, duplicated, or reordered")
@@ -55,7 +59,7 @@ def check(out, label, repeats):
             (out / "logs" / f"{label}.{iteration}.{stream}.log").read_text()
             for stream in ("stdout", "stderr")
         )
-        if fat != records(debug, label):
+        if fat != records(debug, label, require_closed=True):
             raise AssertionError("FAT and debug loader records differ")
         if baseline is not None and fat != baseline:
             raise AssertionError("Native loader repetitions differ")

@@ -10,6 +10,7 @@ BUILD_PROFILE="$LABEL" OUT="$first" "$ROOT/tools/repro/build_v06_blocksds.sh"
 BUILD_PROFILE="$LABEL" OUT="$second" "$ROOT/tools/repro/build_v06_blocksds.sh"
 cmp "$first/pocketphysics-v0.6-blocksds.nds" "$second/pocketphysics-v0.6-blocksds.nds"
 cmp "$first/pocketphysics-v0.6-blocksds.elf" "$second/pocketphysics-v0.6-blocksds.elf"
+MELONDS_FAT_DURATION="${MELONDS_NATIVE_LOAD_DURATION:-90}" \
 LABEL="$LABEL" REPEATS="$REPEATS" CONTROL_ROM="$first/pocketphysics-v0.6-blocksds.nds" OUT="$OUT" \
     "$ROOT/tools/repro/test_runtime_fat.sh"
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/check_world_load_native.py" \

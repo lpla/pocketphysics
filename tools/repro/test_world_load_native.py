@@ -13,6 +13,14 @@ def fixture():
 
 
 class NativeLoadTests(unittest.TestCase):
+    def test_requires_successful_close(self):
+        data = "".join(fixture())
+        for ending in ("", "PPLOADCLOSED,specimen,-1;", "PPLOADCLOSED,other,0;"):
+            with self.subTest(ending=ending):
+                with self.assertRaises(AssertionError):
+                    records(data + ending, "specimen", require_closed=True)
+        records(data + "PPLOADCLOSED,specimen,0;", "specimen", require_closed=True)
+
     def test_wrapped_complete(self):
         data = "".join(fixture())
         wrapped = "\n".join(data[i : i + 19] for i in range(0, len(data), 19))

@@ -302,6 +302,13 @@ void ppRuntimePoll()
     if(output && fflush(output)!=0) writeFailed=true;
     scalar("log_write_error",writeFailed,!writeFailed);
     scalar("runtime_complete",1,script.valid && !overflow && !writeFailed && !mathFailures && !lengthFailures && !loadFailures);
-    if(output) { fclose(output); output=0; }
+    if(output) {
+        int closeStatus=fclose(output); output=0;
+#ifdef PP_RUNTIME_WORLD_LOAD_VALIDATION
+        char line[96];
+        snprintf(line,sizeof(line),"PPLOADCLOSED,%s,%d;",PP_RUNTIME_LABEL,closeStatus);
+        nocashMessage(line);
+#endif
+    }
     for(;;) swiWaitForVBlank();
 }
