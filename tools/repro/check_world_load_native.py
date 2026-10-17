@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Require native loader cases in both FAT readback and emulator debug output."""
+
+import argparse
+import hashlib
+import json
+import re
+from pathlib import Path
+
+CASES = (
+    "missing",
+    "damaged",
+    "empty",
+    "id50",
+    "saved-pin",
+    "forward-pin",
+    "invalid-id",
+    "invalid-radius",
+    "outside",
+    "gravity",
+    "dangling-pin",
+    "open-line",
+    "closed-polygon",
+    "crossing",
+    "capacity",
+)
+PATTERN = re.compile(r"PPLOAD,([\w.-]+),([\w-]+),([01]),(\d+);")
+SUMMARY = re.compile(r"PPLOADSUMMARY,([\w.-]+),(\d+),(\d+),(\d+),(\d+),(\d+);")
+
+
+def records(text, label):
+    text = text.replace("\r", "").replace("\n", "")
+    rows, summary = PATTERN.findall(text), SUMMARY.findall(text)
+    if [r[1] for r in rows] != list(CASES) or len(summary) != 1:
+        raise AssertionError("Native loader cases missing, duplicated, or reordered")
+    if any(r[0] != label or r[2] != "1" for r in rows) or summary[0][0] != label:
+        raise AssertionError("Native loader case failed or belongs to another binary")
+    count, failures, before, after, retained_max = map(int, summary[0][1:])
+    if count != len(CASES) or failures or before != after:
+        raise AssertionError("Native loader summary failed or retained heap changed")
+    if retained_max != max([before, after, *[int(r[3]) for r in rows]]):
+        raise AssertionError("Retained heap observation does not match cases")
+    if any(int(r[3]) != before for r in rows):
+        raise AssertionError("Native loader case retained allocator bytes")
+    return dict(cases=rows, summary=summary[0])
+
+
+def check(out, label, repeats):
+    manifests, baseline = [], None
+    for iteration in range(1, repeats + 1):
+        run = out / "runs" / f"{label}.{iteration}"
+        payload = (run / "fat-runtime.log").read_bytes()
+        fat = records(payload.decode("ascii"), label)
+        debug = "".join(
+            (out / "logs" / f"{label}.{iteration}.{stream}.log").read_text()
+            for stream in ("stdout", "stderr")
+        )
+        if fat != records(debug, label):
+            raise AssertionError("FAT and debug loader records differ")
+        if baseline is not None and fat != baseline:
+            raise AssertionError("Native loader repetitions differ")
+        baseline = fat
+        manifests.append(
+            dict(
+                iteration=iteration,
+                payload_sha256=hashlib.sha256(payload).hexdigest(),
+                **fat,
+            )
+        )
+    if not manifests:
+        raise AssertionError("No native loader repetitions")
+    report = dict(
+        label=label,
+        repetitions=repeats,
+        cases_per_repetition=len(CASES),
+        runs=manifests,
+        scope="Actual fixed-point ARM9 World::load/save/reset/step through emulated DLDI/FAT, after the interaction replay. No GUI dialogs, allocation-failure injection, transient heap high-water, or physical-console validation.",
+    )
+    (out / "native-loader.json").write_text(json.dumps(report, indent=2) + "\n")
+    print(
+        f"Native loader: {len(CASES)} cases in {repeats} identical FAT/debug repetitions; retained heap unchanged."
+    )
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("out", type=Path)
+    parser.add_argument("--label", default="runtime-improved-world-load")
+    parser.add_argument("--repeats", required=True, type=int)
+    args = parser.parse_args()
+    check(args.out, args.label, args.repeats)
