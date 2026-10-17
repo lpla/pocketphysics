@@ -19,6 +19,16 @@ def main() -> int:
     island = Path(sys.argv[1]) / "Source/Dynamics/b2Island.cpp"
     contact_solver = Path(sys.argv[1]) / "Source/Dynamics/Contacts/b2ContactSolver.cpp"
     world = Path(sys.argv[1]) / "Source/Dynamics/b2World.cpp"
+    joint = Path(sys.argv[1]) / "Source/Dynamics/Joints/b2Joint.cpp"
+
+    replace_exact(
+        joint,
+        "\tjoint->~b2Joint();\n\tswitch (joint->m_type)",
+        "#ifdef PP_RUNTIME_FIXES\n"
+        "\tconst int type = joint->m_type;\n"
+        "\tjoint->~b2Joint();\n\tswitch (type)\n"
+        "#else\n\tjoint->~b2Joint();\n\tswitch (joint->m_type)\n#endif",
+    )
 
     replace_exact(
         island,

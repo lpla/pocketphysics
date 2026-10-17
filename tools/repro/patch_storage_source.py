@@ -11,7 +11,7 @@ def replace(path, old, new):
     path.write_text(text.replace(old, new))
 
 
-def patch(src):
+def patch_dialogs(src):
     main = src / "arm9/source/main.cpp"
     world = src / "arm9/source/world.cpp"
     header = src / "arm9/source/world.h"
@@ -204,6 +204,108 @@ static bool ppLoadDirExists(const char *path)
 		dirclose(dir);
 #endif
 		return;""",
+    )
+
+
+def patch(src):
+    patch_dialogs(src)
+    world = src / "arm9/source/world.cpp"
+    # Keep the frozen modern loader in the alternate preprocessor branch.
+    storage = Path(__file__).resolve().parent / "storage_source"
+    for name in ("pp_sketch_input.h", "pp_world_load.inc"):
+        (src / "arm9/source" / name).write_bytes((storage / name).read_bytes())
+    replace(
+        world,
+        '#include "tools.h"',
+        '#ifdef PP_RUNTIME_FIXES\n#include "pp_sketch_input.h"\n#endif\n\n#include "tools.h"',
+    )
+    replace(
+        world,
+        "bool World::load(char *filename)\n{\n",
+        "bool World::load(char *filename)\n{\n#ifdef PP_RUNTIME_FIXES\n"
+        '#include "pp_world_load.inc"\n#else\n',
+    )
+    replace(
+        world,
+        "\treturn true;\n}\n\nvoid World::markForMakingUnphysical",
+        "\treturn true;\n#endif\n}\n\nvoid World::markForMakingUnphysical",
+    )
+    replace(
+        world,
+        "World::~World()\n{\n\t\n}",
+        """World::~World()
+{
+#ifdef PP_RUNTIME_FIXES
+\tletGo();
+\t// Detach joints while every endpoint and pin still exists.
+\tfor(int i=0; i<n_things; ++i)
+\t\tif(things[i]->getShape() == Thing::Pin) makeUnphysical(things[i]);
+\tfor(int i=0; i<n_things; ++i)
+\t\tif(things[i]->getShape() != Thing::Pin) makeUnphysical(things[i]);
+\tfor(int i=0; i<n_things; ++i) delete things[i];
+\tdelete b2world;
+\tdelete destruction_listener;
+\tdelete boundary_listener;
+#endif
+}""",
+    )
+    replace(
+        world,
+        "void World::reset(bool allow_sleep)\n{",
+        "void World::reset(bool allow_sleep)\n{\n#ifdef PP_RUNTIME_FIXES\n"
+        "\tletGo();\n\tmake_unphysical_list_length = 0;\n#endif",
+    )
+    replace(
+        world,
+        "\tdelete b2world;\n\tinitPhysics(allow_sleep);",
+        "\tdelete b2world;\n#ifdef PP_RUNTIME_FIXES\n"
+        "\tdelete destruction_listener;\n\tdelete boundary_listener;\n#endif\n"
+        "\tinitPhysics(allow_sleep);",
+    )
+    replace(
+        world,
+        "\tfor(int i=0;i<n_things;++i)\n\t\tmakePhysical(things[i]);",
+        """#ifdef PP_RUNTIME_FIXES
+\tfor(int i=0;i<n_things;++i)
+\t\tif(things[i]->getShape() != Thing::Pin) makePhysical(things[i]);
+\tfor(int i=0;i<n_things;++i)
+\t\tif(things[i]->getShape() == Thing::Pin) makePhysical(things[i]);
+#else
+\tfor(int i=0;i<n_things;++i)
+\t\tmakePhysical(things[i]);
+#endif""",
+    )
+    replace(
+        src / "arm9/source/PPBoundaryListener.h",
+        "\tvoid Violation(b2Body *body);",
+        "\tvoid Violation(b2Body *body);\n#ifdef PP_RUNTIME_FIXES\n"
+        "\tvoid setWorld(World *owner) { world = owner; }\n#endif",
+    )
+    thing = src / "arm9/source/thing.cpp"
+    replace(
+        thing,
+        "\tx(0), y(0), rotation(0.0f), b2body(0)\n{",
+        """#ifdef PP_RUNTIME_FIXES
+\ttype(Solid), createdby(User), x(0), y(0), rotation(0.0f), b2body(0), invisible(false)
+#else
+\tx(0), y(0), rotation(0.0f), b2body(0)
+#endif
+{""",
+    )
+    replace(
+        thing,
+        '\tif( strcmp(thingelement->Attribute("type"), "solid") == 0 )',
+        """#ifdef PP_RUNTIME_FIXES
+\tconst char *xml_type = thingelement->Attribute("type");
+\tif( !xml_type || strcmp(xml_type, "solid") == 0 || strcmp(xml_type, "static") == 0 )
+#else
+\tif( strcmp(thingelement->Attribute("type"), "solid") == 0 )
+#endif""",
+    )
+    replace(
+        thing,
+        "\tdouble rot;",
+        "#ifdef PP_RUNTIME_FIXES\n\tdouble rot = 0;\n#else\n\tdouble rot;\n#endif",
     )
 
 

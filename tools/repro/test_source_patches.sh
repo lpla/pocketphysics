@@ -41,6 +41,18 @@ fetch \
 python3 "$ROOT/tools/repro/test_world_save.py" "$OUT" "$OUT/world-save" \
     --tinyxml-archive "$DEPS_CACHE/tinyxml_2.6.2.orig.tar.gz"
 python3 "$ROOT/tools/repro/patch_box2d_source.py" "$OUT/deps/box2d-2.0.1"
+CONVEX_CACHE="$DEPS_CACHE/convex-decomposition-original"
+mkdir -p "$CONVEX_CACHE"
+CONVEX_BASE="https://raw.githubusercontent.com/91Act/box2d_fixed/893e0d71a0fbffdbb3ccbd61c166311525be5ada/Contributions/Utilities/ConvexDecomposition"
+fetch "$CONVEX_BASE/b2Polygon.cpp" "$CONVEX_CACHE/b2Polygon.cpp" "a0f64105be21e827b48dc14a084bcde21fb8c5f88cbe3e683256118f778ad490"
+fetch "$CONVEX_BASE/b2Polygon.h" "$CONVEX_CACHE/b2Polygon.h" "215bf5f4217f8fa50a900dff339a905cf086356440844cb0d8787586e1e3d5e8"
+fetch "$CONVEX_BASE/b2Triangle.cpp" "$CONVEX_CACHE/b2Triangle.cpp" "fa8896a7b252cb233502a9698ca6a706a717d4ad5a62b17bad9f6a67ae8b03ee"
+fetch "$CONVEX_BASE/b2Triangle.h" "$CONVEX_CACHE/b2Triangle.h" "689bd29eea223e6f73365f1b46456fd55d5313d3959b6baeff60cd3d54626bf1"
+python3 "$ROOT/tools/repro/transform_convex_decomposition.py" \
+    "$CONVEX_CACHE" "$OUT/deps/convex-decomposition" --polygon-guard
+python3 "$ROOT/tools/repro/test_world_load.py" "$OUT" "$OUT/world-load" \
+    --box2d "$OUT/deps/box2d-2.0.1" --convex "$OUT/deps/convex-decomposition" \
+    --tinyxml "$OUT/world-save/tinyxml"
 python3 "$ROOT/tools/repro/test_length_threshold.py" "$OUT/deps/box2d-2.0.1" "$OUT/length-threshold"
 python3 "$ROOT/tools/repro/test_signed_length.py" "$OUT/deps/box2d-2.0.1" "$OUT/signed-length"
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/test_velocity_gate.py" "$OUT/deps/box2d-2.0.1"
