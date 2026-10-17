@@ -46,7 +46,7 @@ PROFILE_KIND="$BUILD_PROFILE"
 case "$BUILD_PROFILE" in
     runtime-modern) PROFILE_KIND=bench-modern ;;
     runtime-modern-fixed-ds|runtime-modern-fixed-ds-arm|runtime-modern-fixed-ds-picking) PROFILE_KIND=bench-modern-fixed-ds ;;
-    runtime-improved|runtime-improved-irq-control|runtime-improved-length-control) PROFILE_KIND=bench-improved ;;
+    runtime-improved|runtime-improved-irq-control|runtime-improved-length-control|runtime-improved-world-load) PROFILE_KIND=bench-improved ;;
 esac
 case "$PROFILE_KIND" in
     repro)
@@ -492,6 +492,9 @@ case "$BUILD_PROFILE" in
             esac
         done
         PROFILE_DEFS=("${runtime_defs[@]}" -DPP_RUNTIME_REPLAY "-DPP_RUNTIME_LABEL=\"$BUILD_PROFILE\"")
+        if [[ "$BUILD_PROFILE" == runtime-improved-world-load ]]; then
+            PROFILE_DEFS+=(-DPP_RUNTIME_WORLD_LOAD_VALIDATION)
+        fi
         if [[ "$BUILD_PROFILE" == runtime-improved-irq-control ]]; then
             PROFILE_DEFS+=(-DPP_RUNTIME_IRQ_NEGATIVE_CONTROL)
         fi

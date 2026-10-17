@@ -4,7 +4,7 @@ ROOT="$(git rev-parse --show-toplevel)"
 OUT="${OUT:-$ROOT/research-artifacts/benchmarks/runtime-fat}"
 REPEATS="${REPEATS:-3}"
 DURATION="${MELONDS_FAT_DURATION:-45}"
-LABEL=runtime-improved
+LABEL="${LABEL:-runtime-improved}"
 IMAGE="${BENCH_IMAGE:-pocketphysics-melonds:1.1}"
 if [[ -z "${CONTROL_ROM:-}" ]]; then
     BUILD_PROFILE=runtime-improved OUT="$ROOT/research-artifacts/build/runtime-fat" \
@@ -51,7 +51,7 @@ PY
         '
 done
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/analyze_runtime_fat.py" \
-    "$OUT" "$CONTROL_ROM" --repeats "$REPEATS"
+    "$OUT" "$CONTROL_ROM" --repeats "$REPEATS" --label "$LABEL"
 python3 - "$OUT" "$CONTROL_ROM" "$REPEATS" "$DURATION" "$IMAGE" <<'PY'
 from pathlib import Path
 import hashlib,json,subprocess,sys

@@ -3,6 +3,9 @@
 #include "pp_runtime_math_cases.h"
 #include "world.h"
 #include "thing.h"
+#ifdef PP_RUNTIME_WORLD_LOAD_VALIDATION
+#include "pp_world_load_validation.h"
+#endif
 #ifdef TARGET_FLOAT32_IS_FIXED
 #include "pp_length_validation.h"
 #endif
@@ -266,6 +269,10 @@ void ppRuntimePoll()
     lengthCases=lengthValidation.cases; lengthFailures=lengthValidation.failures;
     lengthActual=lengthValidation.actual_checksum; lengthReference=lengthValidation.reference_checksum;
 #endif
+    unsigned loadFailures=0;
+#ifdef PP_RUNTIME_WORLD_LOAD_VALIDATION
+    loadFailures=ppValidateWorldLoad(fatAvailable,write);
+#endif
     unsigned mathFailures=validateArithmetic();
     metric("vblank_handler",irqStat,kFrameTicks); metric("vblank_interval",intervalStat,kFrameTicks);
     metric("physics_elapsed",physicsElapsed,kFrameTicks); metric("physics_foreground",physicsCPU,kFrameTicks);
@@ -294,7 +301,7 @@ void ppRuntimePoll()
     scalar("length_boundary_reference_checksum",lengthReference);
     if(output && fflush(output)!=0) writeFailed=true;
     scalar("log_write_error",writeFailed,!writeFailed);
-    scalar("runtime_complete",1,script.valid && !overflow && !writeFailed && !mathFailures && !lengthFailures);
+    scalar("runtime_complete",1,script.valid && !overflow && !writeFailed && !mathFailures && !lengthFailures && !loadFailures);
     if(output) { fclose(output); output=0; }
     for(;;) swiWaitForVBlank();
 }
