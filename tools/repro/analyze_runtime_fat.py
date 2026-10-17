@@ -38,7 +38,7 @@ def metrics(log: str) -> list[str]:
     return re.findall(PATTERN, log.replace("\r", "").replace("\n", ""))
 
 
-def validate(out: Path, rom: Path, repeats: int, label: str) -> None:
+def validate(out: Path, rom: Path, repeats: int, label: str, graceful_shutdown=False) -> None:
     rom_hash = hashlib.sha256(rom.read_bytes()).hexdigest()
     results, manifest = [], []
     root = Path(__file__).resolve().parents[2]
@@ -49,7 +49,7 @@ def validate(out: Path, rom: Path, repeats: int, label: str) -> None:
         if status not in {"0", "124"}:
             raise AssertionError("Abnormal emulator exit")
         seed = (run / "seed.toml").read_bytes()
-        check_run(run, seed, container_rom)
+        check_run(run, seed, container_rom, graceful_shutdown=graceful_shutdown)
         image = run / "card.bin"
         payload = read_root_file(image, f"pp-runtime-{label}.log")
         (run / "fat-runtime.log").write_bytes(payload)
@@ -114,5 +114,6 @@ if __name__ == "__main__":
     parser.add_argument("rom", type=Path)
     parser.add_argument("--repeats", type=int, required=True)
     parser.add_argument("--label", default="runtime-improved")
+    parser.add_argument("--graceful-shutdown", action="store_true")
     args = parser.parse_args()
-    validate(args.out, args.rom, args.repeats, args.label)
+    validate(args.out, args.rom, args.repeats, args.label, args.graceful_shutdown)

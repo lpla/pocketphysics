@@ -2,11 +2,13 @@
 """Reject missing snapshots or unexpected melonDS boot-time configuration changes."""
 
 import argparse
+import base64
+import binascii
 from pathlib import Path
 import tomllib
 
 
-def check_run(run, seed, rom):
+def check_run(run, seed, rom, *, graceful_shutdown=False):
     initial = (run / "melonDS.input.toml").read_bytes()
     if initial != seed:
         raise ValueError(f"{run}: input configuration differs from the tracked seed")
@@ -15,6 +17,22 @@ def check_run(run, seed, rom):
     if final.get("RecentROM") != [rom]:
         raise ValueError(f"{run}: unexpected recent-ROM record")
     final["RecentROM"] = []
+    if graceful_shutdown:
+        # The pinned Qt frontend persists these presentation/path defaults only
+        # on normal shutdown. Keep every emulation setting subject to equality.
+        instance = expected["Instance0"]
+        instance.setdefault("SavestatePath", "")
+        window = instance["Window0"]
+        window.setdefault("Enabled", True)
+        if window.get("Geometry") == "":
+            geometry = final.get("Instance0", {}).get("Window0", {}).get("Geometry")
+            try:
+                decoded = base64.b64decode(geometry, validate=True)
+            except (ValueError, TypeError, binascii.Error):
+                raise ValueError(f"{run}: invalid saved Qt window geometry") from None
+            if len(decoded) != 66 or decoded[:6] != bytes.fromhex("01d9d0cb0003"):
+                raise ValueError(f"{run}: unexpected Qt window geometry format")
+            window["Geometry"] = geometry
     if final != expected:
         raise ValueError(f"{run}: settings changed or defaults were materialized during boot")
 

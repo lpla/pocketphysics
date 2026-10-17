@@ -83,6 +83,39 @@ class EmulatorRunTests(unittest.TestCase):
         run, seed = self.config_fixture()
         check_run(run, seed, "/workspace/test.nds")
 
+    def shutdown_fixture(self):
+        run, seed = self.config_fixture()
+        file = run / "melonDS.final.toml"
+        text = file.read_text().replace(
+            "[Instance0]\n", '[Instance0]\nSavestatePath = ""\n'
+        ).replace("[Instance0.Window0]\n", "[Instance0.Window0]\nEnabled = true\n")
+        geometry = "AdnQywADAAAAAAAAAAAAAAAAAP8AAAGSAAAAAAAAAAAAAAD/AAABkgAAAAAAAAAABQAAAAAAAAAAAAAAAP8AAAGS"
+        file.write_text(text.replace('Geometry = ""', 'Geometry = "' + geometry + '"'))
+        return run, seed
+
+    def test_normal_shutdown_persists_only_known_frontend_state(self):
+        run, seed = self.shutdown_fixture()
+        check_run(run, seed, "/workspace/test.nds", graceful_shutdown=True)
+        with self.assertRaises(ValueError):
+            check_run(run, seed, "/workspace/test.nds")
+
+    def test_shutdown_still_rejects_emulation_and_unknown_defaults(self):
+        run, seed = self.shutdown_fixture()
+        file = run / "melonDS.final.toml"
+        original = file.read_text()
+        for old, new in (
+            ("LimitFPS = false", "LimitFPS = true"),
+            ("Enable = false", "Enable = true"),
+            ('SavestatePath = ""', 'SavestatePath = "/other"'),
+            ("Enabled = true", "Enabled = false"),
+            ('Geometry = "AdnQyw', 'Geometry = "broken'),
+            ("[Instance0]\n", "[Instance0]\nunexpected = true\n"),
+        ):
+            with self.subTest(old=old):
+                file.write_text(original.replace(old, new, 1))
+                with self.assertRaises(ValueError):
+                    check_run(run, seed, "/workspace/test.nds", graceful_shutdown=True)
+
     def test_changed_input_seed_is_rejected(self):
         run, seed = self.config_fixture()
         (run / "melonDS.input.toml").write_bytes(seed + b"\n")

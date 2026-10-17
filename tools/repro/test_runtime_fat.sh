@@ -52,7 +52,7 @@ PY
         '
 done
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/analyze_runtime_fat.py" \
-    "$OUT" "$CONTROL_ROM" --repeats "$REPEATS" --label "$LABEL"
+    "$OUT" "$CONTROL_ROM" --repeats "$REPEATS" --label "$LABEL" --graceful-shutdown
 python3 - "$OUT" "$CONTROL_ROM" "$REPEATS" "$DURATION" "$IMAGE" <<'PY'
 from pathlib import Path
 import hashlib,json,subprocess,sys
