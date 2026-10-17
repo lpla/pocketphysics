@@ -1,0 +1,900 @@
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/b2CircleShape.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/b2CircleShape.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/b2Shape.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/b2PolygonShape.cpp:20:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/b2PolygonShape.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/b2Shape.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/b2Shape.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/b2Shape.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/Shapes/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2BroadPhase.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2BroadPhase.h:30:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2Collision.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2CollideCircle.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2Collision.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2CollidePoly.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2Collision.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2Collision.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2Collision.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2Distance.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2Collision.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2Distance.cpp:87:14: warning: expression result unused [-Wunused-value]
+   87 |         B2_NOT_USED(sd);
+      |                     ^~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2Distance.cpp:88:14: warning: expression result unused [-Wunused-value]
+   88 |         B2_NOT_USED(sn);
+      |                     ^~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+3 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2PairManager.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2PairManager.h:27:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2TimeOfImpact.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/b2Collision.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Collision/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Common/b2Math.cpp:19:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Common/b2StackAllocator.cpp:20:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2CircleContact.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2CircleContact.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2CircleContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2CircleContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2CircleContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2CircleContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2Contact.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2Contact.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2Contact.cpp:23:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.h:24:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2Contact.cpp:23:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.h:24:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2Contact.cpp:23:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.h:24:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2Contact.cpp:23:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.h:24:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.h:24:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.h:24:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.h:24:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2ContactSolver.h:24:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyAndCircleContact.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyAndCircleContact.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2Contact.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyAndCircleContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyAndCircleContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyAndCircleContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyAndCircleContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyContact.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyContact.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2Contact.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/b2PolyContact.cpp:21:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Contacts/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2DistanceJoint.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2DistanceJoint.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2DistanceJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2DistanceJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2DistanceJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2DistanceJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2DistanceJoint.cpp:130:14: warning: expression result unused [-Wunused-value]
+  130 |         B2_NOT_USED(step);
+      |                     ^~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+6 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2GearJoint.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2GearJoint.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2GearJoint.cpp:23:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2GearJoint.cpp:23:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2GearJoint.cpp:23:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2GearJoint.cpp:23:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.cpp:27:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.cpp:27:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.cpp:27:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.cpp:27:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2MouseJoint.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2MouseJoint.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2MouseJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2MouseJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2MouseJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2MouseJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PrismaticJoint.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PrismaticJoint.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PrismaticJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PrismaticJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PrismaticJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PrismaticJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PulleyJoint.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PulleyJoint.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PulleyJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PulleyJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PulleyJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2PulleyJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2RevoluteJoint.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2RevoluteJoint.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2Joint.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2RevoluteJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2RevoluteJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2RevoluteJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/b2RevoluteJoint.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/Joints/../../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Body.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Body.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Body.cpp:20:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Body.cpp:20:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Body.cpp:20:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Body.cpp:20:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2ContactManager.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2ContactManager.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/b2BroadPhase.h:30:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/b2Collision.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2ContactManager.cpp:20:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2ContactManager.cpp:20:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2ContactManager.cpp:20:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2ContactManager.cpp:20:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2ContactManager.cpp:110:14: warning: expression result unused [-Wunused-value]
+  110 |         B2_NOT_USED(proxyUserData1);
+      |                     ^~~~~~~~~~~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2ContactManager.cpp:111:14: warning: expression result unused [-Wunused-value]
+  111 |         B2_NOT_USED(proxyUserData2);
+      |                     ^~~~~~~~~~~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+7 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Island.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Island.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Island.cpp:27:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Island.cpp:27:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Island.cpp:27:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2Island.cpp:27:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.h:26:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.cpp:798:10: warning: enumeration values 'e_unknownShape' and 'e_shapeTypeCount' not handled in switch [-Wswitch]
+  798 |         switch (shape->GetType())
+      |                 ^~~~~~~~~~~~~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2World.cpp:798:10: note: add missing switch cases
+  798 |         switch (shape->GetType())
+      |                 ^
+  799 |         {
+  800 |         case e_circleShape:
+6 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.cpp:19:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.cpp:19:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.cpp:19:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.cpp:19:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/b2WorldCallbacks.cpp:20:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/Shapes/b2Shape.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Dynamics/../Collision/Shapes/../../Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Polygon.cpp:21:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Triangle.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Polygon.cpp:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Polygon.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Include/Box2D.h:39:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Include/../Source/Dynamics/b2WorldCallbacks.h:95:62: warning: expression result unused [-Wunused-value]
+   95 |         virtual void Add(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                     ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Polygon.cpp:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Polygon.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Include/Box2D.h:39:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Include/../Source/Dynamics/b2WorldCallbacks.h:99:66: warning: expression result unused [-Wunused-value]
+   99 |         virtual void Persist(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Polygon.cpp:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Polygon.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Include/Box2D.h:39:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Include/../Source/Dynamics/b2WorldCallbacks.h:103:65: warning: expression result unused [-Wunused-value]
+  103 |         virtual void Remove(const b2ContactPoint* point) { B2_NOT_USED(point); }
+      |                                                                        ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Polygon.cpp:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Polygon.h:22:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Include/Box2D.h:39:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Include/../Source/Dynamics/b2WorldCallbacks.h:106:66: warning: expression result unused [-Wunused-value]
+  106 |         virtual void Result(const b2ContactResult* point) { B2_NOT_USED(point); }
+      |                                                                         ^~~~~
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Common/b2Settings.h:25:24: note: expanded from macro 'B2_NOT_USED'
+   25 | #define B2_NOT_USED(x) x
+      |                        ^
+5 warnings generated.
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Triangle.cpp:19:
+In file included from /Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/deps/convex-decomposition/b2Triangle.h:22:
+/Users/leopoldo.pla/pocketphysics/research-artifacts/test/loader-clean-macos/world-load/host-box2d/Source/Common/b2Math.h:63:9: warning: 'finite' is deprecated: first deprecated in macOS 10.9 - Use `isfinite((double)x)` instead. [-Wdeprecated-declarations]
+   63 |         return finite(x) != 0;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h:799:12: note: 'finite' has been explicitly marked deprecated here
+  799 | extern int finite(double)
+      |            ^
+1 warning generated.

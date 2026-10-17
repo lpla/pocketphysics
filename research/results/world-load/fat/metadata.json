@@ -1,0 +1,14 @@
+{
+  "schema": 2,
+  "protocol": "runtime-fat",
+  "git_commit": "5390c8af6d988c8ce70503a5e202a6b766321ae2",
+  "working_tree_dirty": false,
+  "emulator": "melonds",
+  "repeats": 3,
+  "duration_limit_seconds": 45,
+  "docker_image": "pocketphysics-melonds:1.1",
+  "docker_image_id": "sha256:3140b98c3fc35eab64ae75050b451aefc0feda50c199b7612d5ccac1c8d6df73",
+  "rom_sha256": "de1c606ee080b54c45b9d4034f7b6d9402bc8585b6ff6cad974723921503a923",
+  "rom_size_bytes": 792576,
+  "configuration": "Independent FAT image and fully seeded DLDI configuration per repetition; no folder synchronization."
+}

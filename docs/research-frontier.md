@@ -60,11 +60,16 @@ insufficient. This target is separate from the accepted linked-ROM identity.
   [native runtime logger](runtime-fat-study.md) also completes three emulated
   DLDI/FAT runs with independent readback. Complete GUI sketch storage workflows
   remain unvalidated. Thumbnail capture mapping, damaged XML,
-  I/O failure feedback, and preserving the current scene on failed loads still
-  need explicit acceptance tests. The [world-save study](world-save-study.md)
+  and I/O failure feedback still need explicit acceptance tests.
+  The [transactional loader study](world-load-study.md) now validates failed-load
+  scene preservation, full-capacity IDs, forward pin references, and saver/pin
+  round trips with real application/physics/XML host tests on both systems.
+  Native fixed-point/FAT sketch loading and GUI storage remain separate work.
+  The [world-save study](world-save-study.md)
   adds real TinyXML/file tests for full-length authors, bounded save-side pin
-  lookup, and preserving files on two early failures. Load-side full-capacity
-  IDs, forward references, and full pin round trips remain open.
+  lookup, and preserving files on two early failures. Whole-world/dependency/XML
+  allocation failures, transient heap measurements, gravity serialization, and
+  interactive removal ownership remain open.
 - **Fixed-point arithmetic:** memory sanitizer coverage does not audit all
   signed shifts, overflows, division boundaries, or hardware arithmetic unit
   ownership. A complete arithmetic contract and boundary matrix remain open.

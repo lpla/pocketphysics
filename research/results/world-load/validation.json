@@ -1,0 +1,16 @@
+{
+  "application_source_revision": "5390c8af6d988c8ce70503a5e202a6b766321ae2",
+  "runner_sha256": "bb4240ba618627f303773e9f68a8bea86561f7d5b6f4ba71a02f7c152dccdbe7",
+  "host_source_fixture_and_dependency_hashes_match": true,
+  "host_guarded_cases": 183,
+  "host_specific_controls": 3,
+  "unit_tests_per_host": 147,
+  "unit_suites_per_host": 23,
+  "dialog_cases_per_host": 284,
+  "save_cases_per_host": 534,
+  "direct_repetitions": 12,
+  "runtime_repetitions": 3,
+  "fat_repetitions": 3,
+  "scope": "Host loader protocol uses real floating-point Box2D and TinyXML; native runs check normal-loop regression and logger FAT readback, not native loading or GUI storage.",
+  "frozen_direct_control_records_matched": 207
+}

@@ -127,7 +127,11 @@ floating-point mode. The 2008 release instead uses
 fixed-point DS hardware math. This baseline separates the selected runtime
 fixes from the compatibility port, but it does **not** isolate the cost of
 dependency/toolchain modernization: numeric mode, libraries, and compiler
-settings differ. A matching-numeric-mode modernization control remains open.
+settings differ. The separate `repro-fixed-ds` / `bench-modern-fixed-ds`
+control retains Thumb/O3 and compatibility behavior while selecting fixed-point
+DS math; its [matched-mode comparison](../research/results/matched-numeric-control/)
+and [normal-loop results](runtime-loop-study.md) keep the floating-point
+baseline intact. Further compiler and dependency factors remain to isolate.
 "Modern" names the locked research specimen, not the newest currently available
 version of every dependency.
 

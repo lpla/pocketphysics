@@ -94,6 +94,13 @@ and deferred boundary work.
 tools/repro/test_source_patches.sh
 ```
 
+The [archived clean-source acceptance records](../research/results/world-load/)
+retain 183 guarded cases and three specific controls on each host, with matching
+source/fixture/dependency hashes. Six independent native builds match in three
+ROM/ELF pairs. Twelve direct, three ordinary runtime, and three FAT logger runs
+pass; all 3,528 recorded selected-port body states match the preceding
+checkpoint. These native regressions do not execute the sketch loader.
+
 ## Remaining Acceptance Work
 
 The host protocol is separate from native fixed-point loading, FAT-backed GUI
