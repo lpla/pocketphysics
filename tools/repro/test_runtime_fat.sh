@@ -40,7 +40,8 @@ PY
             source tools/repro/emulators/melonds/prepare_run.sh
             prepare_melonds_run "$FAT_RUN" "$FAT_RUN/seed.toml" /opt/melonds/usr/bin/portable
             set +e
-            timeout "${FAT_DURATION}s" xvfb-run -a -- stdbuf -oL -eL /opt/melonds/AppRun --boot always "$FAT_ROM" \
+            xvfb-run -a -- timeout --signal=INT --kill-after=10s "${FAT_DURATION}s" \
+                stdbuf -oL -eL /opt/melonds/AppRun --boot always "$FAT_ROM" \
                 > "$FAT_OUT/logs/$FAT_LABEL.$FAT_ITERATION.stdout.log" \
                 2> "$FAT_OUT/logs/$FAT_LABEL.$FAT_ITERATION.stderr.log"
             status=$?
@@ -61,6 +62,7 @@ r=dict(schema=2,protocol='runtime-fat',git_commit=subprocess.check_output(['git'
        emulator='melonds',repeats=int(sys.argv[3]),duration_limit_seconds=int(sys.argv[4]),
        docker_image=sys.argv[5],docker_image_id=subprocess.check_output(['docker','image','inspect',sys.argv[5],'--format','{{.Id}}'],text=True).strip(),
        rom_sha256=hashlib.sha256(rom.read_bytes()).hexdigest(),rom_size_bytes=rom.stat().st_size,
-       configuration='Independent FAT image and fully seeded DLDI configuration per repetition; no folder synchronization.')
+       configuration='Independent FAT image and fully seeded DLDI configuration per repetition; no folder synchronization.',
+       termination='SIGINT requests the pinned Qt frontend shutdown; Xvfb remains alive until the emulator exits; SIGKILL fallback after ten seconds is rejected.')
 (out/'metadata.json').write_text(json.dumps(r,indent=2)+'\n')
 PY
