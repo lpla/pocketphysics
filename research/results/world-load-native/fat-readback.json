@@ -1,0 +1,23 @@
+{
+  "runs": [
+    {
+      "run": 1,
+      "file_bytes": 483096,
+      "file_sha256": "7f9883a1060476479634886706ec3ec3c0519f8680185e31ec155afef5ac1977",
+      "card_sha256": "32bdb012bc25db4069fc5645b88c4b3380073b516070a25639a79b717c6ca923"
+    },
+    {
+      "run": 2,
+      "file_bytes": 483096,
+      "file_sha256": "7f9883a1060476479634886706ec3ec3c0519f8680185e31ec155afef5ac1977",
+      "card_sha256": "77d0d0bd255699545a478af031acae97384eff77d11abc0af7ac653f2f121925"
+    },
+    {
+      "run": 3,
+      "file_bytes": 483096,
+      "file_sha256": "7f9883a1060476479634886706ec3ec3c0519f8680185e31ec155afef5ac1977",
+      "card_sha256": "433ad71ab4a94a5f5c82c4207381686d41abdc36c6262d76551ef9963f9f3ae4"
+    }
+  ],
+  "scope": "Complete runtime log write/readback through melonDS DLDI/FAT; not GUI sketch save/load or physical storage."
+}

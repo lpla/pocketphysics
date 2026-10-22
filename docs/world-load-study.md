@@ -103,12 +103,26 @@ checkpoint. These native regressions do not execute the sketch loader.
 
 ## Remaining Acceptance Work
 
-The host protocol is separate from native fixed-point loading, FAT-backed GUI
-save/load/overwrite/cancel, thumbnail handling, GUI failure feedback, and
-physical flashcart validation. Whole-world/dependency/XML allocation failures
+The separate [ARM9 fixed-point/FAT protocol](../research/results/world-load-native/)
+now passes fifteen loading cases in each of three clean melonDS runs, including
+saved and forward-reference pins, ID 50, malformed files, polygon inputs, and
+50-body scenes. Actual reset/step/save/load cycles run after successful loads.
+Failed loads preserve observed body state and ownership. All cases return to
+the same 290,080 retained allocator bytes; this is not a transient heap peak.
+Independent ROM/ELF pairs match, and the selected release remains unchanged.
+
+The FAT readback gate also exposed an emulator-persistence boundary: the older
+SIGTERM runner could lose a buffered host directory update despite successful
+debug records. Current FAT runs request normal Qt shutdown, retain Xvfb until
+exit, verify the DS-side close marker, and compare independently read file data.
+Configuration validation allows only saved Qt window geometry and two known
+frontend defaults after shutdown; emulation settings retain equality checks.
+
+FAT-backed GUI save/load/overwrite/cancel, thumbnail handling, GUI failure
+feedback, and physical flashcart validation remain separate. Whole-world/dependency/XML allocation failures
 are not yet injected; the bounded object-allocation controls do not establish
 universal out-of-memory recovery. Staging also increases transient memory use,
-which needs native heap measurements with dense scenes.
+which still needs allocation high-water measurements with dense scenes.
 
 The saver still emits its historical default gravity fields rather than the
 current world gravity. Arbitrary material-property restoration, complete

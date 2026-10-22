@@ -80,10 +80,9 @@ The separate [world-save study](world-save-study.md) covers author termination,
 save-side pin IDs, unresolved endpoints, and one allocation-failure boundary
 using real TinyXML and files.
 
-Real FAT save/load and overwrite/cancel interaction, thumbnails and capture
-mapping, damaged XML and absent attributes, failed I/O feedback, allocation
-failures, pin serialization/removal, and preserving the current scene when
-loading fails still require dedicated application tests. Existing loader code
-clears the scene before parsing a file and assumes several XML nodes exist.
-These remaining paths must not be described as repaired by the bounded dialog
-correction. See the [worklist](research-worklist.md).
+The subsequent [transactional loader](world-load-study.md) covers damaged XML,
+absent attributes, pin references, capacity limits, and failed-load scene
+preservation on both hosts and through a bounded ARM9/FAT protocol in melonDS.
+GUI save/load and overwrite/cancel interaction, thumbnails and capture mapping,
+failed I/O feedback, further allocation failures, interactive pin removal, and
+physical storage still need acceptance work. See the [worklist](research-worklist.md).

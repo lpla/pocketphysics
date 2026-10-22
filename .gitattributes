@@ -36,3 +36,5 @@ research/results/signed-length/** -text -whitespace
 research/results/signed-length/README.md text whitespace
 research/results/world-load/** -text -whitespace
 research/results/world-load/README.md text whitespace
+research/results/world-load-native/** -text -whitespace
+research/results/world-load-native/README.md text whitespace

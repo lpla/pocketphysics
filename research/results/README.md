@@ -24,6 +24,7 @@ arithmetic preemption. It predates the fixed-length threshold correction.
 ## Primary melonDS Comparison
 
 - [Current transactional loader: 183 cases and three controls per host, independent identities, and 18 replay/logging runs](world-load/)
+- [ARM9 fixed-point sketch loading: fifteen cases in three FAT/debug repetitions, retained heap, and normal emulator shutdown](world-load-native/)
 - [World-save checkpoint: 534 cases per host, independent identities, and 15 replay runs](world-save/)
 - [World-save host refinement: application header constants and identical XML on both hosts](world-save-constants/)
 - [Native runtime logger: three complete, independently read FAT images](runtime-fat/)
@@ -90,9 +91,9 @@ The screen measures 17 source profiles twice with the same 225-touch,
 checksums and zero timing spread. Candidate classification uses melonDS
 correctness, touch, hit-test, physics, complete-frame, and cadence results.
 
-## Unresolved Application Controls
+## Preserved Application Regression Controls
 
-- [Saved-pin XML constructor checkpoint: serialized input and the prior failure](world-load-pin-control/); the [transactional loader](world-load/) repairs and tests this host path, with native/GUI acceptance still open.
+- [Saved-pin XML constructor checkpoint: serialized input and the prior failure](world-load-pin-control/); the [transactional loader](world-load/) and [ARM9/FAT cases](world-load-native/) repair and test this path, with broader GUI acceptance still open.
 
 ## Supplemental DeSmuME Record
 

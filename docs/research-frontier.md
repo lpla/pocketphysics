@@ -64,7 +64,10 @@ insufficient. This target is separate from the accepted linked-ROM identity.
   The [transactional loader study](world-load-study.md) now validates failed-load
   scene preservation, full-capacity IDs, forward pin references, and saver/pin
   round trips with real application/physics/XML host tests on both systems.
-  Native fixed-point/FAT sketch loading and GUI storage remain separate work.
+  The [ARM9 fixed-point/FAT protocol](../research/results/world-load-native/)
+  now passes fifteen cases in three repetitions with independent file readback
+  and unchanged retained allocator usage. Broader native inputs and GUI storage
+  remain separate work.
   The [world-save study](world-save-study.md)
   adds real TinyXML/file tests for full-length authors, bounded save-side pin
   lookup, and preserving files on two early failures. Whole-world/dependency/XML

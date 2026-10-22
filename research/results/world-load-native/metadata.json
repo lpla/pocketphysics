@@ -1,0 +1,23 @@
+{
+  "schema": 2,
+  "protocol": "runtime-fat-world-load",
+  "git_commit": "3e1f8b4235f46cd52a62974addc2ff180880b3e7",
+  "working_tree_dirty": false,
+  "application_build_revision": "f6fe414be5f06cc0c89077ca3fcfd0f40958c4c1",
+  "acceptance_checker_revision": "2290f12d72e7b9ef072354ed60d36d7100ac953d",
+  "acceptance_refinement": "The first checker rejected normal-shutdown frontend persistence. Reanalysis explicitly permits only saved Qt window geometry, Enabled=true and empty SavestatePath; emulation settings remain equal.",
+  "emulator": "melonds",
+  "repeats": 3,
+  "duration_limit_seconds": 90,
+  "rom_sha256": "4bb26c4c37cdf91e9649267cee0a25c8300b2c5ebe73c7a085c39235796781cf",
+  "rom_size_bytes": 796672,
+  "docker_image": "pocketphysics-melonds:1.1",
+  "docker_image_id": "sha256:a715bc4595d7b2109978f3942a4db58580651cabfe32379ebd6b486347d01650",
+  "termination": "SIGINT with Xvfb outliving the emulator; hard-kill fallback is rejected.",
+  "source_hashes": {
+    "tools/repro/runtime_source/pp_world_load_validation.h": "4e0be5948f12780d9233d3848e47a25767971517a10666e91519a5c2ce2ef155",
+    "tools/repro/runtime_source/pp_runtime_replay.cpp": "90a63c6ecbbc9519ad883a9e103adb7a4fd08c14eb6605874cc5724733e6fbad",
+    "tools/repro/build_v06_blocksds.sh": "6f4ebcdb3f5fb2f68c797a2774cac1bd4585f032297ab9e805b249954be0f4f8",
+    "tools/repro/container_build_v06.sh": "b52a4eb7e22065053ec5d07074aaf5f068aed9af8a88767a7880929ae9e72665"
+  }
+}

@@ -64,10 +64,11 @@ byte for byte across hosts. The first host dataset hardcoded gravity 10 instead
 of the app's default 2; its author/ID/lifetime tests and ROM measurements have
 their original scope and values.
 
-These are bounded serialization and ownership checks. They do not establish a
-complete sketch round trip: the existing loader resolves pin endpoints in one
-pass, and the [saved-pin constructor control](../research/results/world-load-pin-control/)
-reproduces an absent-type failure. Forward-reference loading remains unvalidated. Malformed XML,
-load-side maximum IDs, scene preservation on failed loads, every allocation
-site, GUI interaction, thumbnails, native FAT saves, and physical flashcart
-behavior remain on the [worklist](research-worklist.md).
+These are bounded serialization and ownership checks. At this checkpoint the
+loader resolved pin endpoints in one pass, and the preserved
+[saved-pin constructor control](../research/results/world-load-pin-control/)
+reproduced an absent-type failure. The later [transactional loader](world-load-study.md)
+repairs and validates these paths on both hosts and through a bounded ARM9/FAT
+protocol in melonDS, including real saver/load round trips. Further allocation
+sites, current-gravity/material persistence, GUI interaction, thumbnails, and
+physical flashcart behavior remain on the [worklist](research-worklist.md).

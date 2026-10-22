@@ -1,0 +1,15 @@
+{
+  "source_revision": "30fba3802347a87c0d68b0849d5aa9f3e626e1f9",
+  "rom_sha256": "c520e847b5cf89f6afb5eb4b458c9a9fc3927715109a3aeed8e8b41f4554270d",
+  "accepted": false,
+  "reason": "Independent FAT reader rejected the first root log directory entry: size 0, first cluster 0, despite complete successful debug case markers.",
+  "duration_limit_seconds": 45,
+  "termination": "SIGTERM outside xvfb-run",
+  "pinned_emulator_source_revision": "b86390e4428bf38ce4c1ce0e9ca446d6d25955e8",
+  "source_evidence": [
+    "src/FATStorage.cpp:93 closes the host file on normal destruction",
+    "src/FATStorage.cpp:252 writes through Platform::FileWrite",
+    "src/frontend/qt_sdl/Platform.cpp:283 uses buffered fwrite",
+    "src/frontend/qt_sdl/Window.cpp:256 registers SIGINT for normal frontend shutdown"
+  ]
+}

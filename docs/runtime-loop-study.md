@@ -146,6 +146,9 @@ Historical full-loop instrumentation, raw ARM7 acquisition, aligned cross-role
 trajectory comparisons, broader and malformed strokes, denser contact/joint
 graphs, allocation-failure behavior, save/load/dialog lifetimes, and physical
 input/display/storage validation remain open. The
-[research frontier](research-frontier.md) separates these from the completed
+[transactional loader](world-load-study.md) adds a separate post-replay
+ARM9/FAT protocol; its fifteen-case matrix and retained-heap observations do
+not close GUI dialogs, transient-memory, or universal failure recovery.
+The [research frontier](research-frontier.md) separates these from the completed
 source reconstruction. This protocol is a new coverage layer, not a declaration
 that all bugs or optimization opportunities have been exhausted.

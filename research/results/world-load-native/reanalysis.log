@@ -1,0 +1,2 @@
+FAT readback: 3 complete, identical logs; all debug records and runtime gates match.
+Native loader: 15 cases in 3 identical FAT/debug repetitions; retained heap unchanged.
