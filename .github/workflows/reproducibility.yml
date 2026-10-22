@@ -53,6 +53,7 @@ jobs:
             research-artifacts/benchmarks/runtime-loop/**
             research-artifacts/benchmarks/runtime-fat/**
             research-artifacts/benchmarks/world-load-native/**
+            research-artifacts/benchmarks/signed-length-native/**
             research-artifacts/test/**
           if-no-files-found: warn
           retention-days: 14

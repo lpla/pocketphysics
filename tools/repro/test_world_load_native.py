@@ -13,6 +13,22 @@ def fixture():
 
 
 class NativeLoadTests(unittest.TestCase):
+    def test_requires_compiled_polygon_guard_cases(self):
+        data = "".join(fixture())
+        marker = "PPLOADPOLYGON,specimen,16,0,722c5bcb;"
+        result = records(data + marker, "specimen", require_polygon_guard=True)
+        self.assertEqual(result["polygon_api"], ("specimen", "16", "0", "722c5bcb"))
+        for ending in (
+            "",
+            marker + marker,
+            marker.replace(",16,", ",15,"),
+            marker.replace(",0,", ",1,"),
+            marker.replace("722c5bcb", "00000000"),
+        ):
+            with self.subTest(ending=ending):
+                with self.assertRaises(AssertionError):
+                    records(data + ending, "specimen", require_polygon_guard=True)
+
     def test_requires_successful_close(self):
         data = "".join(fixture())
         for ending in ("", "PPLOADCLOSED,specimen,-1;", "PPLOADCLOSED,other,0;"):

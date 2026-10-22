@@ -5,6 +5,10 @@
 #include "thing.h"
 #ifdef PP_RUNTIME_WORLD_LOAD_VALIDATION
 #include "pp_world_load_validation.h"
+#include "pp_polygon_validation.h"
+#endif
+#ifdef PP_RUNTIME_SIGNED_LENGTH_VALIDATION
+#include "pp_signed_length_validation.h"
 #endif
 #ifdef TARGET_FLOAT32_IS_FIXED
 #include "pp_length_validation.h"
@@ -271,7 +275,25 @@ void ppRuntimePoll()
 #endif
     unsigned loadFailures=0;
 #ifdef PP_RUNTIME_WORLD_LOAD_VALIDATION
-    loadFailures=ppValidateWorldLoad(fatAvailable,write);
+    PpPolygonValidationResult polygons=ppValidatePolygons();
+    char polygonLine[128];
+    snprintf(polygonLine,sizeof(polygonLine),"PPLOADPOLYGON,%s,%d,%d,%08x;",
+             PP_RUNTIME_LABEL,polygons.cases,polygons.failures,polygons.checksum);
+    write(polygonLine);
+    loadFailures=polygons.failures;
+    loadFailures+=ppValidateWorldLoad(fatAvailable,write);
+#endif
+    unsigned signedFailures=0;
+#ifdef PP_RUNTIME_SIGNED_LENGTH_VALIDATION
+    PPLengthValidation signedLength=ppValidateSignedLengthBoundaries();
+    signedFailures=signedLength.failures;
+    char signedLine[160];
+    snprintf(signedLine,sizeof(signedLine),"PPSIGNED,%s,%u,%u,%08x,%08x;",
+             PP_RUNTIME_LABEL,signedLength.cases,signedLength.failures,
+             signedLength.actual_checksum,signedLength.reference_checksum);
+    write(signedLine);
+    snprintf(signedLine,sizeof(signedLine),"PPSIGNEDLANG,%s,%lu;",PP_RUNTIME_LABEL,(unsigned long)__cplusplus);
+    write(signedLine);
 #endif
     unsigned mathFailures=validateArithmetic();
     metric("vblank_handler",irqStat,kFrameTicks); metric("vblank_interval",intervalStat,kFrameTicks);
@@ -301,7 +323,7 @@ void ppRuntimePoll()
     scalar("length_boundary_reference_checksum",lengthReference);
     if(output && fflush(output)!=0) writeFailed=true;
     scalar("log_write_error",writeFailed,!writeFailed);
-    scalar("runtime_complete",1,script.valid && !overflow && !writeFailed && !mathFailures && !lengthFailures && !loadFailures);
+    scalar("runtime_complete",1,script.valid && !overflow && !writeFailed && !mathFailures && !lengthFailures && !loadFailures && !signedFailures);
     if(output) {
         int closeStatus=fclose(output); output=0;
 #ifdef PP_RUNTIME_WORLD_LOAD_VALIDATION

@@ -45,8 +45,8 @@ COMMON_WARN=(-Wall -Wno-deprecated-declarations -Wno-write-strings -Wno-unused-v
 PROFILE_KIND="$BUILD_PROFILE"
 case "$BUILD_PROFILE" in
     runtime-modern) PROFILE_KIND=bench-modern ;;
-    runtime-modern-fixed-ds|runtime-modern-fixed-ds-arm|runtime-modern-fixed-ds-picking) PROFILE_KIND=bench-modern-fixed-ds ;;
-    runtime-improved|runtime-improved-irq-control|runtime-improved-length-control|runtime-improved-world-load) PROFILE_KIND=bench-improved ;;
+    runtime-modern-fixed-ds|runtime-modern-fixed-ds-arm|runtime-modern-fixed-ds-picking|runtime-modern-fixed-ds-signed) PROFILE_KIND=bench-modern-fixed-ds ;;
+    runtime-improved|runtime-improved-irq-control|runtime-improved-length-control|runtime-improved-world-load|runtime-improved-signed|runtime-improved-signed-control) PROFILE_KIND=bench-improved ;;
 esac
 case "$PROFILE_KIND" in
     repro)
@@ -495,10 +495,15 @@ case "$BUILD_PROFILE" in
         if [[ "$BUILD_PROFILE" == runtime-improved-world-load ]]; then
             PROFILE_DEFS+=(-DPP_RUNTIME_WORLD_LOAD_VALIDATION)
         fi
+        case "$BUILD_PROFILE" in
+            runtime-modern-fixed-ds-signed|runtime-improved-signed|runtime-improved-signed-control)
+                PROFILE_DEFS+=(-DPP_RUNTIME_SIGNED_LENGTH_VALIDATION)
+                ;;
+        esac
         if [[ "$BUILD_PROFILE" == runtime-improved-irq-control ]]; then
             PROFILE_DEFS+=(-DPP_RUNTIME_IRQ_NEGATIVE_CONTROL)
         fi
-        if [[ "$BUILD_PROFILE" == runtime-improved-length-control ]]; then
+        if [[ "$BUILD_PROFILE" == runtime-improved-length-control || "$BUILD_PROFILE" == runtime-improved-signed-control ]]; then
             PROFILE_DEFS+=(-DPP_BOX2D_LENGTH_LEGACY_THRESHOLD)
         fi
         ;;

@@ -48,6 +48,8 @@ case "$PROFILE" in
         cp "$ROOT/tools/repro/runtime_source/pp_runtime_math_cases.h" "$SRC/arm9/source/"
         cp "$ROOT/tools/repro/runtime_source/pp_world_load_validation.h" "$SRC/arm9/source/"
         cp "$ROOT/tools/repro/benchmark_source/pp_length_validation.h" "$SRC/arm9/source/"
+        cp "$ROOT/tools/repro/benchmark_source/pp_signed_length_validation.h" "$SRC/arm9/source/"
+        cp "$ROOT/tools/repro/benchmark_source/pp_polygon_validation.h" "$SRC/arm9/source/"
         ;;
 esac
 
@@ -89,7 +91,7 @@ done < "$PACKAGE_LOCK"
 
 CONVEX_TRANSFORM_FLAGS=()
 case "$PROFILE" in
-    perf|bench-improved|bench-improved-polygon-guard|bench-improved-polygon-validation|bench-improved-query-itcm|runtime-improved|runtime-improved-irq-control|runtime-improved-length-control)
+    perf|bench-improved|bench-improved-polygon-guard|bench-improved-polygon-validation|bench-improved-query-itcm|runtime-improved|runtime-improved-*)
         CONVEX_TRANSFORM_FLAGS+=(--polygon-guard)
         ;;
 esac

@@ -28,7 +28,7 @@ PATTERN = re.compile(r"PPLOAD,([\w.-]+),([\w-]+),([01]),(\d+);")
 SUMMARY = re.compile(r"PPLOADSUMMARY,([\w.-]+),(\d+),(\d+),(\d+),(\d+),(\d+);")
 
 
-def records(text, label, require_closed=False):
+def records(text, label, require_closed=False, require_polygon_guard=False):
     text = text.replace("\r", "").replace("\n", "")
     if require_closed:
         closed = re.findall(r"PPLOADCLOSED,([\w.-]+),(-?\d+);", text)
@@ -46,20 +46,35 @@ def records(text, label, require_closed=False):
         raise AssertionError("Retained heap observation does not match cases")
     if any(int(r[3]) != before for r in rows):
         raise AssertionError("Native loader case retained allocator bytes")
-    return dict(cases=rows, summary=summary[0])
+    result = dict(cases=rows, summary=summary[0])
+    if require_polygon_guard:
+        polygon = re.findall(
+            r"PPLOADPOLYGON,([\w.-]+),(\d+),(\d+),([0-9a-f]{8});", text
+        )
+        if polygon != [(label, "16", "0", "722c5bcb")]:
+            raise AssertionError("Compiled polygon guard API matrix did not pass")
+        result["polygon_api"] = polygon[0]
+    return result
 
 
-def check(out, label, repeats):
+def check(out, label, repeats, require_polygon_guard=False):
     manifests, baseline = [], None
     for iteration in range(1, repeats + 1):
         run = out / "runs" / f"{label}.{iteration}"
         payload = (run / "fat-runtime.log").read_bytes()
-        fat = records(payload.decode("ascii"), label)
+        fat = records(
+            payload.decode("ascii"), label, require_polygon_guard=require_polygon_guard
+        )
         debug = "".join(
             (out / "logs" / f"{label}.{iteration}.{stream}.log").read_text()
             for stream in ("stdout", "stderr")
         )
-        if fat != records(debug, label, require_closed=True):
+        if fat != records(
+            debug,
+            label,
+            require_closed=True,
+            require_polygon_guard=require_polygon_guard,
+        ):
             raise AssertionError("FAT and debug loader records differ")
         if baseline is not None and fat != baseline:
             raise AssertionError("Native loader repetitions differ")
@@ -77,6 +92,7 @@ def check(out, label, repeats):
         label=label,
         repetitions=repeats,
         cases_per_repetition=len(CASES),
+        polygon_api_required=require_polygon_guard,
         runs=manifests,
         scope="Actual fixed-point ARM9 World::load/save/reset/step through emulated DLDI/FAT, after the interaction replay. No GUI dialogs, allocation-failure injection, transient heap high-water, or physical-console validation.",
     )
@@ -91,5 +107,6 @@ if __name__ == "__main__":
     parser.add_argument("out", type=Path)
     parser.add_argument("--label", default="runtime-improved-world-load")
     parser.add_argument("--repeats", required=True, type=int)
+    parser.add_argument("--require-polygon-guard", action="store_true")
     args = parser.parse_args()
-    check(args.out, args.label, args.repeats)
+    check(args.out, args.label, args.repeats, args.require_polygon_guard)
