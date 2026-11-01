@@ -10,6 +10,7 @@ from pathlib import Path
 
 from analyze_runtime import records as runtime_records, validate_run
 from check_runtime_negative_control import check as check_negative_control
+from signed_length_model import matrix, report as integer_report
 
 PROFILES = ("runtime-modern-fixed-ds-signed", "runtime-improved-signed")
 CONTROL = "runtime-improved-signed-control"
@@ -20,12 +21,13 @@ def signed_record(text, label, legacy=False):
     rows = re.findall(
         r"PPSIGNED,([\w.-]+),(\d+),(\d+),([0-9a-f]{8}),([0-9a-f]{8});", stream
     )
+    model = matrix("nds", legacy)
     expected = (
         label,
-        "78648",
-        "26176" if legacy else "0",
-        "a41ac8af" if legacy else "86e2a12f",
-        "86e2a12f",
+        str(model["cases"]),
+        str(model["failures"]),
+        model["actual_checksum"],
+        model["reference_checksum"],
     )
     if rows != [expected]:
         raise AssertionError(
@@ -93,6 +95,7 @@ def check(out, repeats):
     result = dict(
         repetitions_per_positive_role=repeats,
         cases_per_execution=78648,
+        independent_integer_oracle=integer_report(),
         runs=runs,
         scope="ARM9 Length/Normalize with fixed-point DIV/SQRT in melonDS. Original floating-estimate, corrected fixed-estimate, and deliberate legacy-threshold roles run the shared C++20 signed boundary matrix after interaction timing. Not the full fixed-point range or physical-console validation.",
     )

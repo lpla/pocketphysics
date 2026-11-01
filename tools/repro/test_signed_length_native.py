@@ -8,8 +8,8 @@ from check_signed_length_native import signed_record
 def fixture(legacy=False):
     return (
         "PPSIGNED,specimen,78648,"
-        + ("26176,a41ac8af" if legacy else "0,86e2a12f")
-        + ",86e2a12f;PPSIGNEDLANG,specimen,202002;"
+        + ("26176,b44ec6f9" if legacy else "0,d28443dd")
+        + ",d28443dd;PPSIGNEDLANG,specimen,202002;"
     )
 
 
@@ -29,7 +29,8 @@ class SignedNativeTests(unittest.TestCase):
             fixture() + fixture(),
             fixture().replace("78648", "78647"),
             fixture().replace(",0,", ",1,"),
-            fixture().replace("86e2a12f", "00000000"),
+            fixture().replace("d28443dd", "00000000"),
+            fixture().replace("d28443dd", "86e2a12f"),
             fixture().replace("202002", "201703"),
             fixture().replace("specimen", "other"),
             fixture().split("PPSIGNEDLANG")[0],
@@ -43,7 +44,7 @@ class SignedNativeTests(unittest.TestCase):
         for text in (
             fixture(),
             fixture(True).replace("26176", "1"),
-            fixture(True).replace("a41ac8af", "00000000"),
+            fixture(True).replace("b44ec6f9", "00000000"),
         ):
             with self.subTest(text=text):
                 with self.assertRaises(AssertionError):
