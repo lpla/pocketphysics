@@ -64,9 +64,11 @@ insufficient. This target is separate from the accepted linked-ROM identity.
   The [transactional loader study](world-load-study.md) now validates failed-load
   scene preservation, full-capacity IDs, forward pin references, and saver/pin
   round trips with real application/physics/XML host tests on both systems.
-  The [ARM9 fixed-point/FAT protocol](../research/results/world-load-native/)
-  now passes fifteen cases in three repetitions with independent file readback
-  and unchanged retained allocator usage. Broader native inputs and GUI storage
+  The [guarded ARM9 fixed-point/FAT protocol](../research/results/world-load-native-guarded/)
+  passes fifteen loader and sixteen compiled polygon API cases in three
+  repetitions with independent file readback and unchanged retained allocator
+  usage. It corrects the initial test profile's omitted decomposition transform.
+  Broader native inputs and GUI storage
   remain separate work.
   The [world-save study](world-save-study.md)
   adds real TinyXML/file tests for full-length authors, bounded save-side pin
@@ -76,6 +78,10 @@ insufficient. This target is separate from the accepted linked-ROM identity.
 - **Fixed-point arithmetic:** memory sanitizer coverage does not audit all
   signed shifts, overflows, division boundaries, or hardware arithmetic unit
   ownership. A complete arithmetic contract and boundary matrix remain open.
+  The [signed boundary study](signed-length-study.md) covers 78,648 cases on
+  both hosts and in six ARM9 runs with a deliberate legacy control. An
+  independent integer model reproduces the distinct software/native checksums
+  from division rounding; these boundary results do not cover full ranges.
   This includes force/impulse scale conversions across the application and
   mouse-joint dependency API, response under rapid dragging, and fixed-point
   range safety before proposing any change to physical behavior.

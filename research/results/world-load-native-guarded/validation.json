@@ -1,0 +1,23 @@
+{
+  "analysis_revision": "1a3dd40e59a383d10c1854a6e75ff6aa0dfab738",
+  "verified_utc": "2026-11-04T17:54:34.094091+00:00",
+  "execution_revision": "7e019c7579af6470344188e8aff899e83c4190b0",
+  "independent_builds": [
+    {
+      "profile": "runtime-improved-world-load",
+      "rom_sha256": "43d31835dda07e6d11dd172265b2e5b3c6471c20249efb084600713a74823832",
+      "elf_sha256": "2d60da31f0788d08ad1ca5eec8b14554ec924f3e33365f841e86c851a4640ef0",
+      "independent_match": "1"
+    }
+  ],
+  "selected_release_unchanged": {
+    "nds": "63333ea6766fa07f330fae0eff5e01c219ab8bfda428a730d203b4709a911696",
+    "elf": "75966fcdf83ebf2a2e5c813bbf054528e2bf4da947e8d11e663d84ef5086d614"
+  },
+  "polygon_source_matches_selected_release": {
+    "b2Polygon.cpp": "360d503f3d64e4ffd891334102cece4d9c6356229c8d10128ea8c929d07e9244",
+    "b2Polygon.h": "3b8c6a7485984a3a7cb9a2113f69bf69efc142a54abde24848d00a822eb77944",
+    "b2Triangle.cpp": "ddf0fa8a97be123abe2af441188fb2995cfb2e5b5f893f8adccfcf07dbc26d5a",
+    "b2Triangle.h": "5f452f5d4bb03df2552c5dc5598ecb96105d96a709fa17d29123b0d33653b29c"
+  }
+}

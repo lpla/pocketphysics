@@ -39,7 +39,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def category(path: str) -> tuple[str, str, str]:
-    if path.startswith(("research/results/runtime-fat/", "research/results/world-load/fat/", "research/results/world-load-native/")) and path.endswith("/card.bin"):
+    if path.startswith(("research/results/runtime-fat/", "research/results/world-load/fat/", "research/results/world-load-native/", "research/results/world-load-native-guarded/")) and path.endswith("/card.bin"):
         return (
             "emulated-fat-disk", "no",
             "Generated DLDI/FAT validation output; includes emulator-injected source-built ROM, never an application build input.",

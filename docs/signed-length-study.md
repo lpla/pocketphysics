@@ -34,8 +34,28 @@ The [published clean-source results](../research/results/signed-length/) retain
 matching macOS and Linux numerical outcomes and input hashes, all four role
 streams, and the pinned target compiler's language macro probe.
 
-This is host software-math API coverage. The existing native ARM9 protocol
-still runs the positive 19,662-case matrix. Native signed-vector execution,
-full fixed-point ranges, extreme values, division boundaries, force/impulse
-scales, and complete arithmetic-unit ownership remain separate acceptance work.
-No historical source or selected release arithmetic is changed by this test.
+The [native signed matrix](../research/results/signed-length-native/) now passes
+three original-estimate and three corrected-estimate ARM9 runs, each with
+78,648 cases and zero mismatches. The deliberate legacy control fails exactly
+26,176. Complete runtime gates, including the positive boundary matrix and
+eight arithmetic-preemption cases, are checked alongside signed output.
+
+| Division mode | Reference/corrected checksum | Legacy actual checksum |
+| --- | --- | --- |
+| Host software | `86e2a12f` | `a41ac8af` |
+| ARM9 `div64` | `d28443dd` | `b44ec6f9` |
+
+The independent [integer model](../tools/repro/signed_length_model.py) reproduces
+both families. Software division works at 32 fractional bits before shifting
+to 16; DS division works at 16 fractional bits and truncates toward zero.
+For raw component `-1` and length `6552`, normalization therefore yields
+software `-11` and native `-10`. Shared C++ input hashes match the earlier
+host study. The archive retains the initial checker rejection caused by its
+incorrect host-checksum assumption, plus the corrected analysis revision.
+No firmware arithmetic changed to obtain acceptance.
+
+This establishes the signed boundary protocol under emulation. Full fixed-point
+ranges, extreme values, division boundaries, reciprocal-multiply normalization,
+force/impulse scales, complete arithmetic-unit ownership, and physical-console
+validation remain separate acceptance work. No historical source or selected
+release arithmetic is changed by this test.

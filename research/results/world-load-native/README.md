@@ -1,5 +1,12 @@
 # ARM9 Fixed-Point Sketch Loading Through Emulated FAT
 
+This is the initial native loader checkpoint. Its build omitted the selected
+convex-decomposition `--polygon-guard` transform, despite enabling the compiler
+macro. These fifteen loader cases remain bounded evidence for that earlier
+profile. The [guarded checkpoint](../world-load-native-guarded/) matches all four
+selected decomposition files and repeats these cases plus sixteen compiled
+polygon API controls. Raw files here retain their original identities.
+
 The `runtime-improved-world-load` profile runs the ordinary interaction replay,
 then calls the actual fixed-point `World::load`, saver, reset, and step methods
 on an independently created scene. All file operations use melonDS 1.1's

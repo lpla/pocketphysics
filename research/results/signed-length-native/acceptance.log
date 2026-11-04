@@ -1,0 +1,2 @@
+Negative control: replay gates pass; length corruption is empirically rejected.
+ARM9 signed length: 78648 cases in 6 positive runs; legacy control fails exactly 26176, with complete runtime gates verified.

@@ -1,0 +1,118 @@
+{
+  "repetitions_per_positive_role": 3,
+  "cases_per_execution": 78648,
+  "independent_integer_oracle": {
+    "models": {
+      "software-reference": {
+        "cases": 78648,
+        "failures": 0,
+        "actual_checksum": "86e2a12f",
+        "reference_checksum": "86e2a12f"
+      },
+      "software-legacy": {
+        "cases": 78648,
+        "failures": 26176,
+        "actual_checksum": "a41ac8af",
+        "reference_checksum": "86e2a12f"
+      },
+      "nds-reference": {
+        "cases": 78648,
+        "failures": 0,
+        "actual_checksum": "d28443dd",
+        "reference_checksum": "d28443dd"
+      },
+      "nds-legacy": {
+        "cases": 78648,
+        "failures": 26176,
+        "actual_checksum": "b44ec6f9",
+        "reference_checksum": "d28443dd"
+      }
+    },
+    "rounding_example": {
+      "component": -1,
+      "length": 6552,
+      "software": -11,
+      "nds": -10
+    },
+    "scope": "Raw L1 sums 6552--6554, 16.16 products, integer square root and direct component normalization. Not full-range Fixed arithmetic or reciprocal-multiply normalization."
+  },
+  "runs": [
+    {
+      "iteration": 1,
+      "log_sha256": "fba1cd8fbc875f3cae8da69e7ab5d08e778cf8ee1caa5793b3bcc6a0179ddd84",
+      "runtime_trace_sha256": "fc277bbd0f9182432bddc00c5d561e28accd80ba6e49a226e22c7634d8cd65e7",
+      "label": "runtime-modern-fixed-ds-signed",
+      "cases": 78648,
+      "failures": 0,
+      "actual_checksum": "d28443dd",
+      "reference_checksum": "d28443dd",
+      "cpp_language": 202002
+    },
+    {
+      "iteration": 2,
+      "log_sha256": "71861c3058402330fb38c91303723aea0402272139aea56cb550a5eeba73d100",
+      "runtime_trace_sha256": "fc277bbd0f9182432bddc00c5d561e28accd80ba6e49a226e22c7634d8cd65e7",
+      "label": "runtime-modern-fixed-ds-signed",
+      "cases": 78648,
+      "failures": 0,
+      "actual_checksum": "d28443dd",
+      "reference_checksum": "d28443dd",
+      "cpp_language": 202002
+    },
+    {
+      "iteration": 3,
+      "log_sha256": "81726ada3656944f413ca15823df2d9bb85af0971636b765b32ab4869445a85f",
+      "runtime_trace_sha256": "fc277bbd0f9182432bddc00c5d561e28accd80ba6e49a226e22c7634d8cd65e7",
+      "label": "runtime-modern-fixed-ds-signed",
+      "cases": 78648,
+      "failures": 0,
+      "actual_checksum": "d28443dd",
+      "reference_checksum": "d28443dd",
+      "cpp_language": 202002
+    },
+    {
+      "iteration": 1,
+      "log_sha256": "b16c9671090b03dc530261aada633a1153a275e54db3ed937ccd906d5d41cfc6",
+      "runtime_trace_sha256": "2edb7544e395da7bd300fe37da5e6e37d1b5494c22436f883ae05bc5c8dfb7fc",
+      "label": "runtime-improved-signed",
+      "cases": 78648,
+      "failures": 0,
+      "actual_checksum": "d28443dd",
+      "reference_checksum": "d28443dd",
+      "cpp_language": 202002
+    },
+    {
+      "iteration": 2,
+      "log_sha256": "2ae95a8427e92284f80f235541b6d7eabae427a304416f67fdce5fbbc063eb76",
+      "runtime_trace_sha256": "2edb7544e395da7bd300fe37da5e6e37d1b5494c22436f883ae05bc5c8dfb7fc",
+      "label": "runtime-improved-signed",
+      "cases": 78648,
+      "failures": 0,
+      "actual_checksum": "d28443dd",
+      "reference_checksum": "d28443dd",
+      "cpp_language": 202002
+    },
+    {
+      "iteration": 3,
+      "log_sha256": "e2aff4b131ac801c232f30a87e1ff466db0e29e0b414ee28ec3e491dd8676557",
+      "runtime_trace_sha256": "2edb7544e395da7bd300fe37da5e6e37d1b5494c22436f883ae05bc5c8dfb7fc",
+      "label": "runtime-improved-signed",
+      "cases": 78648,
+      "failures": 0,
+      "actual_checksum": "d28443dd",
+      "reference_checksum": "d28443dd",
+      "cpp_language": 202002
+    },
+    {
+      "iteration": 1,
+      "log_sha256": "2c107eeadf8cd0be8e3590d97f179d21d0e0ac50bd066c3ef5f077025a0c64b6",
+      "label": "runtime-improved-signed-control",
+      "cases": 78648,
+      "failures": 26176,
+      "actual_checksum": "b44ec6f9",
+      "reference_checksum": "d28443dd",
+      "cpp_language": 202002
+    }
+  ],
+  "scope": "ARM9 Length/Normalize with fixed-point DIV/SQRT in melonDS. Original floating-estimate, corrected fixed-estimate, and deliberate legacy-threshold roles run the shared C++20 signed boundary matrix after interaction timing. Not the full fixed-point range or physical-console validation."
+}

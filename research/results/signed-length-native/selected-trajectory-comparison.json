@@ -1,0 +1,13 @@
+{
+  "reference_label": "runtime-improved",
+  "candidate_label": "runtime-improved-signed",
+  "reference_csv_sha256": "d6277a03d8e324ad6e5507ebe52f5f15cb44830c4053516b9b91e8e799ba7134",
+  "candidate_csv_sha256": "9d72c9cd73a2d405684e7b3f8bcadd9b14dd405ae6334eb63e561d5aded1ad2e",
+  "alignment": "physics step and thing index, first repetition; run validators establish within-specimen repetition",
+  "shared_records": 3528,
+  "only_reference": 0,
+  "only_candidate": 0,
+  "differing_records": 0,
+  "first_differences": [],
+  "scope": "Recorded raw transforms, velocities, shape/type/body flags, and awake state. Hidden manifolds and joint parameters are not captured; timing and event alignment are separate."
+}

@@ -103,13 +103,17 @@ checkpoint. These native regressions do not execute the sketch loader.
 
 ## Remaining Acceptance Work
 
-The separate [ARM9 fixed-point/FAT protocol](../research/results/world-load-native/)
-now passes fifteen loading cases in each of three clean melonDS runs, including
+The separate [guarded ARM9 fixed-point/FAT protocol](../research/results/world-load-native-guarded/)
+passes fifteen loading cases and sixteen compiled polygon API cases in each
+of three clean melonDS runs, including
 saved and forward-reference pins, ID 50, malformed files, polygon inputs, and
 50-body scenes. Actual reset/step/save/load cycles run after successful loads.
 Failed loads preserve observed body state and ownership. All cases return to
 the same 290,080 retained allocator bytes; this is not a transient heap peak.
 Independent ROM/ELF pairs match, and the selected release remains unchanged.
+The [initial native checkpoint](../research/results/world-load-native/) omitted
+the selected decomposition transform; it is retained as earlier bounded
+evidence. All four transformed source files now match the selected release.
 
 The FAT readback gate also exposed an emulator-persistence boundary: the older
 SIGTERM runner could lose a buffered host directory update despite successful

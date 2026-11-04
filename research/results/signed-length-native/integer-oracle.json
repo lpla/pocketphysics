@@ -1,0 +1,35 @@
+{
+  "models": {
+    "software-reference": {
+      "cases": 78648,
+      "failures": 0,
+      "actual_checksum": "86e2a12f",
+      "reference_checksum": "86e2a12f"
+    },
+    "software-legacy": {
+      "cases": 78648,
+      "failures": 26176,
+      "actual_checksum": "a41ac8af",
+      "reference_checksum": "86e2a12f"
+    },
+    "nds-reference": {
+      "cases": 78648,
+      "failures": 0,
+      "actual_checksum": "d28443dd",
+      "reference_checksum": "d28443dd"
+    },
+    "nds-legacy": {
+      "cases": 78648,
+      "failures": 26176,
+      "actual_checksum": "b44ec6f9",
+      "reference_checksum": "d28443dd"
+    }
+  },
+  "rounding_example": {
+    "component": -1,
+    "length": 6552,
+    "software": -11,
+    "nds": -10
+  },
+  "scope": "Raw L1 sums 6552--6554, 16.16 products, integer square root and direct component normalization. Not full-range Fixed arithmetic or reciprocal-multiply normalization."
+}
