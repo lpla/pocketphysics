@@ -29,6 +29,13 @@ It is 894,016 bytes, with SHA-256
 The test creates two independent trees and compares complete ROMs, processor
 payloads, ELF files, and executable-provenance reports.
 
+An already available historical toolchain image can be selected with
+`EXACT_IMAGE` set to its full `sha256:` image ID or repository digest. The
+builders inspect that immutable local reference and reuse it, which permits
+reconstruction when the pinned package snapshot is unavailable. Record the
+image identity with the results. Tag names retain the normal Dockerfile build
+path; toolchain archive hashes and all output-identity gates still apply.
+
 The application starts from v0.6 revision `e9b621e`, with missing source and
 assets supplied by the 2010 source-tree repair `3e538e0` and the audited
 [reconstruction corpus](../research/reconstruction/v06/README.md). Historical

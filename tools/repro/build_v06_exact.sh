@@ -71,8 +71,13 @@ for icon in icon_back icon_delete_file icon_load icon_move icon_save; do
 done
 patch -d "$OUT/src" -p1 < "$ROOT/research/reconstruction/v06/application.patch"
 
-docker build --platform linux/amd64 -q -t "$IMAGE" \
-    -f "$ROOT/tools/repro/exact/Dockerfile" "$ROOT/tools/repro/exact" >/dev/null
+if [[ "$IMAGE" =~ ^sha256:[0-9a-f]{64}$ || "$IMAGE" =~ ^.+@sha256:[0-9a-f]{64}$ ]]; then
+    docker image inspect "$IMAGE" >/dev/null
+    echo "Using locally available exact-image digest: $IMAGE"
+else
+    docker build --platform linux/amd64 -q -t "$IMAGE" \
+        -f "$ROOT/tools/repro/exact/Dockerfile" "$ROOT/tools/repro/exact" >/dev/null
+fi
 
 normalize_permissions() {
     docker run --rm --platform linux/amd64 \
