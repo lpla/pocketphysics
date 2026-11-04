@@ -47,6 +47,7 @@ case "$PROFILE" in
         cp "$ROOT/tools/repro/runtime_source/pp_runtime_script.h" "$SRC/arm9/source/"
         cp "$ROOT/tools/repro/runtime_source/pp_runtime_math_cases.h" "$SRC/arm9/source/"
         cp "$ROOT/tools/repro/runtime_source/pp_world_load_validation.h" "$SRC/arm9/source/"
+        cp "$ROOT/tools/repro/runtime_source/pp_world_removal_validation.h" "$SRC/arm9/source/"
         cp "$ROOT/tools/repro/benchmark_source/pp_length_validation.h" "$SRC/arm9/source/"
         cp "$ROOT/tools/repro/benchmark_source/pp_signed_length_validation.h" "$SRC/arm9/source/"
         cp "$ROOT/tools/repro/benchmark_source/pp_polygon_validation.h" "$SRC/arm9/source/"

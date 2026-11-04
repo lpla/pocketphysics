@@ -10,6 +10,12 @@
 #ifdef PP_RUNTIME_SIGNED_LENGTH_VALIDATION
 #include "pp_signed_length_validation.h"
 #endif
+#ifdef PP_RUNTIME_REMOVAL_VALIDATION
+#include <malloc.h>
+#define PP_REMOVAL_PHYSICS(w) ((w).ppRuntimePhysicsWorld())
+#define PP_REMOVAL_MOUSE(w) ((w).ppRuntimeHasMouseJoint())
+#include "pp_world_removal_validation.h"
+#endif
 #ifdef TARGET_FLOAT32_IS_FIXED
 #include "pp_length_validation.h"
 #endif
@@ -295,6 +301,24 @@ void ppRuntimePoll()
     snprintf(signedLine,sizeof(signedLine),"PPSIGNEDLANG,%s,%lu;",PP_RUNTIME_LABEL,(unsigned long)__cplusplus);
     write(signedLine);
 #endif
+    unsigned removalFailures=0;
+#ifdef PP_RUNTIME_REMOVAL_VALIDATION
+    for(unsigned i=0; i<ppRemovalCaseCount; ++i)
+    {
+        unsigned before=mallinfo().uordblks;
+        bool passed=ppValidateRemovalCase(i);
+        unsigned after=mallinfo().uordblks;
+        if(!passed || before != after) ++removalFailures;
+        char line[160];
+        snprintf(line,sizeof(line),"PPREMOVE,%s,%s,%d,%u,%u;",PP_RUNTIME_LABEL,
+                 ppRemovalCases[i],passed ? 1 : 0,before,after);
+        write(line);
+    }
+    char removalLine[96];
+    snprintf(removalLine,sizeof(removalLine),"PPREMOVESUMMARY,%s,%u,%u;",
+             PP_RUNTIME_LABEL,ppRemovalCaseCount,removalFailures);
+    write(removalLine);
+#endif
     unsigned mathFailures=validateArithmetic();
     metric("vblank_handler",irqStat,kFrameTicks); metric("vblank_interval",intervalStat,kFrameTicks);
     metric("physics_elapsed",physicsElapsed,kFrameTicks); metric("physics_foreground",physicsCPU,kFrameTicks);
@@ -323,7 +347,7 @@ void ppRuntimePoll()
     scalar("length_boundary_reference_checksum",lengthReference);
     if(output && fflush(output)!=0) writeFailed=true;
     scalar("log_write_error",writeFailed,!writeFailed);
-    scalar("runtime_complete",1,script.valid && !overflow && !writeFailed && !mathFailures && !lengthFailures && !loadFailures && !signedFailures);
+    scalar("runtime_complete",1,script.valid && !overflow && !writeFailed && !mathFailures && !lengthFailures && !loadFailures && !signedFailures && !removalFailures);
     if(output) {
         int closeStatus=fclose(output); output=0;
 #ifdef PP_RUNTIME_WORLD_LOAD_VALIDATION

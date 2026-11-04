@@ -46,7 +46,7 @@ PROFILE_KIND="$BUILD_PROFILE"
 case "$BUILD_PROFILE" in
     runtime-modern) PROFILE_KIND=bench-modern ;;
     runtime-modern-fixed-ds|runtime-modern-fixed-ds-arm|runtime-modern-fixed-ds-picking|runtime-modern-fixed-ds-signed) PROFILE_KIND=bench-modern-fixed-ds ;;
-    runtime-improved|runtime-improved-irq-control|runtime-improved-length-control|runtime-improved-world-load|runtime-improved-signed|runtime-improved-signed-control) PROFILE_KIND=bench-improved ;;
+    runtime-improved|runtime-improved-irq-control|runtime-improved-length-control|runtime-improved-world-load|runtime-improved-signed|runtime-improved-signed-control|runtime-improved-removal) PROFILE_KIND=bench-improved ;;
 esac
 case "$PROFILE_KIND" in
     repro)
@@ -494,6 +494,9 @@ case "$BUILD_PROFILE" in
         PROFILE_DEFS=("${runtime_defs[@]}" -DPP_RUNTIME_REPLAY "-DPP_RUNTIME_LABEL=\"$BUILD_PROFILE\"")
         if [[ "$BUILD_PROFILE" == runtime-improved-world-load ]]; then
             PROFILE_DEFS+=(-DPP_RUNTIME_WORLD_LOAD_VALIDATION)
+        fi
+        if [[ "$BUILD_PROFILE" == runtime-improved-removal ]]; then
+            PROFILE_DEFS+=(-DPP_RUNTIME_REMOVAL_VALIDATION)
         fi
         case "$BUILD_PROFILE" in
             runtime-modern-fixed-ds-signed|runtime-improved-signed|runtime-improved-signed-control)

@@ -3,6 +3,8 @@
 from pathlib import Path
 import sys
 
+from patch_removal_source import patch as patch_removal
+
 
 def replace(path, old, new):
     text = path.read_text()
@@ -307,6 +309,7 @@ def patch(src):
         "\tdouble rot;",
         "#ifdef PP_RUNTIME_FIXES\n\tdouble rot = 0;\n#else\n\tdouble rot;\n#endif",
     )
+    patch_removal(src)
 
 
 if __name__ == "__main__":

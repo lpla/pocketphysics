@@ -53,6 +53,7 @@ python3 "$ROOT/tools/repro/transform_convex_decomposition.py" \
 python3 "$ROOT/tools/repro/test_world_load.py" "$OUT" "$OUT/world-load" \
     --box2d "$OUT/deps/box2d-2.0.1" --convex "$OUT/deps/convex-decomposition" \
     --tinyxml "$OUT/world-save/tinyxml"
+python3 "$ROOT/tools/repro/test_world_removal.py" "$OUT" "$OUT/world-load" "$OUT/world-removal"
 python3 "$ROOT/tools/repro/test_length_threshold.py" "$OUT/deps/box2d-2.0.1" "$OUT/length-threshold"
 python3 "$ROOT/tools/repro/test_signed_length.py" "$OUT/deps/box2d-2.0.1" "$OUT/signed-length"
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/test_velocity_gate.py" "$OUT/deps/box2d-2.0.1"
@@ -82,6 +83,7 @@ python3 "$ROOT/tools/repro/test_compare_runtime_bodies.py"
 python3 "$ROOT/tools/repro/test_world_load_native.py"
 python3 "$ROOT/tools/repro/test_signed_length_native.py"
 python3 "$ROOT/tools/repro/test_signed_length_model.py"
+python3 "$ROOT/tools/repro/test_world_removal_native.py"
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 -m py_compile "$ROOT"/tools/repro/*.py
 python3 "$ROOT/tools/repro/check_markdown_links.py"
 bash -n "$ROOT"/tools/repro/*.sh
