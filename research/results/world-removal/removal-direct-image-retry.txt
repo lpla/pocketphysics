@@ -1,0 +1,2 @@
+Interrupted the task-owned historical Docker rebuild after its snapshot APT fetch stalled for over five minutes; the same snapshot URL returns HTTP200/151074 bytes in the preserved image. No toolchain source/version change. Retrying the same command.
+[2231]

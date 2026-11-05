@@ -73,8 +73,13 @@ insufficient. This target is separate from the accepted linked-ROM identity.
   The [world-save study](world-save-study.md)
   adds real TinyXML/file tests for full-length authors, bounded save-side pin
   lookup, and preserving files on two early failures. Whole-world/dependency/XML
-  allocation failures, transient heap measurements, gravity serialization, and
-  interactive removal ownership remain open.
+  allocation failures, transient heap measurements, and gravity serialization
+  remain open. The [removal ownership study](world-removal-study.md) now repairs
+  the full-capacity shift, dragged-body destruction, attached-pin ownership and
+  deferred references. Seventeen cases and three pre-repair controls pass on
+  both hosts with Linux leak detection; three native repetitions pass the
+  shared matrix with unchanged retained heap. Full GUI pointer lifetimes and
+  ownership transitions still require broader coverage.
 - **Fixed-point arithmetic:** memory sanitizer coverage does not audit all
   signed shifts, overflows, division boundaries, or hardware arithmetic unit
   ownership. A complete arithmetic contract and boundary matrix remain open.

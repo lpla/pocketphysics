@@ -57,9 +57,22 @@ summary, repeated agreement, and the full ordinary runtime gates.
 REPEATS=3 tools/repro/test_world_removal_native.sh
 ```
 
-Clean-source cross-host and repeated native acceptance are required before
-promoting this implementation as a validated checkpoint. Retained allocator
-usage does not bound transient peaks. This protocol does not establish all
-GUI pointer lifetimes, arbitrary allocation-failure recovery, complete physics
-equivalence, or physical Nintendo DS behavior. These remain on the
-[worklist](research-worklist.md).
+The [clean-source acceptance archive](../research/results/world-removal/)
+retains all seventeen cases and three specific controls on both hosts,
+including Linux leak detection, plus three native repetitions. Each host also
+passes 163 unit tests in 27 suites and the dialog, saver, and loader regression
+matrices. Source, shared matrix, and dependency hashes match across hosts.
+
+Every native case returns to 288,940 retained allocator bytes. Independent
+release and instrumented ROM/ELF pairs match, all 3,528 recorded interaction
+body states match the preceding selected specimen, and twelve refreshed direct
+comparison runs pass with zero timing spread. Host/native qualification is
+bound to `612d875`; the direct refresh at `2f3b14e` changes only historical-image
+selection and its documentation. Production application/physics source is
+unchanged between those revisions.
+
+Retained allocator usage does not bound transient peaks. This protocol does
+not establish all GUI pointer lifetimes, arbitrary allocation-failure recovery,
+complete physics equivalence, or physical Nintendo DS behavior. These remain
+on the [worklist](research-worklist.md), together with full public CI before
+promotion.

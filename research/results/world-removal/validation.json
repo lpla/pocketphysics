@@ -1,0 +1,74 @@
+{
+  "source_revision": "612d875449bfba35709d76b7f88c1c9538ed301e",
+  "verified_utc": "2026-11-04T18:14:13.506389+00:00",
+  "source_tree_clean": true,
+  "cross_host_source_and_dependency_hashes_match": true,
+  "unit_tests_per_host": 163,
+  "unit_suites_per_host": 27,
+  "removal_cases_per_host": 17,
+  "pre_repair_controls_per_host": 3,
+  "native_repetitions": 3,
+  "native_cases_per_repetition": 17,
+  "independent_builds": [
+    {
+      "profile": "perf",
+      "independent_match": true,
+      "nds_sha256": "be5796037a7514cfe959036533fa7b44b525e7ec38a3b44a6af3026297e5394c",
+      "elf_sha256": "5c93eb32ff09e8cb1cc10e5bac2c9dd359eb16bc3ee1f3b18aa6d17cfd58b103",
+      "rom_size_bytes": 821248
+    },
+    {
+      "profile": "runtime-improved-removal",
+      "independent_match": true,
+      "nds_sha256": "7e935bc48b432cdad74880989e9d156ce544bb5f352dde0c4d6c64cf1c77b04e",
+      "elf_sha256": "48e75a93e658a46443bff21a9148a51a67feef0f904991c0d9d8e9a1e8918547",
+      "rom_size_bytes": 799744
+    }
+  ],
+  "scope": "Host ASan/UBSan plus Linux leaks and emulated fixed-point ARM9 protocol. Full GUI pointer lifetimes, allocation-failure coverage, transient peaks and physical hardware remain separate.",
+  "historical_fresh_build": {
+    "pocketphysics.nds": "9e0f44b5bc817ea0c91ab889abcbc64c0f09f2439208679f67542a77bce4de64",
+    "pocketphysics.arm9": "0fd7bb49061be1d25dfa09dda2185c68ca61d149f76c67a93707971aab7ecb89",
+    "pocketphysics.arm7": "b8ddd521ce08eec45adfaf263828f21d950eeb03c87e664e0da71a3ba71c23ec"
+  },
+  "frozen_controls_match_previous": {
+    "bench-historical": "b15a03660711d17ca68a29d00e701c7f7cc276f964d6b41af166655270b14d23",
+    "bench-modern": "656d1973598781d683769bea246d30b91125be47db4536b3f1116f325e24c530",
+    "bench-modern-fixed-ds": "b74277d12c4406824193af4637e50cb2a4df800a6d12f9aebac5830d6464d9e1"
+  },
+  "changes_after_host_native_qualification": [
+    "docs/build-guide.md",
+    "tools/repro/build_v06_exact.sh",
+    "tools/repro/build_v06_exact_benchmark.sh"
+  ],
+  "application_and_physics_unchanged_after_qualification": true,
+  "direct_build_revision": "2f3b14ea6eeb3d2c32fed5955da4efe44649be41",
+  "direct_repetitions_per_role": 3,
+  "direct_total_runs": 12,
+  "direct_result_records": 276,
+  "direct_timing_spread_percent": 0,
+  "direct_execution_metadata": {
+    "configuration": {
+      "portable_state": "isolated per run",
+      "seed_path": "tools/repro/emulators/melonds/melonDS.toml",
+      "seed_sha256": "262bd969d66f7e3deb085b61c67642133eed5d4f2f6c30d746ef4dce4e05ed23",
+      "snapshots": "runs/<label>.<iteration>/melonDS.{input,final}.toml"
+    },
+    "different_state_labels": [],
+    "docker_image": "pocketphysics-melonds:1.1",
+    "docker_image_id": "sha256:77e5e6178db8ef59542a02436d6231ccab5756fb8a80115902e2bb0be419f6c3",
+    "docker_platform": "linux/amd64",
+    "duration_limit_seconds": 12,
+    "emulator": "melonds",
+    "emulator_version": "1.1 (official AppImage x86_64)",
+    "equivalent_to": null,
+    "git_commit": "2f3b14ea6eeb3d2c32fed5955da4efe44649be41",
+    "max_timing_spread_percent": 0.0,
+    "protocol": "integration",
+    "repeats": 3,
+    "require_correctness": false,
+    "schema": 1,
+    "working_tree_dirty": false
+  },
+  "archive_rechecked_utc": "2026-11-05T10:22:47.358741+00:00"
+}

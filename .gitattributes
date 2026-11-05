@@ -42,3 +42,5 @@ research/results/world-load-native-guarded/** -text -whitespace
 research/results/world-load-native-guarded/README.md text whitespace
 research/results/signed-length-native/** -text -whitespace
 research/results/signed-length-native/README.md text whitespace
+research/results/world-removal/** -text -whitespace
+research/results/world-removal/README.md text whitespace

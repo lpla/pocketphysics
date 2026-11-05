@@ -1,0 +1,164 @@
+Storage dialogs: 284 host cases; guarded paths pass and all controls fail as intended.
+World XML save: 534 host cases; all guarded paths and specific controls pass.
+World XML load: 183 guarded cases and three specific controls passed.
+World removal: 17 ownership cases and three specific controls passed.
+Length/normalization boundary: 19662 cases; corrected/reference match, legacy has 6544 failures.
+Signed length: 78648 cases; reference/correction match, legacy fails 26176; C++17 language control diagnosed.
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.016s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.536s
+
+OK
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 1.249s
+
+OK
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.015s
+
+OK
+In file included from /Users/leopoldo.pla/pocketphysics/tools/repro/melonds_config_validation.cpp:1:
+In file included from research-artifacts/test/removal-clean-macos/melonds-config/source/src/frontend/qt_sdl/toml/toml.hpp:40:
+In file included from research-artifacts/test/removal-clean-macos/melonds-config/source/src/frontend/qt_sdl/toml/toml11/literal.hpp:4:
+research-artifacts/test/removal-clean-macos/melonds-config/source/src/frontend/qt_sdl/toml/toml11/fwd/literal_fwd.hpp:22:26: warning: identifier '_toml' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   22 | ::toml::value operator"" _toml(const char* str, std::size_t len);
+      |               ~~~~~~~~~~~^~~~~
+      |               operator""_toml
+In file included from /Users/leopoldo.pla/pocketphysics/tools/repro/melonds_config_validation.cpp:1:
+In file included from research-artifacts/test/removal-clean-macos/melonds-config/source/src/frontend/qt_sdl/toml/toml.hpp:40:
+In file included from research-artifacts/test/removal-clean-macos/melonds-config/source/src/frontend/qt_sdl/toml/toml11/literal.hpp:7:
+research-artifacts/test/removal-clean-macos/melonds-config/source/src/frontend/qt_sdl/toml/toml11/impl/literal_impl.hpp:118:12: warning: identifier '_toml' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+  118 | operator"" _toml(const char* str, std::size_t len)
+      | ~~~~~~~~~~~^~~~~
+      | operator""_toml
+2 warnings generated.
+seeded lookup: typed and serializable
+untyped lookup rejection: [error] toml::serializer: toml::basic_value does not have any valid type.
+ --> unknown file
+
+materialized default: serializable
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.006s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 1.095s
+
+OK
+lib.a: 2 source-built members verified; historical order restored
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.005s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.012s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.022s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.023s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.037s
+
+OK
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.872s
+
+OK
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 1.316s
+
+OK
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.614s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.011s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.466s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.484s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 1.273s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+Verified 532 local links against the published Git tree.
+Historical source transforms and instrumentation unit tests passed.

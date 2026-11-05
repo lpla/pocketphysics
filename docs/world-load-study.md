@@ -129,6 +129,9 @@ universal out-of-memory recovery. Staging also increases transient memory use,
 which still needs allocation high-water measurements with dense scenes.
 
 The saver still emits its historical default gravity fields rather than the
-current world gravity. Arbitrary material-property restoration, complete
-physics equivalence, and the separate interactive removal/ownership paths stay
+current world gravity. A future correction must also preserve fixed-point
+precision through decimal serialization and readback. The separate
+[removal ownership repair](world-removal-study.md) now passes cross-host
+sanitizer/leak and native pin/drag/deferred-work cases. Broader GUI lifetimes,
+arbitrary material-property restoration and complete physics equivalence stay
 on the [research worklist](research-worklist.md).

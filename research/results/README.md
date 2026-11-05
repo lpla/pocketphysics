@@ -23,7 +23,8 @@ arithmetic preemption. It predates the fixed-length threshold correction.
 
 ## Primary melonDS Comparison
 
-- [Current transactional loader: 183 cases and three controls per host, independent identities, and 18 replay/logging runs](world-load/)
+- [Current removal ownership: seventeen cases and three controls per host, three ARM9 repetitions, independent identities, and twelve direct comparison runs](world-removal/)
+- [Transactional loader checkpoint: 183 cases and three controls per host, independent identities, and 18 replay/logging runs](world-load/)
 - [Guarded ARM9 fixed-point sketch loading: fifteen loader and sixteen polygon API cases in three FAT/debug repetitions](world-load-native-guarded/)
 - [Initial ARM9 loader checkpoint: earlier decomposition transform, retained as bounded evidence](world-load-native/)
 - [Signed ARM9 length/normalization: six positive runs, legacy control, and independent division-mode oracle](signed-length-native/)
@@ -56,7 +57,7 @@ uses floating point, so the table does not isolate dependency-update effects.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Historical release | 5,471 | 2,805 | 278,893 | 554,829 | 0 | 0 | 14,400 |
 | Modern source port | 12,286 | 3,015 | 584,579 | 904,349 | 102 | 87 | 14,400 |
-| Improved source port | 6,219 | 1,554 | 110,875 | 557,014 | 0 | 0 | 0 |
+| Improved source port | 6,202 | 1,551 | 111,133 | 556,976 | 0 | 0 | 0 |
 
 Relative to the modern source port, the improved profile reduces physics time
 by 81.0% and complete-frame time by 38.4%. It removes the reproduced hit-test
@@ -65,14 +66,14 @@ already synchronized at the 60 Hz floor, so its 0.4% lower frame total is not
 interpreted as greater CPU headroom; the improved profile is substantially
 faster in physics and hit testing.
 
-The improved row uses the [current world-load comparison](world-load/).
+The improved row uses the [current removal comparison](world-removal/).
 Earlier [length-corrected](length-correction/) and [polygon-guarded](polygon-promotion/)
 checkpoints retain their own source and ROM identities. The length correction
 reproduced its preceding 276 direct records after excluding ROM hash/size fields;
-the subsequent dialog, world-save, and world-load corrections have small timing
+the subsequent dialog, world-save, world-load, and removal corrections have small timing
 changes in different binary layouts. The direct workload does not execute
-storage dialogs, serialize XML, or load sketches, so those changes
-are not attributed to storage-call execution. The promotion record retains
+storage dialogs, serialize XML, load sketches, or run the dedicated removal
+matrix, so those changes are not attributed to those calls. The promotion record retains
 strict versus tolerant deadline and numeric-mode limits.
 
 The historical specimen in this dataset was instrumented from the

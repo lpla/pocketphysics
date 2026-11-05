@@ -1,0 +1,8 @@
+patching file 'arm9/source/canvas.cpp'
+patching file 'arm9/source/defines.h'
+patching file 'arm9/source/main.cpp'
+patching file 'arm9/source/thing.cpp'
+patching file 'arm9/source/thing.h'
+patching file 'arm9/source/tobkit/loaddialog.cpp'
+patching file 'arm9/source/world.cpp'
+ERROR: failed to build: failed to solve: Canceled: context canceled
