@@ -16,7 +16,16 @@ CONTROL_ROM="$(python3 -c 'from pathlib import Path; import sys; print(Path(sys.
 case "$OUT" in "$ROOT"/*) container_out="/workspace/${OUT#$ROOT/}" ;; *) exit 1 ;; esac
 case "$CONTROL_ROM" in "$ROOT"/*) container_rom="/workspace/${CONTROL_ROM#$ROOT/}" ;; *) exit 1 ;; esac
 mkdir -p "$OUT/logs" "$OUT/runs"
-docker build --platform linux/amd64 -q -t "$IMAGE" "$ROOT/tools/repro/emulators/melonds" > /dev/null
+if [[ -n "${MELONDS_IMAGE_ID:-}" ]]; then
+    if [[ ! "$MELONDS_IMAGE_ID" =~ ^sha256:[0-9a-f]{64}$ ]] ||
+       [[ "$(docker image inspect "$MELONDS_IMAGE_ID" --format '{{.Id}}')" != "$MELONDS_IMAGE_ID" ]]; then
+        echo "MELONDS_IMAGE_ID must be the full ID of an available local image" >&2
+        exit 1
+    fi
+    IMAGE="$MELONDS_IMAGE_ID"
+else
+    docker build --platform linux/amd64 -q -t "$IMAGE" "$ROOT/tools/repro/emulators/melonds" > /dev/null
+fi
 for iteration in $(seq 1 "$REPEATS"); do
     run="$OUT/runs/$LABEL.$iteration"
     mkdir "$run"
@@ -63,6 +72,6 @@ r=dict(schema=2,protocol='runtime-fat',git_commit=subprocess.check_output(['git'
        docker_image=sys.argv[5],docker_image_id=subprocess.check_output(['docker','image','inspect',sys.argv[5],'--format','{{.Id}}'],text=True).strip(),
        rom_sha256=hashlib.sha256(rom.read_bytes()).hexdigest(),rom_size_bytes=rom.stat().st_size,
        configuration='Independent FAT image and fully seeded DLDI configuration per repetition; no folder synchronization.',
-       termination='SIGINT requests the pinned Qt frontend shutdown; Xvfb remains alive until the emulator exits; SIGKILL fallback after ten seconds is rejected.')
+       termination='SIGINT requests normal Qt frontend shutdown; Xvfb remains alive until the emulator exits; SIGKILL fallback after ten seconds is rejected.')
 (out/'metadata.json').write_text(json.dumps(r,indent=2)+'\n')
 PY

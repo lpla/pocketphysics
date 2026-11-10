@@ -1,5 +1,35 @@
 # Physical Nintendo DS Validation
 
+## Start with one short play test
+
+Use a DS and a homebrew launcher or flashcart that already runs `.nds` files.
+Keep a backup of the card and use a fresh sketch name such as `pp-test`. Copy
+the improved game file to the card as `PocketPhysics-improved.nds`, eject the
+card, and start it from your usual launcher. The [build guide](build-guide.md#selected-improved-port)
+identifies the current game file and its checksum. The build is a regular
+homebrew application launched through the card's existing setup.
+
+1. Draw a solid platform and a movable shape above it. Press play and check
+   that the shape falls and collides. Pause, drag a shape, and use stop to
+   return to the starting layout. Note how touch, both screens, and the sound
+   effects behave.
+2. Open **Save** on the right toolbar, enter `pp-test`, and accept. Draw one
+   more shape. Open **Load**, select the saved sketch by its name or preview,
+   and check that the extra shape disappears. Save it again and try **No**
+   at the overwrite prompt, then reopen the sketch to check the saved copy.
+3. Power the DS off normally, restart, and reopen `pp-test`. This checks
+   that the save survived a restart. On the card, the sketch lives in
+   `data/pocketphysics/sketches/`, or in `pocketphysics/sketches/` on a setup
+   with the older directory. Keep a copy of `pp-test.pp` if saving worked.
+4. Send the console model, flashcart or launcher name and version, game
+   filename or checksum, and a short pass/fail note for each step. If something
+   stops working, record the last tap and what appeared on each screen. A
+   short phone video can help with sound or display issues.
+
+If the app starts but saving fails, report that separately from the play
+checks. Flashcart storage access is one of the things this test is meant to
+check. The measured benchmark below is a separate session you can run later.
+
 melonDS is the pre-hardware baseline, but it cannot establish Nintendo DS cache,
 bus, flashcart, firmware, or display behavior. The benchmark ROMs therefore
 write the same in-ROM records to FAT for physical collection.
