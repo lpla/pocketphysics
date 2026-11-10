@@ -6,6 +6,7 @@ REPEATS="${REPEATS:-3}"
 DURATION="${MELONDS_FAT_DURATION:-45}"
 LABEL="${LABEL:-runtime-improved}"
 IMAGE="${BENCH_IMAGE:-pocketphysics-melonds:1.1}"
+CONFIG="${MELONDS_CONFIG:-$ROOT/tools/repro/emulators/melonds/melonDS.toml}"
 if [[ -z "${CONTROL_ROM:-}" ]]; then
     BUILD_PROFILE=runtime-improved OUT="$ROOT/research-artifacts/build/runtime-fat" \
         "$ROOT/tools/repro/build_v06_blocksds.sh"
@@ -30,7 +31,7 @@ for iteration in $(seq 1 "$REPEATS"); do
     run="$OUT/runs/$LABEL.$iteration"
     mkdir "$run"
     container_run="$container_out/runs/$LABEL.$iteration"
-    python3 - "$ROOT/tools/repro/emulators/melonds/melonDS.toml" "$run/seed.toml" "$container_run/card.bin" <<'PY'
+    python3 - "$CONFIG" "$run/seed.toml" "$container_run/card.bin" <<'PY'
 from pathlib import Path
 import sys
 source=Path(sys.argv[1]).read_text()
@@ -62,7 +63,7 @@ PY
 done
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/analyze_runtime_fat.py" \
     "$OUT" "$CONTROL_ROM" --repeats "$REPEATS" --label "$LABEL" --graceful-shutdown
-python3 - "$OUT" "$CONTROL_ROM" "$REPEATS" "$DURATION" "$IMAGE" <<'PY'
+python3 - "$OUT" "$CONTROL_ROM" "$REPEATS" "$DURATION" "$IMAGE" "$CONFIG" <<'PY'
 from pathlib import Path
 import hashlib,json,subprocess,sys
 out,rom=map(Path,sys.argv[1:3])
@@ -70,6 +71,7 @@ r=dict(schema=2,protocol='runtime-fat',git_commit=subprocess.check_output(['git'
        working_tree_dirty=bool(subprocess.check_output(['git','status','--porcelain'],text=True).strip()),
        emulator='melonds',repeats=int(sys.argv[3]),duration_limit_seconds=int(sys.argv[4]),
        docker_image=sys.argv[5],docker_image_id=subprocess.check_output(['docker','image','inspect',sys.argv[5],'--format','{{.Id}}'],text=True).strip(),
+       configuration_seed_sha256=hashlib.sha256(Path(sys.argv[6]).read_bytes()).hexdigest(),
        rom_sha256=hashlib.sha256(rom.read_bytes()).hexdigest(),rom_size_bytes=rom.stat().st_size,
        configuration='Independent FAT image and fully seeded DLDI configuration per repetition; no folder synchronization.',
        termination='SIGINT requests normal Qt frontend shutdown; Xvfb remains alive until the emulator exits; SIGKILL fallback after ten seconds is rejected.')
