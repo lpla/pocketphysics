@@ -165,9 +165,9 @@ static void checkInput(World &world, const char *filename)
                 require(pin->getThing(j) == ids[id],"input-endpoint-id");
             }
         }
-    float gx = DEFAULT_GRAVITY, gy = 0;
-    element->QueryFloatAttribute("gravity_x",&gx);
-    element->QueryFloatAttribute("gravity_y",&gy);
+    double gx = DEFAULT_GRAVITY, gy = 0;
+    element->QueryDoubleAttribute("gravity_x",&gx);
+    element->QueryDoubleAttribute("gravity_y",&gy);
     require(world.gravity_x == float32(gy) && world.gravity_y == float32(gx),"gravity-axis-format");
 }
 
@@ -219,9 +219,13 @@ int main(int argc, char **argv)
             world.step();
             world.reset(true);
             checkScene(world,count);
+            float32 gravityX, gravityY;
+            world.getGravity(&gravityX,&gravityY);
             char saved[] = "roundtrip.pp", thumbnail[] = "fixture-thumbnail";
             world.save(saved,thumbnail);
             require(world.load(saved),"saver-roundtrip");
+            require(world.gravity_x == gravityX && world.gravity_y == gravityY,
+                    "gravity-roundtrip");
             checkScene(world,count);
             checkInput(world,saved);
         }

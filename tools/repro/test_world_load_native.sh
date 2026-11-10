@@ -14,7 +14,7 @@ MELONDS_FAT_DURATION="${MELONDS_NATIVE_LOAD_DURATION:-90}" \
 LABEL="$LABEL" REPEATS="$REPEATS" CONTROL_ROM="$first/pocketphysics-v0.6-blocksds.nds" OUT="$OUT" \
     "$ROOT/tools/repro/test_runtime_fat.sh"
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/check_world_load_native.py" \
-    "$OUT" --label "$LABEL" --repeats "$REPEATS" --require-polygon-guard
+    "$OUT" --label "$LABEL" --repeats "$REPEATS" --require-polygon-guard --require-gravity-roundtrip
 printf 'profile,rom_sha256,elf_sha256,independent_match\n%s,%s,%s,1\n' "$LABEL" \
     "$(shasum -a 256 "$first/pocketphysics-v0.6-blocksds.nds" | awk '{print $1}')" \
     "$(shasum -a 256 "$first/pocketphysics-v0.6-blocksds.elf" | awk '{print $1}')" > "$OUT/independent-builds.csv"

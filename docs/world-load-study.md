@@ -128,9 +128,11 @@ are not yet injected; the bounded object-allocation controls do not establish
 universal out-of-memory recovery. Staging also increases transient memory use,
 which still needs allocation high-water measurements with dense scenes.
 
-The saver still emits its historical default gravity fields rather than the
-current world gravity. A future correction must also preserve fixed-point
-precision through decimal serialization and readback. The separate
+The selected saver writes the current gravity on both axes, using the same
+axis order as older sketches. It writes enough decimal digits to preserve
+the fixed-point value on readback. Old files that omit gravity still load
+with the default. The host and ARM9 fixtures check a non-default gravity
+pair through the actual save and load methods. The separate
 [removal ownership repair](world-removal-study.md) now passes cross-host
 sanitizer/leak and native pin/drag/deferred-work cases. Broader GUI lifetimes,
 arbitrary material-property restoration and complete physics equivalence stay

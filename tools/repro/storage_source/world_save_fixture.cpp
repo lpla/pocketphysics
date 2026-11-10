@@ -52,6 +52,7 @@ struct Pin : Thing {
 struct World {
     int n_things = 0;
     Thing *things[50] = {};
+    float gravity_x = 0, gravity_y = DEFAULT_GRAVITY;
     const char *getSketchSaveDirectory() const;
     void save(char *, char *);
 };

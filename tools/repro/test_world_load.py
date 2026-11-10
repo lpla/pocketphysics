@@ -199,6 +199,17 @@ def case_matrix():
             count=1,
         )
     )
+    cases.append(
+        dict(
+            name="precise-custom-gravity",
+            xml=sketch(
+                "",
+                gravity='gravity_x="-257.000030517578125" gravity_y="129.0000152587890625"',
+            ),
+            expected=True,
+            count=0,
+        )
+    )
     for closed, vertices in (
         (0, [(0, 0), (30, 0)]),
         (1, [(0, 0), (30, 0), (30, 30), (0, 30)]),

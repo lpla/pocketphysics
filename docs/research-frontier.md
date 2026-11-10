@@ -73,8 +73,9 @@ insufficient. This target is separate from the accepted linked-ROM identity.
   The [world-save study](world-save-study.md)
   adds real TinyXML/file tests for full-length authors, bounded save-side pin
   lookup, and preserving files on two early failures. Whole-world/dependency/XML
-  allocation failures, transient heap measurements, and gravity serialization
-  remain open. The [removal ownership study](world-removal-study.md) now repairs
+  allocation failures and transient heap measurements remain open. The selected
+  saver preserves [custom gravity](world-load-study.md). The [removal ownership
+  study](world-removal-study.md) now repairs
   the full-capacity shift, dragged-body destruction, attached-pin ownership and
   deferred references. Seventeen cases and three pre-repair controls pass on
   both hosts with Linux leak detection; three native repetitions pass the

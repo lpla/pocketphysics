@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT="$(git rev-parse --show-toplevel)"
 OUT_A="$ROOT/research-artifacts/build/perf-check-a"
 OUT_B="$ROOT/research-artifacts/build/perf-check-b"
-EXPECTED_SHA="be5796037a7514cfe959036533fa7b44b525e7ec38a3b44a6af3026297e5394c"
+EXPECTED_SHA="9b76476812ce8b1d7ca89a28ad37dbe4077899490d33f30fe865fd92df1d468f"
 
 sha256_file() {
     shasum -a 256 "$1" | awk '{print $1}'

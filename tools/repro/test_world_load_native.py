@@ -37,6 +37,14 @@ class NativeLoadTests(unittest.TestCase):
                     records(data + ending, "specimen", require_closed=True)
         records(data + "PPLOADCLOSED,specimen,0;", "specimen", require_closed=True)
 
+    def test_current_runs_require_custom_gravity(self):
+        rows = fixture()
+        with self.assertRaises(AssertionError):
+            records("".join(rows), "specimen", require_gravity_roundtrip=True)
+        rows.insert(-2, "PPLOAD,specimen,custom-gravity,1,1234;")
+        rows[-1] = f"PPLOADSUMMARY,specimen,{len(CASES) + 1},0,1234,1234,1234;"
+        records("".join(rows), "specimen", require_gravity_roundtrip=True)
+
     def test_wrapped_complete(self):
         data = "".join(fixture())
         wrapped = "\n".join(data[i : i + 19] for i in range(0, len(data), 19))

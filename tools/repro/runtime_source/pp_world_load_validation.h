@@ -77,7 +77,8 @@ static bool ppLoadWrite(const char *xml)
     return ok;
 }
 
-static bool ppLoadCase(const char *xml,bool expected,int count)
+static bool ppLoadCase(const char *xml,bool expected,int count,
+                       double gravityX=0,double gravityY=DEFAULT_GRAVITY)
 {
     World w(768,576);
     Circle *circle=new Circle(Thing::Dynamic,Thing::User);
@@ -99,6 +100,9 @@ static bool ppLoadCase(const char *xml,bool expected,int count)
         return memcmp(&ppLoadBefore,&ppLoadAfter,sizeof(ppLoadBefore))==0;
     }
     if(!ppLoadPhysical(w,count)) return false;
+    float32 gx,gy;
+    w.getGravity(&gx,&gy);
+    if(gx!=float32(gravityX) || gy!=float32(gravityY)) return false;
     for(int repeat=0;repeat<3;++repeat)
     {
         w.reset(true); if(!ppLoadPhysical(w,count)) return false;
@@ -106,13 +110,21 @@ static bool ppLoadCase(const char *xml,bool expected,int count)
         char saved[]="native-roundtrip.pp",thumbnail[]="native-fixture";
         w.save(saved,thumbnail);
         if(!w.load(saved) || !ppLoadPhysical(w,count)) return false;
+        float32 restoredX,restoredY;
+        w.getGravity(&restoredX,&restoredY);
+        if(restoredX!=gx || restoredY!=gy) return false;
     }
     return true;
 }
 
 static unsigned ppValidateWorldLoad(bool available,void (*emit)(const char*))
 {
-    struct Case { const char *name,*xml; bool expected; int count; };
+    struct Case {
+        const char *name,*xml;
+        bool expected;
+        int count;
+        double gravityX=0,gravityY=DEFAULT_GRAVITY;
+    };
     const Case cases[]={
         {"missing",nullptr,false,0},
         {"damaged","<ppsketch><world>",false,0},
@@ -128,6 +140,8 @@ static unsigned ppValidateWorldLoad(bool available,void (*emit)(const char*))
         {"open-line","<world><polygon id=\"1\" type=\"dynamic\" x=\"100\" y=\"100\" closed=\"0\"><vertex x=\"0\" y=\"0\"/><vertex x=\"20\" y=\"10\"/></polygon></world>",true,1},
         {"closed-polygon","<world><polygon id=\"1\" type=\"dynamic\" x=\"100\" y=\"100\" closed=\"1\"><vertex x=\"0\" y=\"0\"/><vertex x=\"20\" y=\"0\"/><vertex x=\"20\" y=\"20\"/><vertex x=\"0\" y=\"20\"/></polygon></world>",true,1},
         {"crossing","<world><polygon id=\"1\" type=\"dynamic\" x=\"100\" y=\"100\" closed=\"1\"><vertex x=\"0\" y=\"0\"/><vertex x=\"20\" y=\"20\"/><vertex x=\"0\" y=\"20\"/><vertex x=\"20\" y=\"0\"/></polygon></world>",false,0},
+        {"custom-gravity","<world gravity_x=\"-257.0000152587890625\" gravity_y=\"129.0000152587890625\"/>",
+         true,0,129.0000152587890625,-257.0000152587890625},
     };
     bool directories=available;
     for(const char *path : {"data","data/pocketphysics","data/pocketphysics/sketches"})
@@ -137,7 +151,7 @@ static unsigned ppValidateWorldLoad(bool available,void (*emit)(const char*))
     char line[200];
     for(const Case &c : cases)
     {
-        bool pass=directories && ppLoadCase(c.xml,c.expected,c.count);
+        bool pass=directories && ppLoadCase(c.xml,c.expected,c.count,c.gravityX,c.gravityY);
         ++executed; if(!pass) ++failures;
         int used=mallinfo().uordblks; if(used>highest) highest=used;
         snprintf(line,sizeof(line),"PPLOAD,%s,%s,%u,%d;",PP_RUNTIME_LABEL,c.name,unsigned(pass),used);

@@ -94,14 +94,14 @@ tools/repro/test_v06_perf.sh
 Single-build output:
 `research-artifacts/build/v06-blocksds-perf/pocketphysics-v0.6-blocksds.nds`.
 It is 821,248 bytes, with SHA-256
-`be5796037a7514cfe959036533fa7b44b525e7ec38a3b44a6af3026297e5394c`.
+`9b76476812ce8b1d7ca89a28ad37dbe4077899490d33f30fe865fd92df1d468f`.
 
 The `perf` profile uses the same modern stack, ARM/O3/LTO, fixed-point DS
 hardware math, runtime fixes, polygon validation, the fixed-length estimate
 with its [corrected scale-up threshold](length-threshold-study.md),
 the [filename and dialog lifetime corrections](storage-dialog-study.md),
 the [bounded world-save corrections](world-save-study.md),
-the [transactional sketch loader](world-load-study.md),
+the [transactional sketch loader and gravity round trip](world-load-study.md),
 the [removal and deferred-ownership repair](world-removal-study.md),
 half-limit velocity gate, batched rendering, physics ITCM, and
 `Canvas::drawLine` ITCM. The wider velocity gate and `World::getThingsAt` ITCM

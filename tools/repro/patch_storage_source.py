@@ -102,6 +102,23 @@ void World::save(char *filename, char *thumbnail)""",
     )
     replace(
         world,
+        '\tworldelement->SetDoubleAttribute("gravity_x", DEFAULT_GRAVITY);\n'
+        '\tworldelement->SetDoubleAttribute("gravity_y", 0.0);',
+        r'''#ifdef PP_RUNTIME_FIXES
+	// The sketch format stores the axes in the opposite order to the world.
+	// TinyXML's SetDoubleAttribute uses %g, which loses fixed-point precision.
+	char savedGravityX[32], savedGravityY[32];
+	snprintf(savedGravityX, sizeof(savedGravityX), "%.17g", double(gravity_y));
+	snprintf(savedGravityY, sizeof(savedGravityY), "%.17g", double(gravity_x));
+	worldelement->SetAttribute("gravity_x", savedGravityX);
+	worldelement->SetAttribute("gravity_y", savedGravityY);
+#else
+	worldelement->SetDoubleAttribute("gravity_x", DEFAULT_GRAVITY);
+	worldelement->SetDoubleAttribute("gravity_y", 0.0);
+#endif''',
+    )
+    replace(
+        world,
         "\t\t\t\t\twhile( (idtable[pinned_id] != pinned_thing) && (pinned_id < n_things+1) )",
         r"""#ifdef PP_RUNTIME_FIXES
 					while( (pinned_id < n_things+1) && (idtable[pinned_id] != pinned_thing) )
