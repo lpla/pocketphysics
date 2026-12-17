@@ -324,6 +324,28 @@ class AnalyzerTests(unittest.TestCase):
             self.assertEqual(len(metadata["source_files"]), 3)
             self.assertEqual(len(list((output / "raw").glob("*.csv"))), 3)
 
+            marker = output / "keep.txt"
+            marker.write_text("first run")
+            result = subprocess.run(command, text=True, capture_output=True, check=False)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("new output directory", result.stderr)
+            self.assertEqual(marker.read_text(), "first run")
+
+            fresh = tmp / "second"
+            command[command.index("--output") + 1] = str(fresh)
+            duplicate = command.copy()
+            for label in ROLES:
+                duplicate.extend(["--csv", f"{label}={tmp / (label + '.csv')}"])
+            result = subprocess.run(duplicate, text=True, capture_output=True, check=False)
+            self.assertIn("Repeated input file", result.stderr)
+            self.assertFalse(fresh.exists())
+
+            raw_csv.write_text(raw_csv.read_text().replace("bench-improved", "bench-modern"))
+            result = subprocess.run(command, text=True, capture_output=True, check=False)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("CSV build does not match", result.stderr)
+            self.assertFalse(fresh.exists())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -7,6 +7,7 @@ import argparse
 import csv
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 from collections import defaultdict
@@ -38,7 +39,7 @@ RAW_FIELDS = RESULT_FIELDS[6:]
 
 def assignment(value: str) -> tuple[str, Path]:
     label, separator, raw_path = value.partition("=")
-    if not separator or not label or not raw_path:
+    if not separator or not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]*", label) or not raw_path:
         raise argparse.ArgumentTypeError("expected LABEL=PATH")
     return label, Path(raw_path)
 
@@ -105,9 +106,21 @@ def main() -> int:
 
     output = args.output.resolve()
     if output.exists():
-        shutil.rmtree(output)
+        raise SystemExit(f"Use a new output directory to preserve previous results: {output}")
+
+    seen = set()
+    for label, paths in csvs.items():
+        for source in paths:
+            identity = (source.stat().st_dev, source.stat().st_ino)
+            if identity in seen:
+                raise SystemExit(f"Repeated input file: {source}")
+            seen.add(identity)
+            if any(row["build"] != label for row in read_raw(source)):
+                raise SystemExit(f"CSV build does not match {label}: {source}")
+
+    output.mkdir(parents=True, exist_ok=False)
     raw_output = output / "raw"
-    raw_output.mkdir(parents=True)
+    raw_output.mkdir()
 
     result_path = output / "results.csv"
     source_files: list[dict[str, object]] = []
@@ -120,9 +133,11 @@ def main() -> int:
             rom_size = rom.stat().st_size
             for iteration, source in enumerate(csvs[label], start=1):
                 source = source.resolve()
-                raw_hash = sha256(source)
                 archived = raw_output / f"{label}.{iteration}.csv"
                 shutil.copyfile(source, archived)
+                raw_hash = sha256(archived)
+                if raw_hash != sha256(source):
+                    raise SystemExit(f"Input changed during copy: {source}")
                 source_files.append(
                     {
                         "label": label,
@@ -131,7 +146,9 @@ def main() -> int:
                         "archived_path": str(archived.relative_to(output)),
                     }
                 )
-                for row in read_raw(source):
+                for row in read_raw(archived):
+                    if row["build"] != label:
+                        raise SystemExit(f"CSV build does not match {label}: {source}")
                     writer.writerow(
                         {
                             "emulator": "hardware",

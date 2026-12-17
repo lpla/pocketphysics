@@ -66,7 +66,11 @@ BUILD_PROFILE=bench-improved \
 The historical specimen is instrumented from the hash-identical source build;
 the release ROM is not a benchmark input. The three ROMs are generated under
 `research-artifacts/build`. Record their SHA-256 hashes before copying them to
-media.
+media. The two modern builds have the same default filename. Rename the
+**copies** on the card to `modern-test.nds` and `improved-test.nds`, and the
+historical copy to `historical-test.nds`. Keep the originals in their build
+directories for the import step. The ordinary games on the release page do
+not emit the measurement files.
 
 ## Collection Protocol
 
@@ -76,8 +80,11 @@ media.
    other than required DLDI access.
 3. Power-cycle before each run.
 4. Run historical, modern, and improved in rotating order to reduce order bias.
-5. Wait for the benchmark to finish writing, then power off before removing
-   storage.
+5. These automatic ROMs wait indefinitely at the end. Look for the last
+   `overall_pass` row where a console is visible. Give the card time to
+   finish writing. Power off before removing storage. A zero on the two
+   older builds can be an expected result of the original hit-test leak.
+   Keep the file even when a check fails.
 6. Preserve at least three raw CSV files per role without editing them.
 7. Record console model, region, firmware, flashcart, microSD, and any launch
    patches in the ingestion metadata.
@@ -90,10 +97,27 @@ ppbench-bench-modern.csv
 ppbench-bench-improved.csv
 ```
 
-Rename each collected copy by role and run number before launching the next
-specimen so it is not overwritten.
+After each run, find the CSV by filename on the card and copy it to a
+`hardware` folder at the root of your checkout. Do this before the next
+run can overwrite it. Use these names and this rotation.
+
+| Round | First | Second | Third |
+| --- | --- | --- | --- |
+| 1 | historical.1.csv | modern.1.csv | improved.1.csv |
+| 2 | modern.2.csv | improved.2.csv | historical.2.csv |
+| 3 | improved.3.csv | historical.3.csv | modern.3.csv |
+
+If there is no CSV or it ends before `overall_pass`, keep any partial
+output, note the console and launcher, and report the last visible line.
+Do not reuse a previous file to fill the gap.
 
 ## Normalize and Validate
+
+Use the current importer on master, a new output directory and your own
+hardware details. The first December snapshot predates the output-directory
+safeguard. Its importer replaces an existing output tree. Keep the nine
+source CSVs outside the output directory. Record the build commit separately
+if the importing checkout differs from the one used to compile the ROMs.
 
 ```sh
 tools/repro/ingest_hardware_results.py \
