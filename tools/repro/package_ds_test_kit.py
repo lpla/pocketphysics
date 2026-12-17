@@ -22,13 +22,20 @@ GUIDE = """Pocket Physics on Nintendo DS  |  About five minutes
 1. Back up your card. Use a card and launcher that already run DS homebrew.
    Copy only PocketPhysics-improved.nds from this folder to the card.
    Eject the card, insert it into the DS and launch the game as usual.
+   Press a button at the title screen.
 
 2. Draw a long, slow line. Listen for a continuous pen sound until you lift
-   the stylus. Make a solid platform and draw a movable shape above it.
-   Press Play. Does it fall and hit the platform? Pause, try dragging it,
-   then press Stop. Check that the starting layout comes back.
+   the stylus.
+   Tap the second button down on the right (fixed), then the rectangle
+   at bottom left. Drag out a wide, flat floor near the bottom. Switch to
+   the top right button (movable), then the circle at bottom left. Draw a
+   ball above the floor. Tap Play at bottom right. Does the ball fall and
+   hit the floor? Pause there, try the four-arrow move tool, then tap the
+   square above Play to stop. Check that the starting layout comes back.
 
-3. Tap Save on the right, type pp and accept. Pick another name if pp exists.
+3. Find the folder (Load) and disk (Save) on the right. If both are missing,
+   report that storage was unavailable. Skip the remaining steps.
+   Tap Save, type pp and accept. Pick another name if pp exists.
    Draw an extra shape. Save under the same name and choose No. Open Load.
    Check the preview and open your sketch. The extra shape should be gone.
 

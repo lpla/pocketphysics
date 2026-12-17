@@ -11,7 +11,10 @@ digest. The legacy multiarch build uses the signed `20260709T000000Z` snapshot;
 emulator packages use `20250721T000000Z`, which retains DeSmuME `0.9.11-4.1`.
 The BlocksDS container's rolling package index is not synchronized; exact
 archives from [`blocksds-packages.lock`](../tools/repro/blocksds-packages.lock)
-are installed directly.
+are installed directly. The same [input archive](https://github.com/lpla/pocketphysics/releases/tag/reproducibility-inputs-v1)
+also provides the locked Wonderful libpng 1.6.58 and zlib 1.3.2 packages.
+The original libpng URL returned HTTP 404 in [CI](https://github.com/lpla/pocketphysics/actions/runs/50025656504).
+The mirrors use the hashes recorded before that failure.
 
 The BlocksDS 1.21.1 and uLibrary 1.14 packages are also preserved in the fork's
 [reproducibility-inputs release](https://github.com/lpla/pocketphysics/releases/tag/reproducibility-inputs-v1)
