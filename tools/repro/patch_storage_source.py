@@ -433,6 +433,14 @@ def patch(src):
     )
     replace(
         world,
+        "\t\t\t\tPolygon *polygon = (Polygon*)thing;",
+        "\t\t\t\tPolygon *polygon = (Polygon*)thing;\n"
+        "#ifdef PP_RUNTIME_FIXES\n"
+        "\t\t\t\tif(!ppSketchGeometry(polygon)) return false;\n"
+        "#endif",
+    )
+    replace(
+        world,
         "bool World::load(char *filename)\n{\n",
         "bool World::load(char *filename)\n{\n#ifdef PP_RUNTIME_FIXES\n"
         '#include "pp_world_load.inc"\n#else\n',

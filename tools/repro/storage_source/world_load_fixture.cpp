@@ -177,6 +177,20 @@ int main(int argc, char **argv)
     bool expected = atoi(argv[2]) != 0;
     int count = atoi(argv[3]), failures = atoi(argv[4]), repeats = atoi(argv[5]);
     World world(768,576);
+#ifndef PP_LOAD_CONTROL
+    // A crossed freehand loop used to enter Box2D and save successfully,
+    // only to be rejected by the same application's loader after a restart.
+    Polygon crossed(Thing::Dynamic,Thing::User);
+    crossed.setClosed(true);
+    crossed.setPosition(72,72);
+    crossed.addVertex(-37,-37);
+    crossed.addVertex(38,38);
+    crossed.addVertex(-37,38);
+    crossed.addVertex(38,-37);
+    int bodies = world.b2world->GetBodyCount();
+    require(!world.makePhysical(&crossed) && !crossed.getb2Body() &&
+            world.b2world->GetBodyCount() == bodies,"crossed-stroke-rejected");
+#endif
     Circle *circle = new Circle(Thing::Dynamic,Thing::User);
     circle->setPosition(50,60);
     circle->setRadius(7);

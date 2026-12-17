@@ -55,19 +55,13 @@ static bool ppSketchOnSegment(int ax, int ay, int bx, int by, int x, int y)
            y >= std::min(ay,by) && y <= std::max(ay,by);
 }
 
-static bool ppSketchPolygon(TiXmlElement *element)
+// Keep drawn strokes and XML on the same geometry contract. Validate
+// before Box2D sees a new shape, including one created by the stylus.
+static bool ppSketchGeometry(bool closed, int count, const int *x, const int *y)
 {
-    int closed, x[MAX_VERTICES], y[MAX_VERTICES], count = 0;
-    if(!ppSketchInt(element, "closed", closed) || (closed != 0 && closed != 1))
-        return false;
-    for(TiXmlElement *v = element->FirstChildElement(); v; v = v->NextSiblingElement())
-    {
-        if(strcmp(v->Value(), "vertex") || count == MAX_VERTICES ||
-           !ppSketchCoordinate(v,"x",x[count]) || !ppSketchCoordinate(v,"y",y[count]))
-            return false;
-        if(count && x[count] == x[count-1] && y[count] == y[count-1]) return false;
-        ++count;
-    }
+    if(count > MAX_VERTICES) return false;
+    for(int i=1; i<count; ++i)
+        if(x[i] == x[i-1] && y[i] == y[i-1]) return false;
     if(count < (closed ? 3 : 2)) return false;
     if(!closed) return true;
     long long area = 0;
@@ -95,6 +89,31 @@ static bool ppSketchPolygon(TiXmlElement *element)
         }
     }
     return area != 0;
+}
+
+static bool ppSketchPolygon(TiXmlElement *element)
+{
+    int closed, x[MAX_VERTICES], y[MAX_VERTICES], count = 0;
+    if(!ppSketchInt(element, "closed", closed) || (closed != 0 && closed != 1))
+        return false;
+    for(TiXmlElement *v = element->FirstChildElement(); v; v = v->NextSiblingElement())
+    {
+        if(strcmp(v->Value(), "vertex") || count == MAX_VERTICES ||
+           !ppSketchCoordinate(v,"x",x[count]) || !ppSketchCoordinate(v,"y",y[count]))
+            return false;
+        ++count;
+    }
+    return ppSketchGeometry(closed, count, x, y);
+}
+
+static bool ppSketchGeometry(Polygon *polygon)
+{
+    int x[MAX_VERTICES], y[MAX_VERTICES];
+    int count = polygon->getNVertices();
+    if(count > MAX_VERTICES) return false;
+    for(int i=0; i<count; ++i)
+        polygon->getVertex(i, &x[i], &y[i], true);
+    return ppSketchGeometry(polygon->getClosed(), count, x, y);
 }
 
 static bool ppSketchInsideWorld(TiXmlElement *element, int width, int height)
