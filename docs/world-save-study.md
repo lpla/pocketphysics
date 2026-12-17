@@ -33,7 +33,7 @@ written and parsed using real TinyXML. Firmware, physics, drawing, and DLDI are
 outside this host fixture. Unix directory modes are normalized because libfat
 ignores the mode argument.
 
-The 534 cases comprise 531 guarded cases and three specific failing controls:
+The initial 534 cases comprise 531 guarded cases and three specific failing controls:
 
 - Author lengths zero through ten, 1/2/3/49/50 total objects, pin before/
   between/after bodies, and legacy/modern/coexisting directories: 495 cases.
@@ -69,6 +69,16 @@ loader resolved pin endpoints in one pass, and the preserved
 [saved-pin constructor control](../research/results/world-load-pin-control/)
 reproduced an absent-type failure. The later [transactional loader](world-load-study.md)
 repairs and validates these paths on both hosts and through a bounded ARM9/FAT
-protocol in melonDS, including real saver/load round trips. Further allocation
-sites, current-gravity/material persistence, GUI interaction, thumbnails, and
-physical flashcart behavior remain on the [worklist](research-worklist.md).
+protocol in melonDS, including real saver/load round trips.
+
+## Overwriting and recovery
+
+The [storage and emulator results](../research/results/storage-roundtrip/) add 624 save cases per host in total and
+check the player-facing menus. The selected saver writes a new `.pp.tmp`
+file and checks the write and close before moving an existing sketch to
+`.pp.bak`. If installing the replacement fails, it tries to restore the
+original. A leftover staging file or backup blocks another overwrite.
+This protects recovery copies. A failed cleanup can also produce a save
+error after a replacement was installed. Back up the entire directory
+before inspecting or renaming any such files. FAT power-loss recovery,
+additional allocation sites and arbitrary material restoration remain open.

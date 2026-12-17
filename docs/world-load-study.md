@@ -122,8 +122,13 @@ exit, verify the DS-side close marker, and compare independently read file data.
 Configuration validation allows only saved Qt window geometry and two known
 frontend defaults after shutdown; emulation settings retain equality checks.
 
-FAT-backed GUI save/load/overwrite/cancel, thumbnail handling, GUI failure
-feedback, and physical flashcart validation remain separate. Whole-world/dependency/XML allocation failures
+The [storage and emulator results](../research/results/storage-roundtrip/) extend this to 184 guarded
+host cases and 16 native loader cases, including gravity, in three runs
+on each of two emulator builds. Eleven separate game sessions use folder
+sync to check real menu actions, previews and error recovery. A physical
+flashcart remains untested.
+
+Whole-world/dependency/XML allocation failures
 are not yet injected; the bounded object-allocation controls do not establish
 universal out-of-memory recovery. Staging also increases transient memory use,
 which still needs allocation high-water measurements with dense scenes.

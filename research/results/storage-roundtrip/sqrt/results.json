@@ -1,0 +1,157 @@
+{
+  "rom_sha256": "39315c6cb0cd2f58487904243b4a486eb3d98b903046a51b0de754e85f85dd3d",
+  "stable": [
+    {
+      "input": "0000000000000000",
+      "observed": "00000000",
+      "expected": "00000000"
+    },
+    {
+      "input": "0000000000000001",
+      "observed": "00000001",
+      "expected": "00000001"
+    },
+    {
+      "input": "0000000000000002",
+      "observed": "00000001",
+      "expected": "00000001"
+    },
+    {
+      "input": "000000000000000f",
+      "observed": "00000003",
+      "expected": "00000003"
+    },
+    {
+      "input": "0000000000000010",
+      "observed": "00000004",
+      "expected": "00000004"
+    },
+    {
+      "input": "0000000000000011",
+      "observed": "00000004",
+      "expected": "00000004"
+    },
+    {
+      "input": "00000000ffffffff",
+      "observed": "0000ffff",
+      "expected": "0000ffff"
+    },
+    {
+      "input": "0000000100000000",
+      "observed": "00010000",
+      "expected": "00010000"
+    },
+    {
+      "input": "3fffffffffffffff",
+      "observed": "7fffffff",
+      "expected": "7fffffff"
+    },
+    {
+      "input": "4000000000000000",
+      "observed": "80000000",
+      "expected": "80000000"
+    },
+    {
+      "input": "4000000100000000",
+      "observed": "80000001",
+      "expected": "80000000"
+    },
+    {
+      "input": "4000000100000001",
+      "observed": "80000001",
+      "expected": "80000001"
+    },
+    {
+      "input": "fffffffe00000000",
+      "observed": "ffffffff",
+      "expected": "fffffffe"
+    },
+    {
+      "input": "fffffffe00000001",
+      "observed": "ffffffff",
+      "expected": "ffffffff"
+    },
+    {
+      "input": "ffffffffffffffff",
+      "observed": "ffffffff",
+      "expected": "ffffffff"
+    }
+  ],
+  "development": [
+    {
+      "input": "0000000000000000",
+      "observed": "00000000",
+      "expected": "00000000"
+    },
+    {
+      "input": "0000000000000001",
+      "observed": "00000001",
+      "expected": "00000001"
+    },
+    {
+      "input": "0000000000000002",
+      "observed": "00000001",
+      "expected": "00000001"
+    },
+    {
+      "input": "000000000000000f",
+      "observed": "00000003",
+      "expected": "00000003"
+    },
+    {
+      "input": "0000000000000010",
+      "observed": "00000004",
+      "expected": "00000004"
+    },
+    {
+      "input": "0000000000000011",
+      "observed": "00000004",
+      "expected": "00000004"
+    },
+    {
+      "input": "00000000ffffffff",
+      "observed": "0000ffff",
+      "expected": "0000ffff"
+    },
+    {
+      "input": "0000000100000000",
+      "observed": "00010000",
+      "expected": "00010000"
+    },
+    {
+      "input": "3fffffffffffffff",
+      "observed": "7fffffff",
+      "expected": "7fffffff"
+    },
+    {
+      "input": "4000000000000000",
+      "observed": "80000000",
+      "expected": "80000000"
+    },
+    {
+      "input": "4000000100000000",
+      "observed": "80000000",
+      "expected": "80000000"
+    },
+    {
+      "input": "4000000100000001",
+      "observed": "80000001",
+      "expected": "80000001"
+    },
+    {
+      "input": "fffffffe00000000",
+      "observed": "fffffffe",
+      "expected": "fffffffe"
+    },
+    {
+      "input": "fffffffe00000001",
+      "observed": "ffffffff",
+      "expected": "ffffffff"
+    },
+    {
+      "input": "ffffffffffffffff",
+      "observed": "ffffffff",
+      "expected": "ffffffff"
+    }
+  ]
+}

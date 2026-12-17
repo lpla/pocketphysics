@@ -1,0 +1,2 @@
+Pen PCM loop, one-shot effects, channel stop and allocation fallback passed.
+4903b0dcef63e30583dc5b9a560b077a9a9e466769f3165ff2b4f9899d540ace  pen.cpp

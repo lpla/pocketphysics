@@ -83,6 +83,11 @@ using real TinyXML and files.
 The subsequent [transactional loader](world-load-study.md) covers damaged XML,
 absent attributes, pin references, capacity limits, and failed-load scene
 preservation on both hosts and through a bounded ARM9/FAT protocol in melonDS.
-GUI save/load and overwrite/cancel interaction, thumbnails and capture mapping,
-failed I/O feedback, further allocation failures, interactive pin removal, and
-physical storage still need acceptance work. See the [worklist](research-worklist.md).
+The [storage and emulator results](../research/results/storage-roundtrip/) extend the host matrix to
+300 dialog cases and 15 preview cases per host. The improved version
+rejects path separators, a colon and an initial dot. It checks the complete
+encoded preview size and alphabet before decoding. Missing or damaged
+previews keep their captions. The GUI trials include declined overwrite,
+reopening after restart, both deletion choices and recovery after reported
+save and load failures. More allocation failures and physical storage
+remain on the [worklist](research-worklist.md).

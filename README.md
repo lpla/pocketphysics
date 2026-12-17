@@ -6,6 +6,10 @@ Pocket Physics is a 2008 Nintendo DS drawing and physics sandbox by 0xtob.
 This fork preserves the original history and publishes source reconstruction,
 reproducible builds, bug-fix experiments, and in-ROM performance research.
 
+For a quick [Nintendo DS play test](docs/real-hardware.md), use the improved
+game. The [latest storage and emulator comparison](research/results/storage-roundtrip/)
+covers sketch previews, overwrite recovery, pen sound and virtual-card tests.
+
 ## Build Roles
 
 | Role | Purpose | Single Build |

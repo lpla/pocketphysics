@@ -103,11 +103,17 @@ the [filename and dialog lifetime corrections](storage-dialog-study.md),
 the [bounded world-save corrections](world-save-study.md),
 the [transactional sketch loader and gravity round trip](world-load-study.md),
 the [removal and deferred-ownership repair](world-removal-study.md),
-half-limit velocity gate, batched rendering, physics ITCM, and
+the preview capture and pen loop in the [storage and emulator results](../research/results/storage-roundtrip/),
+the half-limit velocity gate, batched rendering, physics ITCM, and
 `Canvas::drawLine` ITCM. The wider velocity gate and `World::getThingsAt` ITCM
 candidate remain experimental and are not enabled. See the
 [optimization study](optimization-study.md) for attribution, decisions, and
 measured costs. Implemented fixes do not imply exhaustive workflow validation.
+
+To prepare a short [console test](real-hardware.md) after building the improved
+game, run `python3 tools/repro/package_ds_test_kit.py`. It checks the expected
+game hash and writes `research-artifacts/hardware-smoke/PocketPhysics-DS-test-kit.zip`
+with the game, a checklist and an optional sketch.
 
 ## Comparison and Validation
 

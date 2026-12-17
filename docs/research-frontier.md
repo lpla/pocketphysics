@@ -56,11 +56,10 @@ insufficient. This target is separate from the accepted linked-ROM identity.
   actual workflows, not only dependency microtests.
   The [dialog study](storage-dialog-study.md) now fixes short-name comparisons,
   overwrite probing/ownership, full-buffer backspace, and directory lifetime,
-  with 284 host cases using actual method bodies on Linux and macOS. The
-  [native runtime logger](runtime-fat-study.md) also completes three emulated
-  DLDI/FAT runs with independent readback. Complete GUI sketch storage workflows
-  remain unvalidated. Thumbnail capture mapping, damaged XML,
-  and I/O failure feedback still need explicit acceptance tests.
+  now covered by 300 cases on each host. The [storage and emulator results](../research/results/storage-roundtrip/)
+  cover the actual menus, overwrite and deletion choices, preview recovery,
+  error messages and saving again after a failure. Separate ARM9 runs use
+  virtual cards without folder sync and verify written records independently.
   The [transactional loader study](world-load-study.md) now validates failed-load
   scene preservation, full-capacity IDs, forward pin references, and saver/pin
   round trips with real application/physics/XML host tests on both systems.
@@ -68,8 +67,8 @@ insufficient. This target is separate from the accepted linked-ROM identity.
   passes fifteen loader and sixteen compiled polygon API cases in three
   repetitions with independent file readback and unchanged retained allocator
   usage. It corrects the initial test profile's omitted decomposition transform.
-  Broader native inputs and GUI storage
-  remain separate work.
+  The latest comparison adds custom gravity on two emulator builds. Broader
+  native inputs and the full range of storage failures remain open.
   The [world-save study](world-save-study.md)
   adds real TinyXML/file tests for full-length authors, bounded save-side pin
   lookup, and preserving files on two early failures. Whole-world/dependency/XML

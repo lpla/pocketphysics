@@ -1,0 +1,8121 @@
+{
+  "control_source_revision": "3bd6a14260ec31f4c55e8ac29d7f8af9e166f59e",
+  "tinyxml_archive_sha256": "15bdfdcec58a7da30adc87ac2b078e4417dbe5392f3afb719f9ba6d062645593",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: x86_64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+  "platform": "macOS-26.7.4-x86_64-i386-64bit-Mach-O",
+  "cases": [
+    {
+      "role": "control",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "stack-buffer-overflow",
+      "exit_status": -6,
+      "fixture_sha256": "b05552ece98b9284bb212de72a54fee784d5298341fa6afbbeeb60f3b0df06bf"
+    },
+    {
+      "role": "control",
+      "arguments": [
+        "5",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "heap-buffer-overflow",
+      "exit_status": -6,
+      "fixture_sha256": "b05552ece98b9284bb212de72a54fee784d5298341fa6afbbeeb60f3b0df06bf"
+    },
+    {
+      "role": "control",
+      "arguments": [
+        "5",
+        "2",
+        "last",
+        "data",
+        "unknown"
+      ],
+      "expected": "heap-buffer-overflow",
+      "exit_status": -6,
+      "fixture_sha256": "b05552ece98b9284bb212de72a54fee784d5298341fa6afbbeeb60f3b0df06bf"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "0",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "1",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "2",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "3",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "4",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "5",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "6",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "7",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "8",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "9",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "1",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "1",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "1",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "1",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "1",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "1",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "1",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "1",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "1",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "48",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "48",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "48",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "48",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "48",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "48",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "48",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "48",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "48",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "middle",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "middle",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "middle",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "legacy",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "data",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "both",
+        "normal"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "legacy",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "legacy",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "legacy",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "legacy",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "legacy",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "legacy",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "legacy",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "data",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "data",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "data",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "data",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "data",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "data",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "data",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "both",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "both",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "both",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "both",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "both",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "both",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "first",
+        "both",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "legacy",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "legacy",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "legacy",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "legacy",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "legacy",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "legacy",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "legacy",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "data",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "data",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "data",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "data",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "data",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "data",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "data",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "both",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "both",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "both",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "both",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "both",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "both",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "0",
+        "last",
+        "both",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "legacy",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "legacy",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "legacy",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "legacy",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "legacy",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "legacy",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "legacy",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "data",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "data",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "data",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "data",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "data",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "data",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "data",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "both",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "both",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "both",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "both",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "both",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "both",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "first",
+        "both",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "legacy",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "legacy",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "legacy",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "legacy",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "legacy",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "legacy",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "legacy",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "data",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "data",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "data",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "data",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "data",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "data",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "data",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "both",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "both",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "both",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "both",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "both",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "both",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "2",
+        "last",
+        "both",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "legacy",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "legacy",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "legacy",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "legacy",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "legacy",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "legacy",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "legacy",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "data",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "data",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "data",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "data",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "data",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "data",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "data",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "both",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "both",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "both",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "both",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "both",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "both",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "first",
+        "both",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "legacy",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "legacy",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "legacy",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "legacy",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "legacy",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "legacy",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "legacy",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "data",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "data",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "data",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "data",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "data",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "data",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "data",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "both",
+        "unknown"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "both",
+        "allocfail"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "both",
+        "staging"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "both",
+        "backup"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "both",
+        "close"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "both",
+        "rename"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    },
+    {
+      "role": "guarded",
+      "arguments": [
+        "10",
+        "49",
+        "last",
+        "both",
+        "install"
+      ],
+      "expected": "pass",
+      "exit_status": 0,
+      "fixture_sha256": "18cbd39c67e2f72d8d68edc2e65afeebadd22846ef3c273f88afb23de6bc8f1a"
+    }
+  ],
+  "scope": "Actual World::save and XML serialization bodies; real pinned TinyXML and POSIX files. Firmware, GUI, physics and DLDI are outside this host test."
+}

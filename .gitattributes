@@ -44,3 +44,5 @@ research/results/signed-length-native/** -text -whitespace
 research/results/signed-length-native/README.md text whitespace
 research/results/world-removal/** -text -whitespace
 research/results/world-removal/README.md text whitespace
+research/results/storage-roundtrip/** -text -whitespace
+research/results/storage-roundtrip/README.md text whitespace

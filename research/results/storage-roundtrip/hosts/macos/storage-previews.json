@@ -1,0 +1,21 @@
+{
+  "platform": "macOS-26.7.4-x86_64-i386-64bit-Mach-O",
+  "fixture_sha256": "c3f4ac5863304e88a01a2146b27dbcd6b699b5b2ff7093426199ad7cbf67d28b",
+  "passed": [
+    "valid",
+    "legacy",
+    "allocation",
+    "missing-file",
+    "malformed",
+    "no-image",
+    "empty",
+    "no-text",
+    "short",
+    "truncated",
+    "oversize",
+    "padding",
+    "invalid",
+    "non-ascii",
+    "long-name"
+  ]
+}

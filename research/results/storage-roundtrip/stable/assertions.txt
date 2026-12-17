@@ -1,0 +1,4 @@
+runtime-improved-world-load 1: complete GUI/lifecycle/dragging replay, raw-state SHA256 7399d433e44e667c8f23d344930291f3fd3b2d21788ba27793f4c24e1147b746
+runtime-improved-world-load 2: complete GUI/lifecycle/dragging replay, raw-state SHA256 7399d433e44e667c8f23d344930291f3fd3b2d21788ba27793f4c24e1147b746
+runtime-improved-world-load 3: complete GUI/lifecycle/dragging replay, raw-state SHA256 7399d433e44e667c8f23d344930291f3fd3b2d21788ba27793f4c24e1147b746
+All repeated timing records and raw traces match within each binary.
