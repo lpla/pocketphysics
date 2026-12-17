@@ -40,6 +40,7 @@ fetch \
     "15bdfdcec58a7da30adc87ac2b078e4417dbe5392f3afb719f9ba6d062645593"
 python3 "$ROOT/tools/repro/test_world_save.py" "$OUT" "$OUT/world-save" \
     --tinyxml-archive "$DEPS_CACHE/tinyxml_2.6.2.orig.tar.gz"
+python3 "$ROOT/tools/repro/test_storage_previews.py" "$OUT" "$OUT/storage-previews"
 python3 "$ROOT/tools/repro/patch_box2d_source.py" "$OUT/deps/box2d-2.0.1"
 CONVEX_CACHE="$DEPS_CACHE/convex-decomposition-original"
 mkdir -p "$CONVEX_CACHE"

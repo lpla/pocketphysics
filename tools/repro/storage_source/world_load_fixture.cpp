@@ -222,7 +222,11 @@ int main(int argc, char **argv)
             float32 gravityX, gravityY;
             world.getGravity(&gravityX,&gravityY);
             char saved[] = "roundtrip.pp", thumbnail[] = "fixture-thumbnail";
+#ifdef PP_LOAD_CONTROL
             world.save(saved,thumbnail);
+#else
+            require(world.save(saved,thumbnail),"saver-write");
+#endif
             require(world.load(saved),"saver-roundtrip");
             require(world.gravity_x == gravityX && world.gravity_y == gravityY,
                     "gravity-roundtrip");

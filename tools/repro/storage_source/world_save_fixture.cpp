@@ -1,6 +1,7 @@
 // Actual save and Thing/Circle/Pin XML methods are inserted unchanged.
 // TinyXML and POSIX file I/O are real; firmware, physics, and drawing are stubs.
 #include <cassert>
+#include <cerrno>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
@@ -54,8 +55,24 @@ struct World {
     Thing *things[50] = {};
     float gravity_x = 0, gravity_y = DEFAULT_GRAVITY;
     const char *getSketchSaveDirectory() const;
+#ifdef PP_SAVE_CONTROL
     void save(char *, char *);
+#else
+    bool save(char *, char *);
+#endif
 };
+std::string fault;
+int probeClose(FILE *file) {
+    int status = fclose(file);
+    return fault == "close" ? EOF : status;
+}
+int probeRename(const char *source, const char *destination) {
+    if ((fault == "rename" && strstr(destination, ".bak")) ||
+        (fault == "install" && strstr(source, ".tmp"))) return -1;
+    return rename(source, destination);
+}
+#define fclose probeClose
+#define rename probeRename
 #define malloc probeMalloc
 #define mkdir probeMkdir
 
@@ -63,6 +80,8 @@ struct World {
 
 #undef malloc
 #undef mkdir
+#undef fclose
+#undef rename
 void createDirectory(const char *path) {
     std::string name(path);
     for (size_t i = 1; i < name.size(); ++i)
@@ -98,7 +117,26 @@ int main(int argc, char **argv) {
     assert(world.n_things == bodies + 1);
     failAllocation = mode == "allocfail";
     char filename[] = "scene.pp", thumbnail[] = "fixture thumbnail";
+#ifdef PP_SAVE_CONTROL
     world.save(filename, thumbnail);
+#else
+    fault = mode;
+    std::string reserved = path + (mode == "staging" ? ".tmp" : ".bak");
+    if (mode == "staging" || mode == "backup") {
+        FILE *prior = fopen(reserved.c_str(), "w");
+        assert(prior && fputs("keep", prior) >= 0 && !fclose(prior));
+    }
+    assert(world.save(filename, thumbnail) == (mode == "normal"));
+    for (auto suffix : {".tmp", ".bak"}) {
+        auto candidate = path + suffix;
+        FILE *file = fopen(candidate.c_str(), "r");
+        if (candidate == reserved && (mode == "staging" || mode == "backup")) {
+            char buffer[8] = {};
+            assert(file && fread(buffer, 1, sizeof(buffer), file) == 4);
+            assert(!strcmp(buffer,"keep") && !fclose(file));
+        } else assert(!file);
+    }
+#endif
     if (mode != "normal") {
         FILE *file = fopen(path.c_str(), "r");
         assert(file);

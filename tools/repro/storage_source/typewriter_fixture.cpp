@@ -8,7 +8,8 @@ typedef unsigned char u8;
 typedef unsigned short u16;
 enum { MAX_TEXT_LEN=20, CAP=1, SHF=2, BSP=3, RET=4, NOK=0,
        MODE_NORMAL=0, MODE_SHIFT=1, MODE_CAPS=2, TW_WIDTH=256, TW_HEIGHT=192 };
-char typewriter_Hit[26*13] = {};
+enum { KEY_LEFT=1, KEY_RIGHT=2 };
+char typewriter_Hit[26*12] = {};
 void *smp_play = nullptr, *smp_click = nullptr;
 void CommandPlaySample(void *, int, int, int) {}
 struct Label { void setCaption(char *) {} };
@@ -30,6 +31,7 @@ public:
     void redraw() {}
     void drawCursor() {}
     void penDown(u8, u8);
+    void buttonPress(u16);
 };
 
 // PP_METHODS
@@ -40,6 +42,13 @@ int main(int argc, char **argv)
     unsigned length = unsigned(atoi(argv[1])), cursor = unsigned(atoi(argv[2]));
     assert(length <= MAX_TEXT_LEN && cursor <= length);
     Typewriter writer(length, cursor);
+#ifndef PP_DIALOG_CONTROL
+    writer.penDown(8, 96);
+    assert(writer.cursorpos == cursor && writer.strlength == length);
+    writer.buttonPress(KEY_RIGHT);
+    assert(writer.cursorpos == (cursor < length ? cursor+1 : cursor));
+    if(cursor < length) writer.buttonPress(KEY_LEFT);
+#endif
     std::string expected(writer.text);
     if (cursor) expected.erase(cursor-1, 1);
     typewriter_Hit[1] = BSP;

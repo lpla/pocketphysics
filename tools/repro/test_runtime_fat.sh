@@ -14,6 +14,10 @@ if [[ -z "${CONTROL_ROM:-}" ]]; then
 fi
 OUT="$(python3 -c 'from pathlib import Path; import sys; print(Path(sys.argv[1]).resolve())' "$OUT")"
 CONTROL_ROM="$(python3 -c 'from pathlib import Path; import sys; print(Path(sys.argv[1]).resolve())' "$CONTROL_ROM")"
+if [[ ! -s "$CONTROL_ROM" || ! -f "$CONTROL_ROM" ]]; then
+    echo "Missing or empty FAT test ROM: $CONTROL_ROM" >&2
+    exit 1
+fi
 case "$OUT" in "$ROOT"/*) container_out="/workspace/${OUT#$ROOT/}" ;; *) exit 1 ;; esac
 case "$CONTROL_ROM" in "$ROOT"/*) container_rom="/workspace/${CONTROL_ROM#$ROOT/}" ;; *) exit 1 ;; esac
 mkdir -p "$OUT/logs" "$OUT/runs"

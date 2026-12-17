@@ -48,7 +48,7 @@ def methods(source: Path) -> dict[str, str]:
     # ignores it and retains its hard-coded probe path.
     if "const char *World::getSketchSaveDirectory" in world:
         directory = section(
-            world, "const char *World::getSketchSaveDirectory", "\n#endif"
+            world, "const char *World::getSketchSaveDirectory", "\n\nbool World::save"
         )
     else:
         directory = """const char *World::getSketchSaveDirectory() const {
@@ -66,7 +66,8 @@ def methods(source: Path) -> dict[str, str]:
         + section(main, "void handleSaveDialogOk(void)", "\nvoid deleteLoadDialog"),
         "typewriter": section(
             writer, "void Typewriter::penDown(u8 px, u8 py)", "\nvoid Typewriter::penUp"
-        ),
+        )
+        + section(writer, "void Typewriter::buttonPress(", "// Callback registration"),
         "load": helper
         + section(dialog, "PPLoadDialog::PPLoadDialog", "\n// Drawing request")
         + section(
@@ -103,6 +104,7 @@ def test(source: Path, out: Path) -> None:
                 "-O1",
                 "-g",
                 "-DPP_RUNTIME_FIXES",
+                *(["-DPP_DIALOG_CONTROL"] if role == "control" else []),
                 "-fsanitize=address,undefined",
                 "-fno-omit-frame-pointer",
                 "-Wno-deprecated-declarations",
@@ -138,10 +140,19 @@ def test(source: Path, out: Path) -> None:
                             "abc",
                             "x.pp",
                             "abcdefghijklmnopqrst",
+                            "a/b",
+                            ".hidden",
+                            "a:b",
+                            "a\\b",
                         )
                         for root in ("none", "legacy", "data", "both")
                         for mode in (
-                            ("new", "exists") if name and root != "none" else ("new",)
+                            ("new", "exists")
+                            if name
+                            and root != "none"
+                            and not any(c in name for c in "/\\:")
+                            and not name.startswith(".")
+                            else ("new",)
                         )
                     ]
             elif kind == "typewriter":

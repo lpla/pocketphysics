@@ -54,9 +54,18 @@ def methods(source):
     thing = (directory / "thing.cpp").read_text()
     circle = (directory / "Circle.cpp").read_text()
     pin = (directory / "Pin.cpp").read_text()
+    start = world.index("const char *World::getSketchSaveDirectory")
+    body = world[
+        world.rindex("#ifdef PP_RUNTIME_FIXES", 0, start) : world.index(
+            "\nbool World::load", start
+        )
+    ]
+    if '#include "pp_save_file.inc"' in body:
+        body = body.replace(
+            '#include "pp_save_file.inc"', (directory / "pp_save_file.inc").read_text()
+        )
     return (
-        section(world, "const char *World::getSketchSaveDirectory", "\n#endif")
-        + section(world, "void World::save", "\nbool World::load")
+        body
         + thing[thing.index("void Thing::addGenericXMLAttributes") :]
         + circle[circle.index("TiXmlElement *Circle::toXML") :]
         + section(pin, "Thing *Pin::getThing", "\nvoid Pin::setb2Joint")
@@ -106,6 +115,7 @@ def test(source, out, archive):
             "-O1",
             "-g",
             "-DPP_RUNTIME_FIXES",
+            *(["-DPP_SAVE_CONTROL"] if role == "control" else []),
             "-fsanitize=address,undefined",
             "-fno-omit-frame-pointer",
             "-Wno-write-strings",
@@ -146,7 +156,15 @@ def test(source, out, archive):
                 for count in (0, 2, 49)
                 for placement in ("first", "last")
                 for root in ("legacy", "data", "both")
-                for mode in ("unknown", "allocfail")
+                for mode in (
+                    "unknown",
+                    "allocfail",
+                    "staging",
+                    "backup",
+                    "close",
+                    "rename",
+                    "install",
+                )
             ]
         for index, (args, diagnostic) in enumerate(runs):
             stem = role + "-" + str(index)

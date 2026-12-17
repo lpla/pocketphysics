@@ -89,6 +89,11 @@ int main(int argc, char **argv)
     }
     tw = new Typewriter(name.c_str());
     handleSaveDialogOk();
+    if (name.find_first_of("/\\:") != std::string::npos || name[0] == '.') {
+        assert(tw && !mb && !saves && !live_files && !current_filename[0]);
+        delete tw;
+        return 0;
+    }
     const bool leaked = live_files != 0;
     const bool confirmation = !name.empty() && existing;
     const bool badWorkflow = (mb != nullptr) != confirmation ||

@@ -19,6 +19,15 @@ def patch_dialogs(src):
     header = src / "arm9/source/world.h"
     replace(
         main,
+        "\tchar *text = tw->getText();",
+        r"""	char *text = tw->getText();
+#ifdef PP_RUNTIME_FIXES
+	// The keyboard includes a slash. A sketch name is one filename.
+	if(strpbrk(text, "/\\:") || text[0] == '.') return;
+#endif""",
+    )
+    replace(
+        main,
         '\t\tif( strcmp(text+strlen(text)-3, ".pp") != 0 ) {',
         r"""#ifdef PP_RUNTIME_FIXES
 		if( strlen(text) < 3 || strcmp(text+strlen(text)-3, ".pp") != 0 ) {
@@ -50,8 +59,10 @@ def patch_dialogs(src):
         "\t\tvoid save(char *filename, char *thumbnail);",
         r"""#ifdef PP_RUNTIME_FIXES
 		const char *getSketchSaveDirectory() const;
-#endif
-		void save(char *filename, char *thumbnail);""",
+		bool save(char *filename, char *thumbnail);
+#else
+		void save(char *filename, char *thumbnail);
+#endif""",
     )
     replace(
         world,
@@ -65,9 +76,11 @@ const char *World::getSketchSaveDirectory() const
 		return "pocketphysics/sketches";
 	return "data/pocketphysics/sketches";
 }
-#endif
 
-void World::save(char *filename, char *thumbnail)""",
+bool World::save(char *filename, char *thumbnail)
+#else
+void World::save(char *filename, char *thumbnail)
+#endif""",
     )
     replace(
         world,
@@ -85,7 +98,7 @@ void World::save(char *filename, char *thumbnail)""",
         "\tThing **idtable = (Thing**)malloc(sizeof(Thing*) * (n_things+1));",
         r"""	Thing **idtable = (Thing**)malloc(sizeof(Thing*) * (n_things+1));
 #ifdef PP_RUNTIME_FIXES
-	if(!idtable) return;
+	if(!idtable) return false;
 	idtable[0] = 0;
 	for(int i=0; i<n_things; ++i)
 		idtable[i+1] = things[i];
@@ -104,7 +117,7 @@ void World::save(char *filename, char *thumbnail)""",
         world,
         '\tworldelement->SetDoubleAttribute("gravity_x", DEFAULT_GRAVITY);\n'
         '\tworldelement->SetDoubleAttribute("gravity_y", 0.0);',
-        r'''#ifdef PP_RUNTIME_FIXES
+        r"""#ifdef PP_RUNTIME_FIXES
 	// The sketch format stores the axes in the opposite order to the world.
 	// TinyXML's SetDoubleAttribute uses %g, which loses fixed-point precision.
 	char savedGravityX[32], savedGravityY[32];
@@ -115,7 +128,7 @@ void World::save(char *filename, char *thumbnail)""",
 #else
 	worldelement->SetDoubleAttribute("gravity_x", DEFAULT_GRAVITY);
 	worldelement->SetDoubleAttribute("gravity_y", 0.0);
-#endif''',
+#endif""",
     )
     replace(
         world,
@@ -138,11 +151,93 @@ void World::save(char *filename, char *thumbnail)""",
 						delete thingelement;
 						delete worldelement;
 						free(idtable);
-						return;
+						return false;
 #endif
 					}""",
     )
+    replace(
+        world,
+        '\t\t\tprintf("diropen failed!\\n");\n\t\t\treturn;',
+        '\t\t\tprintf("diropen failed!\\n");\n#ifdef PP_RUNTIME_FIXES\n\t\t\treturn false;\n#else\n\t\t\treturn;\n#endif',
+    )
+    replace(
+        world,
+        "\t// Save\n\t\n\tchar *f = (char*)calloc(1, 255);",
+        """\t// Save
+#ifdef PP_RUNTIME_FIXES
+#include "pp_save_file.inc"
+#else
+\tchar *f = (char*)calloc(1, 255);""",
+    )
+    replace(
+        world,
+        "\tdoc.SaveFile(f);\n\tfree(f);",
+        "\tdoc.SaveFile(f);\n\tfree(f);\n#endif",
+    )
+    replace(
+        main,
+        "\tworld->save(current_filename, thumbnail);",
+        r"""#ifdef PP_RUNTIME_FIXES
+	if(!world->save(current_filename, thumbnail))
+	{
+		mb = new MessageBox(&main_vram, "save failed", 1, "ok", deleteMessageBox);
+		gui->registerOverlayWidget(mb, 0, MAIN_SCREEN);
+		mb->show();
+		mb->pleaseDraw();
+	}
+#else
+	world->save(current_filename, thumbnail);
+#endif""",
+    )
+    replace(
+        main,
+        "void overwriteFile(void)\n{\n\tsave();\n\tdeleteMessageBox();",
+        """void overwriteFile(void)
+{
+#ifdef PP_RUNTIME_FIXES
+	deleteMessageBox();
+	save();
+#else
+	save();
+	deleteMessageBox();
+#endif""",
+    )
+    replace(
+        main,
+        "\tworld->load(load_dialog->getFilename());",
+        r"""#ifdef PP_RUNTIME_FIXES
+	if(!world->load(load_dialog->getFilename()))
+	{
+		deleteLoadDialog();
+		mb = new MessageBox(&main_vram, "load failed", 1, "ok", deleteMessageBox);
+		gui->registerOverlayWidget(mb, 0, MAIN_SCREEN);
+		mb->show();
+		mb->pleaseDraw();
+		return;
+	}
+#else
+	world->load(load_dialog->getFilename());
+#endif""",
+    )
     tw = src / "arm9/source/tobkit/typewriter.cpp"
+    replace(
+        tw,
+        "\t\tif(tilex>=1 && tilex<=24 && tiley<=12) {",
+        """#ifdef PP_RUNTIME_FIXES
+		if(tilex>=1 && tilex<=24 && tiley<12) {
+#else
+		if(tilex>=1 && tilex<=24 && tiley<=12) {
+#endif""",
+    )
+    replace(
+        tw,
+        "\t} else if((button==KEY_RIGHT)&&(cursorpos<=strlength)) {",
+        """#ifdef PP_RUNTIME_FIXES
+	} else if((button==KEY_RIGHT)&&(cursorpos<strlength)) {
+#else
+	} else if((button==KEY_RIGHT)&&(cursorpos<=strlength)) {
+#endif""",
+    )
     replace(
         tw,
         "\t\t\t\t\tfor(u16 i=cursorpos-1;i<=strlength;++i) {",
@@ -162,6 +257,74 @@ void World::save(char *filename, char *thumbnail)""",
 #endif""",
     )
     load = src / "arm9/source/tobkit/loaddialog.cpp"
+    replace(
+        load,
+        '\t\t\tchar *f = (char*)calloc(1, 255);\n\t\t\tsprintf(f, "%s/%s", datadir, names[file_to_delete]);',
+        r"""#ifdef PP_RUNTIME_FIXES
+			char f[320];
+			int length = snprintf(f, sizeof(f), "%s/%s", datadir, names[file_to_delete]);
+			if(length < 0 || size_t(length) >= sizeof(f)) return;
+#else
+			char *f = (char*)calloc(1, 255);
+			sprintf(f, "%s/%s", datadir, names[file_to_delete]);
+#endif""",
+    )
+    replace(
+        load,
+        "\t\t\tremove(f);\n\t\t\tfree(f);",
+        "\t\t\tremove(f);\n#ifndef PP_RUNTIME_FIXES\n\t\t\tfree(f);\n#endif",
+    )
+    replace(
+        load,
+        "\t\tdrawImage(px+2, py+2, 64, 48, thumbnails[thumb]);",
+        """#ifdef PP_RUNTIME_FIXES
+		if(thumbnails[thumb])
+#endif
+			drawImage(px+2, py+2, 64, 48, thumbnails[thumb]);""",
+    )
+    replace(
+        load,
+        "\t// Load\n\tchar *f = (char*)calloc(1, 255);",
+        """#ifdef PP_RUNTIME_FIXES
+	char f[320];
+	int length = snprintf(f, sizeof(f), "%s/%s", datadir, filename);
+	if(length < 0 || size_t(length) >= sizeof(f)) return;
+	TiXmlDocument doc(f);
+#else
+	// Load
+	char *f = (char*)calloc(1, 255);""",
+    )
+    replace(
+        load,
+        "\tTiXmlDocument doc(f);\n\tfree(f);",
+        "\tTiXmlDocument doc(f);\n\tfree(f);\n#endif",
+    )
+    replace(
+        load,
+        "\tconst char *b64screenshot = imageelement->GetText();",
+        """#ifdef PP_RUNTIME_FIXES
+	// The writer emits 6144 bytes as 8192 unpadded ASCII characters.
+	const char *b64screenshot = imageelement ? imageelement->GetText() : 0;
+	if(!b64screenshot || strlen(b64screenshot) != 8192) return;
+	for(const char *p = b64screenshot; *p; ++p)
+		if(!((*p >= 'A' && *p <= 'Z') || (*p >= 'a' && *p <= 'z') ||
+		     (*p >= '0' && *p <= '9') || *p == '+' || *p == '/')) return;
+	char *pixels = 0;
+	if(b64decode(b64screenshot, &pixels) != 6144) { free(pixels); return; }
+	thumbnails[idx] = (u16*)pixels;
+#else
+	const char *b64screenshot = imageelement->GetText();""",
+    )
+    replace(
+        load,
+        "\tthumbnails[idx] = screenshot;",
+        "\tthumbnails[idx] = screenshot;\n#endif",
+    )
+    replace(
+        src / "arm9/source/tobkit/tools.cpp",
+        "\t*res = result;",
+        "\t*res = result;\n#ifdef PP_RUNTIME_FIXES\n\tif(!result) return -1;\n#endif",
+    )
     replace(
         load,
         '#include "../../../generic/command.h"',
@@ -231,7 +394,7 @@ def patch(src):
     world = src / "arm9/source/world.cpp"
     # Keep the frozen modern loader in the alternate preprocessor branch.
     storage = Path(__file__).resolve().parent / "storage_source"
-    for name in ("pp_sketch_input.h", "pp_world_load.inc"):
+    for name in ("pp_sketch_input.h", "pp_world_load.inc", "pp_save_file.inc"):
         (src / "arm9/source" / name).write_bytes((storage / name).read_bytes())
     replace(
         world,

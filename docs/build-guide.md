@@ -93,8 +93,8 @@ tools/repro/test_v06_perf.sh
 
 Single-build output:
 `research-artifacts/build/v06-blocksds-perf/pocketphysics-v0.6-blocksds.nds`.
-It is 821,248 bytes, with SHA-256
-`9b76476812ce8b1d7ca89a28ad37dbe4077899490d33f30fe865fd92df1d468f`.
+It is 823,296 bytes, with SHA-256
+`794e233cc129c9ece96767356f7b4a9696f41bf538ea97d7e7f40b89487718f9`.
 
 The `perf` profile uses the same modern stack, ARM/O3/LTO, fixed-point DS
 hardware math, runtime fixes, polygon validation, the fixed-length estimate

@@ -108,7 +108,7 @@ static bool ppLoadCase(const char *xml,bool expected,int count,
         w.reset(true); if(!ppLoadPhysical(w,count)) return false;
         w.step(); w.reset(true);
         char saved[]="native-roundtrip.pp",thumbnail[]="native-fixture";
-        w.save(saved,thumbnail);
+        if(!w.save(saved,thumbnail)) return false;
         if(!w.load(saved) || !ppLoadPhysical(w,count)) return false;
         float32 restoredX,restoredY;
         w.getGravity(&restoredX,&restoredY);
