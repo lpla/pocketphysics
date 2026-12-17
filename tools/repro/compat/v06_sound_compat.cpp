@@ -18,10 +18,23 @@ void CommandPlaySample(Sample *sample, u8, u8 volume, u8 channel)
 
     const SoundFormat format = sample->is16bit() ? SoundFormat_16Bit : SoundFormat_8Bit;
     const u32 bytes_per_sample = sample->is16bit() ? 2 : 1;
+#ifdef PP_RUNTIME_FIXES
+    const bool repeat = sample->hasPingPongBuffer() && sample->getLoopLength() != 0;
+    // The pinned libnds interface converts length bytes to words. It forwards
+    // the repeat point unchanged. The loop length excludes the attack.
+    const u32 attack = repeat ? sample->getLoopStart() * bytes_per_sample : 0;
+    const u32 data_size = repeat ? 2 * sample->getLoopLength() * bytes_per_sample
+                                 : sample->getNSamples() * bytes_per_sample;
+    const u8 play_volume = volume == NO_VOLUME ? sample->getVolume() / 2 : volume;
+    const int sound_id = soundPlaySampleChannel(channel, sample->playbackData(), format,
+                                                data_size, 16381, play_volume, 64,
+                                                repeat, attack / 4);
+#else
     const u32 data_size = sample->getNSamples() * bytes_per_sample;
     const u8 play_volume = (volume == NO_VOLUME) ? sample->getVolume() / 2 : volume / 2;
     const int sound_id = soundPlaySampleChannel(channel, sample->getData(), format, data_size,
                                                 16381, play_volume, 64, false, 0);
+#endif
     if (channel == 0)
         g_channel0 = sound_id;
 }

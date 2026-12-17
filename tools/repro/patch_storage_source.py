@@ -19,6 +19,36 @@ def patch_dialogs(src):
     header = src / "arm9/source/world.h"
     replace(
         main,
+        "\tu16 *screen = (u16*)malloc(sizeof(u16*)*256*192);\n\tdmaCopy(VRAM_C, screen, 256*192*2);",
+        """#ifdef PP_RUNTIME_FIXES
+	u16 *screen = (u16*)malloc(sizeof(u16)*256*192);
+	if(!screen) { state.draw_window = draw_window_tmp; return 0; }
+	// The dual-screen renderer remaps C at VBlank. Read through the CPU
+	// while C is mapped as LCD, then restore the renderer's exact mapping.
+	int irq = enterCriticalSection();
+	while(REG_CAPTURE & BIT(31));
+	u8 mapping = VRAM_C_CR;
+	vramSetBankC(VRAM_C_LCD);
+	swiFastCopy(VRAM_C, screen, 256*192/2);
+	VRAM_C_CR = mapping;
+	leaveCriticalSection(irq);
+#else
+	u16 *screen = (u16*)malloc(sizeof(u16*)*256*192);
+	dmaCopy(VRAM_C, screen, 256*192*2);
+#endif""",
+    )
+    replace(
+        main,
+        "\tu16 *screen_scaled = (u16*)malloc(2*64*48);",
+        "\tu16 *screen_scaled = (u16*)malloc(2*64*48);\n#ifdef PP_RUNTIME_FIXES\n\tif(!screen_scaled) { free(screen); return 0; }\n#endif",
+    )
+    replace(
+        src / "arm9/source/tobkit/tools.cpp",
+        "\t*outdata = outptr;",
+        "\t*outdata = outptr;\n#ifdef PP_RUNTIME_FIXES\n\tif(!outptr) return;\n#endif",
+    )
+    replace(
+        main,
         "\tchar *text = tw->getText();",
         r"""	char *text = tw->getText();
 #ifdef PP_RUNTIME_FIXES
@@ -178,7 +208,7 @@ void World::save(char *filename, char *thumbnail)
         main,
         "\tworld->save(current_filename, thumbnail);",
         r"""#ifdef PP_RUNTIME_FIXES
-	if(!world->save(current_filename, thumbnail))
+	if(!thumbnail || !world->save(current_filename, thumbnail))
 	{
 		mb = new MessageBox(&main_vram, "save failed", 1, "ok", deleteMessageBox);
 		gui->registerOverlayWidget(mb, 0, MAIN_SCREEN);

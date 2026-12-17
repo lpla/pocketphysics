@@ -32,6 +32,7 @@ tar -xzf "$BOX2D_ARCHIVE" -C "$OUT/deps"
 mv "$OUT/deps/Box2D" "$OUT/deps/box2d-2.0.1"
 
 python3 "$ROOT/tools/repro/patch_v06_source.py" "$OUT"
+python3 "$ROOT/tools/repro/test_pen_audio.py" "$OUT" "$OUT/pen-audio"
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/test_storage_dialogs.py" "$OUT" "$OUT/storage-dialogs"
 source "$ROOT/tools/repro/fetch_locked.sh"
 fetch \

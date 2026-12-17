@@ -62,7 +62,8 @@ int main_vram, closed;
 char current_filename[256] = "original.pp";
 void deleteLoadDialog() { ++closed; }
 void deleteMessageBox() { assert(mb); delete mb; mb = nullptr; }
-char *b64screenshot() { return strdup("preview"); }
+bool failScreenshot;
+char *b64screenshot() { return failScreenshot ? nullptr : strdup("preview"); }
 // PP_METHODS
 
 int main(int argc, char **argv) {
@@ -86,6 +87,11 @@ int main(int argc, char **argv) {
     assert(mb && mb->message == "save failed");
     deleteMessageBox();
     scene.success = true;
+    failScreenshot = true;
+    save();
+    assert(mb && mb->message == "save failed");
+    deleteMessageBox();
+    failScreenshot = false;
     handleLoadDialogOk();
     assert(closed == 2 && !mb && !strcmp(current_filename,argv[1]));
     save();

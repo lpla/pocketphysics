@@ -310,6 +310,55 @@ void handleInput(void)
 
     sample = src / "arm9/source/sample.cpp"
     replace_exact(
+        main_cpp,
+        "\tsmp_crayon->setLoop(PING_PONG_LOOP);\n\tsmp_crayon->setLoopStartAndLength(loopstart, n_samples - loopstart);",
+        """#ifdef PP_RUNTIME_FIXES
+	// Build only the final loop. On low memory the original still plays once.
+	smp_crayon->setLoopStartAndLength(loopstart, n_samples - loopstart);
+	smp_crayon->setLoop(PING_PONG_LOOP);
+#else
+	smp_crayon->setLoop(PING_PONG_LOOP);
+	smp_crayon->setLoopStartAndLength(loopstart, n_samples - loopstart);
+#endif""",
+    )
+    replace_exact(
+        src / "arm9/source/sample.h",
+        "\t\tvoid *getData(void);",
+        """		void *getData(void);
+#ifdef PP_RUNTIME_FIXES
+		void *playbackData() const { return sound_data[0]; }
+		bool hasPingPongBuffer() const { return pingpong_data != 0; }
+#endif""",
+    )
+    replace_exact(
+        sample,
+        "\t\t// Check if enough memory is available",
+        """#ifdef PP_RUNTIME_FIXES
+		setupPingPongLoop();
+		if(!pingpong_data) { loop = NO_LOOP; return false; }
+#else
+		// Check if enough memory is available""",
+    )
+    replace_exact(sample, "\t\tsetupPingPongLoop();\n\t}", "\t\tsetupPingPongLoop();\n#endif\n\t}")
+    replace_exact(
+        sample,
+        "\tpingpong_data = realloc(pingpong_data, original_size + loop_length);",
+        """	pingpong_data = realloc(pingpong_data, original_size + loop_length);
+#ifdef PP_RUNTIME_FIXES
+	if(!pingpong_data) return;
+#endif""",
+    )
+    # Both PCM widths start the reverse copy at the last valid sample.
+    if sample.read_text().count("pp[pos+i] = orig[pos-i];") != 2:
+        raise ValueError("Unexpected reverse loop source")
+    replace_exact(sample, "\t\t\tpp[pos+i] = orig[pos-i];",
+        """#ifdef PP_RUNTIME_FIXES
+			pp[pos+i] = orig[pos-1-i];
+#else
+			pp[pos+i] = orig[pos-i];
+#endif""")
+
+    replace_exact(
         sample,
         """\tchar *smpname = strrchr(filename, '/') + 1;
 \tstrncpy(name, smpname, SAMPLE_NAME_LENGTH);
