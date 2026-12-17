@@ -1,0 +1,1838 @@
+[
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end",
+      "scan_end1"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "scan_end1",
+      "strend",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "scan_end1",
+      "scan_end",
+      "strend"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "scan_end",
+      "strend",
+      "scan_end1"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "strend",
+      "wmask",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "strend",
+      "scan_end1",
+      "wmask",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "strend",
+      "scan_end1",
+      "scan_end",
+      "wmask"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "scan_end1",
+      "wmask",
+      "strend",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "scan_end",
+      "wmask",
+      "strend",
+      "scan_end1"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "wmask",
+      "prev",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "wmask",
+      "strend",
+      "prev",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "prev",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end",
+      "prev"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "strend",
+      "prev",
+      "wmask",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "scan_end1",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "scan_end",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "prev",
+      "limit",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "prev",
+      "wmask",
+      "limit",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "prev",
+      "wmask",
+      "strend",
+      "limit",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "limit",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end",
+      "limit"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "wmask",
+      "limit",
+      "prev",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "strend",
+      "limit",
+      "prev",
+      "wmask",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "scan_end1",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "scan_end",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "limit",
+      "nice_match",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "limit",
+      "prev",
+      "nice_match",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "limit",
+      "prev",
+      "wmask",
+      "nice_match",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "nice_match",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "nice_match",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end",
+      "nice_match"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "prev",
+      "nice_match",
+      "limit",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "wmask",
+      "nice_match",
+      "limit",
+      "prev",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "strend",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "scan_end1",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "scan_end",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "nice_match",
+      "best_len",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "nice_match",
+      "limit",
+      "best_len",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "nice_match",
+      "limit",
+      "prev",
+      "best_len",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "best_len",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "best_len",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "limit",
+      "best_len",
+      "nice_match",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "prev",
+      "best_len",
+      "nice_match",
+      "limit",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "wmask",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "strend",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "best_len",
+      "len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "best_len",
+      "nice_match",
+      "len",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "best_len",
+      "nice_match",
+      "limit",
+      "len",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "len",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "len",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "len",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "len",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end",
+      "len"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "nice_match",
+      "len",
+      "best_len",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "limit",
+      "len",
+      "best_len",
+      "nice_match",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "prev",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "wmask",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "match",
+      "strend",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "len",
+      "match",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "len",
+      "best_len",
+      "match",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "len",
+      "best_len",
+      "nice_match",
+      "match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "match",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "match",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "match",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "match",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "match",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end",
+      "match"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "best_len",
+      "match",
+      "len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "nice_match",
+      "match",
+      "len",
+      "best_len",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "limit",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "prev",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "wmask",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "scan",
+      "strend",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "match",
+      "scan",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "match",
+      "len",
+      "scan",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "match",
+      "len",
+      "best_len",
+      "scan",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "scan",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "scan",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "scan",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "scan",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "len",
+      "scan",
+      "match",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "best_len",
+      "scan",
+      "match",
+      "len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "nice_match",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "limit",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "prev",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "wmask",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "chain_length",
+      "strend",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "chain_length",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "match",
+      "chain_length",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "match",
+      "len",
+      "chain_length",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "chain_length",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "chain_length",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "chain_length",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "chain_length",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "chain_length",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "chain_length",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "chain_length",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end",
+      "chain_length"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "match",
+      "chain_length",
+      "scan",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "len",
+      "chain_length",
+      "scan",
+      "match",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "best_len",
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "nice_match",
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "limit",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "limit",
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "prev",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "prev",
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "wmask",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "wmask",
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "strend",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  },
+  {
+    "order": [
+      "strend",
+      "chain_length",
+      "scan",
+      "match",
+      "len",
+      "best_len",
+      "nice_match",
+      "limit",
+      "prev",
+      "wmask",
+      "scan_end1",
+      "scan_end"
+    ],
+    "match": false
+  }
+]

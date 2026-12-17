@@ -46,3 +46,9 @@ research/results/world-removal/** -text -whitespace
 research/results/world-removal/README.md text whitespace
 research/results/storage-roundtrip/** -text -whitespace
 research/results/storage-roundtrip/README.md text whitespace
+research/results/stroke-validation/** -text -whitespace
+research/results/stroke-validation/README.md text whitespace
+research/results/angle-trajectory/** -text -whitespace
+research/results/angle-trajectory/README.md text whitespace
+research/results/deflate-study/** -text -whitespace
+research/results/deflate-study/README.md text whitespace

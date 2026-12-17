@@ -1,0 +1,49 @@
+--- a/deflate.c
++++ b/deflate.c
+@@ -265,11 +265,17 @@
+     if (memLevel < 1 || memLevel > MAX_MEM_LEVEL || method != Z_DEFLATED ||
+         windowBits < 8 || windowBits > 15 || level < 0 || level > 9 ||
+         strategy < 0 || strategy > Z_FIXED) {
++        iprintf("!!DEFLATE INIT FAIL!! ml:%d mx:%d me:%d zd:%d wb:%d le:%d st:%d zf:%d\n",
++                memLevel, MAX_MEM_LEVEL, method, Z_DEFLATED, windowBits,
++                level, strategy, Z_FIXED);
+         return Z_STREAM_ERROR;
+     }
+     if (windowBits == 8) windowBits = 9;  /* until 256-byte window bug fixed */
+     s = (deflate_state *) ZALLOC(strm, 1, sizeof(deflate_state));
+-    if (s == Z_NULL) return Z_MEM_ERROR;
++    if (s == Z_NULL) {
++        iprintf("state fail 1\n");
++        return Z_MEM_ERROR;
++    }
+     strm->state = (struct internal_state FAR *)s;
+     s->strm = strm;
+ 
+@@ -556,16 +562,24 @@
+     int old_flush; /* value of flush param for previous deflate call */
+     deflate_state *s;
+ 
+-    if (strm == Z_NULL || strm->state == Z_NULL ||
+-        flush > Z_FINISH || flush < 0) {
++    if (strm == Z_NULL) return Z_STREAM_ERROR;
++    if (strm->state == Z_NULL) {
++        strm->msg = "no state";
++        return Z_STREAM_ERROR;
++    }
++    if (flush > Z_FINISH || flush < 0) {
++        strm->msg = "bad flush";
+         return Z_STREAM_ERROR;
+     }
+     s = strm->state;
+ 
++    if (strm->next_out == Z_NULL) strm->msg = "nextout null";
++    if (strm->next_in == Z_NULL && strm->avail_in != 0) strm->msg = "nextin null";
++    if (s->status == FINISH_STATE && flush != Z_FINISH) strm->msg = "finish conflict";
+     if (strm->next_out == Z_NULL ||
+         (strm->next_in == Z_NULL && strm->avail_in != 0) ||
+         (s->status == FINISH_STATE && flush != Z_FINISH)) {
+-        ERR_RETURN(strm, Z_STREAM_ERROR);
++        return Z_STREAM_ERROR;
+     }
+     if (strm->avail_out == 0) ERR_RETURN(strm, Z_BUF_ERROR);
+ 

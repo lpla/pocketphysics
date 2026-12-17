@@ -1,0 +1,92 @@
+{
+  "reference_label": "runtime-improved",
+  "candidate_label": "runtime-modern-fixed-ds-fixes",
+  "reference_csv_sha256": "73e295b5fd93104371cf1cbd88a8e98fe67260c6d943129214204009ab249965",
+  "candidate_csv_sha256": "fc51f9b0731f9e1a3adc68cc02500bb4eeee1e7afd66d724178aed3b0b4f70b9",
+  "alignment": "physics step and thing index, first repetition; run validators establish within-specimen repetition",
+  "shared_records": 3528,
+  "only_reference": 0,
+  "only_candidate": 0,
+  "differing_records": 2374,
+  "first_differences": [
+    {
+      "step": 26,
+      "thing": 1,
+      "fields": {
+        "y_bits": [
+          "00028e28",
+          "00028e29"
+        ]
+      }
+    },
+    {
+      "step": 26,
+      "thing": 13,
+      "fields": {
+        "y_bits": [
+          "0002b9d6",
+          "0002b9d5"
+        ]
+      }
+    },
+    {
+      "step": 27,
+      "thing": 1,
+      "fields": {
+        "x_bits": [
+          "0000a6ff",
+          "0000a6fc"
+        ],
+        "y_bits": [
+          "00028988",
+          "00028989"
+        ],
+        "vx_bits": [
+          "ffffb762",
+          "ffffb71c"
+        ],
+        "vy_bits": [
+          "fffff7ca",
+          "fffff7dd"
+        ]
+      }
+    },
+    {
+      "step": 27,
+      "thing": 2,
+      "fields": {
+        "y_bits": [
+          "0002a428",
+          "0002a42a"
+        ],
+        "vy_bits": [
+          "00012a52",
+          "00012a5b"
+        ],
+        "angle_bits": [
+          "fffecbad",
+          "fffecbcb"
+        ],
+        "angular_velocity_bits": [
+          "fff34d0d",
+          "fff34ac9"
+        ]
+      }
+    },
+    {
+      "step": 27,
+      "thing": 3,
+      "fields": {
+        "y_bits": [
+          "0002b43d",
+          "0002b43e"
+        ],
+        "vy_bits": [
+          "000213af",
+          "000213b9"
+        ]
+      }
+    }
+  ],
+  "scope": "Recorded raw transforms, velocities, shape/type/body flags, and awake state. Hidden manifolds and joint parameters are not captured; timing and event alignment are separate."
+}

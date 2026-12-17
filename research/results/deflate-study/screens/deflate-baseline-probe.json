@@ -1,0 +1,2028 @@
+[
+  {
+    "compiler": "r20",
+    "name": "default",
+    "flags": [],
+    "normalized_identity": "7ff4d7b215310275f9ff681bae540f3d4fb1c434cb9fe0902bfbe878ec8a1e83",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "expected_size": 40,
+        "actual_size": 40,
+        "differences": 0,
+        "expected_offset": 196,
+        "actual_offset": 196
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 536,
+        "differences": 452,
+        "expected_offset": 496,
+        "actual_offset": 496
+      },
+      {
+        "function": "longest_match_fast",
+        "expected_size": 300,
+        "actual_size": 300,
+        "differences": 0,
+        "expected_offset": 1016,
+        "actual_offset": 1032
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 492,
+        "differences": 0,
+        "expected_offset": 1316,
+        "actual_offset": 1332
+      },
+      {
+        "function": "flush_pending",
+        "expected_size": 144,
+        "actual_size": 144,
+        "differences": 0,
+        "expected_offset": 1808,
+        "actual_offset": 1824
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 1304,
+        "differences": 1,
+        "expected_offset": 1952,
+        "actual_offset": 1968
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1060,
+        "differences": 1,
+        "expected_offset": 3256,
+        "actual_offset": 3272
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 436,
+        "differences": 0,
+        "expected_offset": 4316,
+        "actual_offset": 4332
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 0,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 124,
+        "actual_offset": 124
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 252,
+        "differences": 0,
+        "expected_offset": 236,
+        "actual_offset": 236
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 488
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 2660,
+        "differences": 5,
+        "expected_offset": 4752,
+        "actual_offset": 4768
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 228,
+        "differences": 0,
+        "expected_offset": 7412,
+        "actual_offset": 7428
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 304,
+        "differences": 0,
+        "expected_offset": 7640,
+        "actual_offset": 7656
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 100,
+        "differences": 0,
+        "expected_offset": 7944,
+        "actual_offset": 7960
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 332,
+        "differences": 0,
+        "expected_offset": 8044,
+        "actual_offset": 8060
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 792,
+        "differences": 0,
+        "expected_offset": 8376,
+        "actual_offset": 8392
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 56,
+        "differences": 0,
+        "expected_offset": 9168,
+        "actual_offset": 9184
+      }
+    ]
+  },
+  {
+    "compiler": "r20",
+    "name": "arm946",
+    "flags": [
+      "-mcpu=arm946e-s",
+      "-mtune=arm946e-s"
+    ],
+    "normalized_identity": "2d69802e15a1fc2aaf38f19ab085f74d4f65717ebfc3c88006ac15baa4f29f9f",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "expected_size": 40,
+        "actual_size": 40,
+        "differences": 8,
+        "expected_offset": 196,
+        "actual_offset": 192
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 532,
+        "differences": 429,
+        "expected_offset": 496,
+        "actual_offset": 484
+      },
+      {
+        "function": "longest_match_fast",
+        "expected_size": 300,
+        "actual_size": 296,
+        "differences": 59,
+        "expected_offset": 1016,
+        "actual_offset": 1016
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 488,
+        "differences": 115,
+        "expected_offset": 1316,
+        "actual_offset": 1312
+      },
+      {
+        "function": "flush_pending",
+        "expected_size": 144,
+        "actual_size": 140,
+        "differences": 37,
+        "expected_offset": 1808,
+        "actual_offset": 1800
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 1316,
+        "differences": 1125,
+        "expected_offset": 1952,
+        "actual_offset": 1940
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1056,
+        "differences": 271,
+        "expected_offset": 3256,
+        "actual_offset": 3256
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 432,
+        "differences": 49,
+        "expected_offset": 4316,
+        "actual_offset": 4312
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 13,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 4,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 68,
+        "differences": 11,
+        "expected_offset": 124,
+        "actual_offset": 124
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 244,
+        "differences": 99,
+        "expected_offset": 236,
+        "actual_offset": 232
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 476
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 2652,
+        "differences": 631,
+        "expected_offset": 4752,
+        "actual_offset": 4744
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 224,
+        "differences": 53,
+        "expected_offset": 7412,
+        "actual_offset": 7396
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 300,
+        "differences": 69,
+        "expected_offset": 7640,
+        "actual_offset": 7620
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 80,
+        "differences": 91,
+        "expected_offset": 7944,
+        "actual_offset": 7920
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 328,
+        "differences": 30,
+        "expected_offset": 8044,
+        "actual_offset": 8000
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 768,
+        "differences": 446,
+        "expected_offset": 8376,
+        "actual_offset": 8328
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 52,
+        "differences": 8,
+        "expected_offset": 9168,
+        "actual_offset": 9096
+      }
+    ]
+  },
+  {
+    "compiler": "r20",
+    "name": "unaligned",
+    "flags": [
+      "-DUNALIGNED_OK"
+    ],
+    "normalized_identity": "1eaa088d7ce7a83c15e12f48534dc600cec53858d98d407f73da26513a4e4da8",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "expected_size": 40,
+        "actual_size": 40,
+        "differences": 0,
+        "expected_offset": 196,
+        "actual_offset": 196
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 440,
+        "differences": 450,
+        "expected_offset": 496,
+        "actual_offset": 496
+      },
+      {
+        "function": "longest_match_fast",
+        "expected_size": 300,
+        "actual_size": 300,
+        "differences": 0,
+        "expected_offset": 1016,
+        "actual_offset": 936
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 492,
+        "differences": 0,
+        "expected_offset": 1316,
+        "actual_offset": 1236
+      },
+      {
+        "function": "flush_pending",
+        "expected_size": 144,
+        "actual_size": 144,
+        "differences": 0,
+        "expected_offset": 1808,
+        "actual_offset": 1728
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 1304,
+        "differences": 1,
+        "expected_offset": 1952,
+        "actual_offset": 1872
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1060,
+        "differences": 1,
+        "expected_offset": 3256,
+        "actual_offset": 3176
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 436,
+        "differences": 0,
+        "expected_offset": 4316,
+        "actual_offset": 4236
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 0,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 124,
+        "actual_offset": 124
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 252,
+        "differences": 0,
+        "expected_offset": 236,
+        "actual_offset": 236
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 488
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 2660,
+        "differences": 5,
+        "expected_offset": 4752,
+        "actual_offset": 4672
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 228,
+        "differences": 0,
+        "expected_offset": 7412,
+        "actual_offset": 7332
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 304,
+        "differences": 0,
+        "expected_offset": 7640,
+        "actual_offset": 7560
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 100,
+        "differences": 0,
+        "expected_offset": 7944,
+        "actual_offset": 7864
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 332,
+        "differences": 0,
+        "expected_offset": 8044,
+        "actual_offset": 7964
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 792,
+        "differences": 0,
+        "expected_offset": 8376,
+        "actual_offset": 8296
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 56,
+        "differences": 0,
+        "expected_offset": 9168,
+        "actual_offset": 9088
+      }
+    ]
+  },
+  {
+    "compiler": "r20",
+    "name": "no-gzip",
+    "flags": [
+      "-DNO_GZIP"
+    ],
+    "normalized_identity": "3fb6fe6e092bc7446620344b2bb358f8294bd90c977faa17c2ddc839dd66e71e",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "expected_size": 40,
+        "actual_size": 40,
+        "differences": 0,
+        "expected_offset": 196,
+        "actual_offset": 196
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 536,
+        "differences": 452,
+        "expected_offset": 496,
+        "actual_offset": 496
+      },
+      {
+        "function": "longest_match_fast",
+        "expected_size": 300,
+        "actual_size": 300,
+        "differences": 0,
+        "expected_offset": 1016,
+        "actual_offset": 1032
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 464,
+        "differences": 161,
+        "expected_offset": 1316,
+        "actual_offset": 1332
+      },
+      {
+        "function": "flush_pending",
+        "expected_size": 144,
+        "actual_size": 144,
+        "differences": 0,
+        "expected_offset": 1808,
+        "actual_offset": 1796
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 1304,
+        "differences": 3,
+        "expected_offset": 1952,
+        "actual_offset": 1940
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1060,
+        "differences": 3,
+        "expected_offset": 3256,
+        "actual_offset": 3244
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 436,
+        "differences": 1,
+        "expected_offset": 4316,
+        "actual_offset": 4304
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 0,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 124,
+        "actual_offset": 124
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 252,
+        "differences": 0,
+        "expected_offset": 236,
+        "actual_offset": 236
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 488
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 916,
+        "differences": 2407,
+        "expected_offset": 4752,
+        "actual_offset": 4740
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 228,
+        "differences": 0,
+        "expected_offset": 7412,
+        "actual_offset": 5656
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 304,
+        "differences": 0,
+        "expected_offset": 7640,
+        "actual_offset": 5884
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 100,
+        "differences": 0,
+        "expected_offset": 7944,
+        "actual_offset": 6188
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 312,
+        "differences": 287,
+        "expected_offset": 8044,
+        "actual_offset": 6288
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 776,
+        "differences": 571,
+        "expected_offset": 8376,
+        "actual_offset": 6600
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 56,
+        "differences": 0,
+        "expected_offset": 9168,
+        "actual_offset": 7376
+      }
+    ]
+  },
+  {
+    "compiler": "r20",
+    "name": "o2",
+    "flags": [
+      "-O2"
+    ],
+    "normalized_identity": "ec778be61f20b82d6c93ada219dedb2cc1a31ffca4d713931864e482c4c11f9f",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "expected_size": 40,
+        "actual_size": 40,
+        "differences": 0,
+        "expected_offset": 196,
+        "actual_offset": 208
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 560,
+        "differences": 500,
+        "expected_offset": 496,
+        "actual_offset": 544
+      },
+      {
+        "function": "longest_match_fast",
+        "expected_size": 300,
+        "actual_size": 300,
+        "differences": 31,
+        "expected_offset": 1016,
+        "actual_offset": 1104
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 540,
+        "differences": 472,
+        "expected_offset": 1316,
+        "actual_offset": 1404
+      },
+      {
+        "function": "flush_pending",
+        "expected_size": 144,
+        "actual_size": 144,
+        "differences": 15,
+        "expected_offset": 1808,
+        "actual_offset": 1944
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 1432,
+        "differences": 1259,
+        "expected_offset": 1952,
+        "actual_offset": 2088
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1140,
+        "differences": 1032,
+        "expected_offset": 3256,
+        "actual_offset": 3520
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 432,
+        "differences": 362,
+        "expected_offset": 4316,
+        "actual_offset": 4660
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 38,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 84,
+        "differences": 77,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 53,
+        "expected_offset": 124,
+        "actual_offset": 136
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 288,
+        "differences": 231,
+        "expected_offset": 236,
+        "actual_offset": 248
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 536
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 2808,
+        "differences": 2467,
+        "expected_offset": 4752,
+        "actual_offset": 5092
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 252,
+        "differences": 228,
+        "expected_offset": 7412,
+        "actual_offset": 7900
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 296,
+        "differences": 252,
+        "expected_offset": 7640,
+        "actual_offset": 8152
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 104,
+        "differences": 44,
+        "expected_offset": 7944,
+        "actual_offset": 8448
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 328,
+        "differences": 270,
+        "expected_offset": 8044,
+        "actual_offset": 8552
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 788,
+        "differences": 678,
+        "expected_offset": 8376,
+        "actual_offset": 8880
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 52,
+        "differences": 29,
+        "expected_offset": 9168,
+        "actual_offset": 9668
+      }
+    ]
+  },
+  {
+    "compiler": "r20",
+    "name": "o3",
+    "flags": [
+      "-O3"
+    ],
+    "normalized_identity": "8ddcd38cd51902af3d4381cb62a988ad23cc87031307b7ba4696882ddb55d90a",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "missing": true
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 560,
+        "differences": 500,
+        "expected_offset": 496,
+        "actual_offset": 504
+      },
+      {
+        "function": "longest_match_fast",
+        "missing": true
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 540,
+        "differences": 472,
+        "expected_offset": 1316,
+        "actual_offset": 1064
+      },
+      {
+        "function": "flush_pending",
+        "missing": true
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 2108,
+        "differences": 1965,
+        "expected_offset": 1952,
+        "actual_offset": 3172
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1684,
+        "differences": 1570,
+        "expected_offset": 3256,
+        "actual_offset": 5280
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 816,
+        "differences": 750,
+        "expected_offset": 4316,
+        "actual_offset": 6964
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 38,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 84,
+        "differences": 77,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 53,
+        "expected_offset": 124,
+        "actual_offset": 136
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 288,
+        "differences": 231,
+        "expected_offset": 236,
+        "actual_offset": 208
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 496
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 3760,
+        "differences": 3446,
+        "expected_offset": 4752,
+        "actual_offset": 7780
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 252,
+        "differences": 228,
+        "expected_offset": 7412,
+        "actual_offset": 11540
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 296,
+        "differences": 252,
+        "expected_offset": 7640,
+        "actual_offset": 1604
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 104,
+        "differences": 44,
+        "expected_offset": 7944,
+        "actual_offset": 1900
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 328,
+        "differences": 270,
+        "expected_offset": 8044,
+        "actual_offset": 2004
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 788,
+        "differences": 678,
+        "expected_offset": 8376,
+        "actual_offset": 2332
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 52,
+        "differences": 29,
+        "expected_offset": 9168,
+        "actual_offset": 3120
+      }
+    ]
+  },
+  {
+    "compiler": "r21",
+    "name": "default",
+    "flags": [],
+    "normalized_identity": "2e276d32337a21b08c088591b47a382ad138433284da732e0fa0b25098be8909",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "expected_size": 40,
+        "actual_size": 40,
+        "differences": 0,
+        "expected_offset": 196,
+        "actual_offset": 196
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 536,
+        "differences": 452,
+        "expected_offset": 496,
+        "actual_offset": 496
+      },
+      {
+        "function": "longest_match_fast",
+        "expected_size": 300,
+        "actual_size": 300,
+        "differences": 0,
+        "expected_offset": 1016,
+        "actual_offset": 1032
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 492,
+        "differences": 6,
+        "expected_offset": 1316,
+        "actual_offset": 1332
+      },
+      {
+        "function": "flush_pending",
+        "expected_size": 144,
+        "actual_size": 144,
+        "differences": 0,
+        "expected_offset": 1808,
+        "actual_offset": 1824
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 1304,
+        "differences": 1,
+        "expected_offset": 1952,
+        "actual_offset": 1968
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1060,
+        "differences": 1,
+        "expected_offset": 3256,
+        "actual_offset": 3272
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 436,
+        "differences": 0,
+        "expected_offset": 4316,
+        "actual_offset": 4332
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 0,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 124,
+        "actual_offset": 124
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 252,
+        "differences": 0,
+        "expected_offset": 236,
+        "actual_offset": 236
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 488
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 2660,
+        "differences": 5,
+        "expected_offset": 4752,
+        "actual_offset": 4768
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 228,
+        "differences": 0,
+        "expected_offset": 7412,
+        "actual_offset": 7428
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 304,
+        "differences": 0,
+        "expected_offset": 7640,
+        "actual_offset": 7656
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 100,
+        "differences": 0,
+        "expected_offset": 7944,
+        "actual_offset": 7960
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 332,
+        "differences": 0,
+        "expected_offset": 8044,
+        "actual_offset": 8060
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 792,
+        "differences": 0,
+        "expected_offset": 8376,
+        "actual_offset": 8392
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 56,
+        "differences": 0,
+        "expected_offset": 9168,
+        "actual_offset": 9184
+      }
+    ]
+  },
+  {
+    "compiler": "r21",
+    "name": "arm946",
+    "flags": [
+      "-mcpu=arm946e-s",
+      "-mtune=arm946e-s"
+    ],
+    "normalized_identity": "f6411e924e0ccae33a206695530c1949ac1f2f490be6156a0572a0e282b5316d",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "expected_size": 40,
+        "actual_size": 40,
+        "differences": 8,
+        "expected_offset": 196,
+        "actual_offset": 192
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 532,
+        "differences": 429,
+        "expected_offset": 496,
+        "actual_offset": 484
+      },
+      {
+        "function": "longest_match_fast",
+        "expected_size": 300,
+        "actual_size": 296,
+        "differences": 59,
+        "expected_offset": 1016,
+        "actual_offset": 1016
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 488,
+        "differences": 119,
+        "expected_offset": 1316,
+        "actual_offset": 1312
+      },
+      {
+        "function": "flush_pending",
+        "expected_size": 144,
+        "actual_size": 140,
+        "differences": 37,
+        "expected_offset": 1808,
+        "actual_offset": 1800
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 1316,
+        "differences": 1125,
+        "expected_offset": 1952,
+        "actual_offset": 1940
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1056,
+        "differences": 271,
+        "expected_offset": 3256,
+        "actual_offset": 3256
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 432,
+        "differences": 49,
+        "expected_offset": 4316,
+        "actual_offset": 4312
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 13,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 4,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 68,
+        "differences": 11,
+        "expected_offset": 124,
+        "actual_offset": 124
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 244,
+        "differences": 99,
+        "expected_offset": 236,
+        "actual_offset": 232
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 476
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 2652,
+        "differences": 631,
+        "expected_offset": 4752,
+        "actual_offset": 4744
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 224,
+        "differences": 53,
+        "expected_offset": 7412,
+        "actual_offset": 7396
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 300,
+        "differences": 69,
+        "expected_offset": 7640,
+        "actual_offset": 7620
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 80,
+        "differences": 91,
+        "expected_offset": 7944,
+        "actual_offset": 7920
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 328,
+        "differences": 30,
+        "expected_offset": 8044,
+        "actual_offset": 8000
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 768,
+        "differences": 446,
+        "expected_offset": 8376,
+        "actual_offset": 8328
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 52,
+        "differences": 8,
+        "expected_offset": 9168,
+        "actual_offset": 9096
+      }
+    ]
+  },
+  {
+    "compiler": "r21",
+    "name": "unaligned",
+    "flags": [
+      "-DUNALIGNED_OK"
+    ],
+    "normalized_identity": "575cfad922f3dc04eda460e1ade32bcba0df157858cb70ad3c1cb0fecadb6877",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "expected_size": 40,
+        "actual_size": 40,
+        "differences": 0,
+        "expected_offset": 196,
+        "actual_offset": 196
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 440,
+        "differences": 450,
+        "expected_offset": 496,
+        "actual_offset": 496
+      },
+      {
+        "function": "longest_match_fast",
+        "expected_size": 300,
+        "actual_size": 300,
+        "differences": 0,
+        "expected_offset": 1016,
+        "actual_offset": 936
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 492,
+        "differences": 6,
+        "expected_offset": 1316,
+        "actual_offset": 1236
+      },
+      {
+        "function": "flush_pending",
+        "expected_size": 144,
+        "actual_size": 144,
+        "differences": 0,
+        "expected_offset": 1808,
+        "actual_offset": 1728
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 1304,
+        "differences": 1,
+        "expected_offset": 1952,
+        "actual_offset": 1872
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1060,
+        "differences": 1,
+        "expected_offset": 3256,
+        "actual_offset": 3176
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 436,
+        "differences": 0,
+        "expected_offset": 4316,
+        "actual_offset": 4236
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 0,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 124,
+        "actual_offset": 124
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 252,
+        "differences": 0,
+        "expected_offset": 236,
+        "actual_offset": 236
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 488
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 2660,
+        "differences": 5,
+        "expected_offset": 4752,
+        "actual_offset": 4672
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 228,
+        "differences": 0,
+        "expected_offset": 7412,
+        "actual_offset": 7332
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 304,
+        "differences": 0,
+        "expected_offset": 7640,
+        "actual_offset": 7560
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 100,
+        "differences": 0,
+        "expected_offset": 7944,
+        "actual_offset": 7864
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 332,
+        "differences": 0,
+        "expected_offset": 8044,
+        "actual_offset": 7964
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 792,
+        "differences": 0,
+        "expected_offset": 8376,
+        "actual_offset": 8296
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 56,
+        "differences": 0,
+        "expected_offset": 9168,
+        "actual_offset": 9088
+      }
+    ]
+  },
+  {
+    "compiler": "r21",
+    "name": "no-gzip",
+    "flags": [
+      "-DNO_GZIP"
+    ],
+    "normalized_identity": "1124cf69c5789c45516e85df8330dc32eade34d72866748227b20a2c90c9484d",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "expected_size": 40,
+        "actual_size": 40,
+        "differences": 0,
+        "expected_offset": 196,
+        "actual_offset": 196
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 536,
+        "differences": 452,
+        "expected_offset": 496,
+        "actual_offset": 496
+      },
+      {
+        "function": "longest_match_fast",
+        "expected_size": 300,
+        "actual_size": 300,
+        "differences": 0,
+        "expected_offset": 1016,
+        "actual_offset": 1032
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 464,
+        "differences": 167,
+        "expected_offset": 1316,
+        "actual_offset": 1332
+      },
+      {
+        "function": "flush_pending",
+        "expected_size": 144,
+        "actual_size": 144,
+        "differences": 0,
+        "expected_offset": 1808,
+        "actual_offset": 1796
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 1304,
+        "differences": 3,
+        "expected_offset": 1952,
+        "actual_offset": 1940
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1060,
+        "differences": 3,
+        "expected_offset": 3256,
+        "actual_offset": 3244
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 436,
+        "differences": 1,
+        "expected_offset": 4316,
+        "actual_offset": 4304
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 0,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 0,
+        "expected_offset": 124,
+        "actual_offset": 124
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 252,
+        "differences": 0,
+        "expected_offset": 236,
+        "actual_offset": 236
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 488
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 916,
+        "differences": 2407,
+        "expected_offset": 4752,
+        "actual_offset": 4740
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 228,
+        "differences": 0,
+        "expected_offset": 7412,
+        "actual_offset": 5656
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 304,
+        "differences": 0,
+        "expected_offset": 7640,
+        "actual_offset": 5884
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 100,
+        "differences": 0,
+        "expected_offset": 7944,
+        "actual_offset": 6188
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 312,
+        "differences": 287,
+        "expected_offset": 8044,
+        "actual_offset": 6288
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 776,
+        "differences": 571,
+        "expected_offset": 8376,
+        "actual_offset": 6600
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 56,
+        "differences": 0,
+        "expected_offset": 9168,
+        "actual_offset": 7376
+      }
+    ]
+  },
+  {
+    "compiler": "r21",
+    "name": "o2",
+    "flags": [
+      "-O2"
+    ],
+    "normalized_identity": "10c7a2f62262b05183a604ef48e21ce9ff68cdc0b1a34d337488a25b97c9219c",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "expected_size": 40,
+        "actual_size": 40,
+        "differences": 0,
+        "expected_offset": 196,
+        "actual_offset": 208
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 560,
+        "differences": 500,
+        "expected_offset": 496,
+        "actual_offset": 544
+      },
+      {
+        "function": "longest_match_fast",
+        "expected_size": 300,
+        "actual_size": 300,
+        "differences": 31,
+        "expected_offset": 1016,
+        "actual_offset": 1104
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 544,
+        "differences": 491,
+        "expected_offset": 1316,
+        "actual_offset": 1404
+      },
+      {
+        "function": "flush_pending",
+        "expected_size": 144,
+        "actual_size": 144,
+        "differences": 15,
+        "expected_offset": 1808,
+        "actual_offset": 1948
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 1444,
+        "differences": 1316,
+        "expected_offset": 1952,
+        "actual_offset": 2092
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1144,
+        "differences": 1015,
+        "expected_offset": 3256,
+        "actual_offset": 3536
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 432,
+        "differences": 362,
+        "expected_offset": 4316,
+        "actual_offset": 4680
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 38,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 84,
+        "differences": 77,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 53,
+        "expected_offset": 124,
+        "actual_offset": 136
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 288,
+        "differences": 231,
+        "expected_offset": 236,
+        "actual_offset": 248
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 536
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 2816,
+        "differences": 2449,
+        "expected_offset": 4752,
+        "actual_offset": 5112
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 248,
+        "differences": 223,
+        "expected_offset": 7412,
+        "actual_offset": 7928
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 296,
+        "differences": 252,
+        "expected_offset": 7640,
+        "actual_offset": 8176
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 104,
+        "differences": 44,
+        "expected_offset": 7944,
+        "actual_offset": 8472
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 324,
+        "differences": 265,
+        "expected_offset": 8044,
+        "actual_offset": 8576
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 792,
+        "differences": 698,
+        "expected_offset": 8376,
+        "actual_offset": 8900
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 52,
+        "differences": 29,
+        "expected_offset": 9168,
+        "actual_offset": 9692
+      }
+    ]
+  },
+  {
+    "compiler": "r21",
+    "name": "o3",
+    "flags": [
+      "-O3"
+    ],
+    "normalized_identity": "c6309465b7acd482c8a20111fdd2a2423540578e35b1e4ae934669a9e4abf8a9",
+    "complete_identity_match": false,
+    "functions": [
+      {
+        "function": "putShortMSB",
+        "missing": true
+      },
+      {
+        "function": "longest_match",
+        "expected_size": 520,
+        "actual_size": 560,
+        "differences": 500,
+        "expected_offset": 496,
+        "actual_offset": 504
+      },
+      {
+        "function": "longest_match_fast",
+        "missing": true
+      },
+      {
+        "function": "fill_window",
+        "expected_size": 492,
+        "actual_size": 544,
+        "differences": 491,
+        "expected_offset": 1316,
+        "actual_offset": 1064
+      },
+      {
+        "function": "flush_pending",
+        "missing": true
+      },
+      {
+        "function": "deflate_slow",
+        "expected_size": 1304,
+        "actual_size": 2148,
+        "differences": 2014,
+        "expected_offset": 1952,
+        "actual_offset": 3176
+      },
+      {
+        "function": "deflate_fast",
+        "expected_size": 1060,
+        "actual_size": 1708,
+        "differences": 1584,
+        "expected_offset": 3256,
+        "actual_offset": 5324
+      },
+      {
+        "function": "deflate_stored",
+        "expected_size": 436,
+        "actual_size": 816,
+        "differences": 750,
+        "expected_offset": 4316,
+        "actual_offset": 7032
+      },
+      {
+        "function": "deflateSetHeader",
+        "expected_size": 52,
+        "actual_size": 52,
+        "differences": 38,
+        "expected_offset": 0,
+        "actual_offset": 0
+      },
+      {
+        "function": "deflatePrime",
+        "expected_size": 72,
+        "actual_size": 84,
+        "differences": 77,
+        "expected_offset": 52,
+        "actual_offset": 52
+      },
+      {
+        "function": "deflateTune",
+        "expected_size": 72,
+        "actual_size": 72,
+        "differences": 53,
+        "expected_offset": 124,
+        "actual_offset": 136
+      },
+      {
+        "function": "deflateEnd",
+        "expected_size": 252,
+        "actual_size": 288,
+        "differences": 231,
+        "expected_offset": 236,
+        "actual_offset": 208
+      },
+      {
+        "function": "deflateCopy",
+        "expected_size": 8,
+        "actual_size": 8,
+        "differences": 0,
+        "expected_offset": 488,
+        "actual_offset": 496
+      },
+      {
+        "function": "deflate",
+        "expected_size": 2660,
+        "actual_size": 3768,
+        "differences": 3479,
+        "expected_offset": 4752,
+        "actual_offset": 7848
+      },
+      {
+        "function": "deflateParams",
+        "expected_size": 228,
+        "actual_size": 248,
+        "differences": 223,
+        "expected_offset": 7412,
+        "actual_offset": 11616
+      },
+      {
+        "function": "deflateSetDictionary",
+        "expected_size": 304,
+        "actual_size": 296,
+        "differences": 252,
+        "expected_offset": 7640,
+        "actual_offset": 1608
+      },
+      {
+        "function": "deflateBound",
+        "expected_size": 100,
+        "actual_size": 104,
+        "differences": 44,
+        "expected_offset": 7944,
+        "actual_offset": 1904
+      },
+      {
+        "function": "deflateReset",
+        "expected_size": 332,
+        "actual_size": 324,
+        "differences": 265,
+        "expected_offset": 8044,
+        "actual_offset": 2008
+      },
+      {
+        "function": "deflateInit2_",
+        "expected_size": 792,
+        "actual_size": 792,
+        "differences": 697,
+        "expected_offset": 8376,
+        "actual_offset": 2332
+      },
+      {
+        "function": "deflateInit_",
+        "expected_size": 56,
+        "actual_size": 52,
+        "differences": 29,
+        "expected_offset": 9168,
+        "actual_offset": 3124
+      }
+    ]
+  }
+]

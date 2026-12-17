@@ -1,0 +1,23 @@
+--- a/deflate.c
++++ b/deflate.c
+@@ -1066,7 +1066,7 @@
+ #else
+     register Bytef *strend = s->window + s->strstart + MAX_MATCH;
+     register Byte scan_end1  = scan[best_len-1];
+-    register Byte scan_end   = scan[best_len];
++    register int scan_end   = scan[best_len];
+ #endif
+ 
+     /* The code is optimized for HASH_BITS >= 8 and MAX_MATCH-2 multiple of 16.
+@@ -1132,10 +1132,7 @@
+ 
+ #else /* UNALIGNED_OK */
+ 
+-        if (match[best_len]   != scan_end  ||
+-            match[best_len-1] != scan_end1 ||
+-            *match            != *scan     ||
+-            *++match          != scan[1])      continue;
++        if (match[best_len] != scan_end || *match != *scan || match[best_len-1] != scan_end1 || *++match != scan[1]) continue;
+ 
+         /* The check at best_len-1 can be removed because it will be made
+          * again later. (This heuristic is not always a win.)

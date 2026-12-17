@@ -82,6 +82,7 @@ PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/test_analyze_inrom
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/test_runtime_replay.py"
 PYTHONPYCACHEPREFIX="$OUT/pycache" python3 "$ROOT/tools/repro/test_emulated_fat.py"
 python3 "$ROOT/tools/repro/test_compare_runtime_bodies.py"
+python3 -B "$ROOT/tools/repro/test_angle_trajectory.py"
 python3 "$ROOT/tools/repro/test_world_load_native.py"
 python3 "$ROOT/tools/repro/test_signed_length_native.py"
 python3 "$ROOT/tools/repro/test_signed_length_model.py"

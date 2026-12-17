@@ -1,0 +1,4 @@
+runtime-modern-fixed-ds-trig 1: complete GUI/lifecycle/dragging replay, raw-state SHA256 426d81b2999b77d1d797b7b314e7e001c584d04345c18278cbbccf58a3fbc3e6
+runtime-modern-fixed-ds-trig 2: complete GUI/lifecycle/dragging replay, raw-state SHA256 426d81b2999b77d1d797b7b314e7e001c584d04345c18278cbbccf58a3fbc3e6
+runtime-modern-fixed-ds-trig 3: complete GUI/lifecycle/dragging replay, raw-state SHA256 426d81b2999b77d1d797b7b314e7e001c584d04345c18278cbbccf58a3fbc3e6
+All repeated timing records and raw traces match within each binary.

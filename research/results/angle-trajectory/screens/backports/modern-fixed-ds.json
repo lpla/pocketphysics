@@ -1,0 +1,13 @@
+{
+  "reference_label": "runtime-modern-fixed-ds",
+  "candidate_label": "runtime-modern-fixed-ds-backports",
+  "reference_csv_sha256": "73e295b5fd93104371cf1cbd88a8e98fe67260c6d943129214204009ab249965",
+  "candidate_csv_sha256": "9f171413d8aae935a7feef42165f9b9959d610ab8bbd1b39725bb26e25685611",
+  "alignment": "physics step and thing index, first repetition; run validators establish within-specimen repetition",
+  "shared_records": 3528,
+  "only_reference": 0,
+  "only_candidate": 0,
+  "differing_records": 0,
+  "first_differences": [],
+  "scope": "Recorded raw transforms, velocities, shape/type/body flags, and awake state. Hidden manifolds and joint parameters are not captured; timing and event alignment are separate."
+}

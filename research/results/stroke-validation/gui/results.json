@@ -1,0 +1,129 @@
+{
+  "save": {
+    "gravity.pp": {
+      "sha256": "ce10eb009b6073c3d8d7a8ac753d98f7bb9e51f391a40c0c1a7d9cd79bc8dccd",
+      "colors": 175
+    }
+  },
+  "reopen": {
+    "gravity.pp": {
+      "sha256": "ce10eb009b6073c3d8d7a8ac753d98f7bb9e51f391a40c0c1a7d9cd79bc8dccd",
+      "colors": 175
+    }
+  },
+  "blank": {
+    "gravity.pp": {
+      "sha256": "ce10eb009b6073c3d8d7a8ac753d98f7bb9e51f391a40c0c1a7d9cd79bc8dccd",
+      "colors": 175
+    }
+  },
+  "short": {
+    "gravity.pp": {
+      "sha256": "ce10eb009b6073c3d8d7a8ac753d98f7bb9e51f391a40c0c1a7d9cd79bc8dccd",
+      "colors": 175
+    }
+  },
+  "new": {
+    "pp.pp": {
+      "sha256": "df6e1f840c561d91f38ee984119319e7e8103e0ce30295c1a79c7e7be6e0b71e",
+      "colors": 171
+    }
+  },
+  "decline": {
+    "gravity.pp": {
+      "sha256": "92974d50c1ec04c6b3793f8fa37ff70679a48028e98b7cbae061249c32126b4d",
+      "colors": 1
+    }
+  },
+  "delete": {},
+  "ordinary": {
+    "gravity.pp": {
+      "sha256": "ce10eb009b6073c3d8d7a8ac753d98f7bb9e51f391a40c0c1a7d9cd79bc8dccd",
+      "colors": 175
+    }
+  },
+  "badload": {
+    "gravity.pp": {
+      "sha256": "0036ce241ba6e6637fa94441c8d85219022c256ed9388388010f7c067427bde8"
+    },
+    "pp.pp": {
+      "sha256": "df6e1f840c561d91f38ee984119319e7e8103e0ce30295c1a79c7e7be6e0b71e",
+      "colors": 171
+    }
+  },
+  "blocksave": {
+    "gravity.pp": {
+      "sha256": "ce10eb009b6073c3d8d7a8ac753d98f7bb9e51f391a40c0c1a7d9cd79bc8dccd",
+      "colors": 175
+    },
+    "gravity.pp.bak": {
+      "sha256": "d59c2a5f721ce135ce54628b1ad8ad8b8eb26c8bbe2e2abe1cdca97e2d6ab446"
+    },
+    "gravity.ppp.pp": {
+      "sha256": "ce10eb009b6073c3d8d7a8ac753d98f7bb9e51f391a40c0c1a7d9cd79bc8dccd",
+      "colors": 175
+    }
+  },
+  "canceldelete": {
+    "gravity.pp": {
+      "sha256": "ce10eb009b6073c3d8d7a8ac753d98f7bb9e51f391a40c0c1a7d9cd79bc8dccd",
+      "colors": 175
+    }
+  },
+  "crossed": {
+    "pp.pp": {
+      "sha256": "df6e1f840c561d91f38ee984119319e7e8103e0ce30295c1a79c7e7be6e0b71e",
+      "shapes": 0,
+      "vertices": 0
+    }
+  },
+  "repeated": {
+    "pp.pp": {
+      "sha256": "9fa2ab2cb0707fe9fc7840facc86160c768ce0340d764d3a4882773f121b97e7",
+      "shapes": 1,
+      "vertices": 4
+    }
+  },
+  "long": {
+    "pp.pp": {
+      "sha256": "ee2d542fa00c38a44d1eb0bc3a648da7d0831335c1c0c9903248a2d6cba6beaf",
+      "shapes": 1,
+      "vertices": 63
+    }
+  },
+  "flat": {
+    "pp.pp": {
+      "sha256": "df6e1f840c561d91f38ee984119319e7e8103e0ce30295c1a79c7e7be6e0b71e",
+      "shapes": 0,
+      "vertices": 0
+    }
+  },
+  "narrow": {
+    "pp.pp": {
+      "sha256": "df6e1f840c561d91f38ee984119319e7e8103e0ce30295c1a79c7e7be6e0b71e",
+      "shapes": 0,
+      "vertices": 0
+    }
+  },
+  "tiny": {
+    "pp.pp": {
+      "sha256": "df6e1f840c561d91f38ee984119319e7e8103e0ce30295c1a79c7e7be6e0b71e",
+      "shapes": 0,
+      "vertices": 0
+    }
+  },
+  "fast": {
+    "pp.pp": {
+      "sha256": "df6e1f840c561d91f38ee984119319e7e8103e0ce30295c1a79c7e7be6e0b71e",
+      "shapes": 0,
+      "vertices": 0
+    }
+  },
+  "before": {
+    "pp.pp": {
+      "sha256": "8fed80d97ecbe8a718f7bd4bd23b6af7cbdbe03b80d556e0a121304dd962103f",
+      "shapes": 1,
+      "vertices": 4
+    }
+  }
+}

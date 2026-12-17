@@ -1,0 +1,898 @@
+[
+  {
+    "compiler": "r20",
+    "flags": "",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-fre",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-pre",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-ccp",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-dce",
+    "size": 632,
+    "distance": 551,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-ch",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-sra",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-copyrename",
+    "size": 524,
+    "distance": 442,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-loop-optimize",
+    "size": 532,
+    "distance": 383,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-loop-im",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-vrp",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-unit-at-a-time",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-merge-constants",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-ipa-pure-const",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-ipa-reference",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-common",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-strict-aliasing",
+    "size": 536,
+    "distance": 447,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-inline",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-gcse",
+    "size": 532,
+    "distance": 442,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-cse-follow-jumps",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-cse-skip-blocks",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-regmove",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-optimize-sibling-calls",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-schedule-insns",
+    "size": 536,
+    "distance": 469,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-schedule-insns2",
+    "size": 536,
+    "distance": 459,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-reorder-blocks",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-caller-saves",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-guess-branch-probability",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-salias",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-copy-prop",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-loop-ivcanon",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-ter",
+    "size": 536,
+    "distance": 448,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-dominator-opts",
+    "size": 596,
+    "distance": 489,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-ivopts",
+    "size": 532,
+    "distance": 383,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-expensive-optimizations",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-crossjumping",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-delete-null-pointer-checks",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-if-conversion",
+    "size": 536,
+    "distance": 453,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-if-conversion2",
+    "size": 536,
+    "distance": 456,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-function-cse",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-peephole2",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-dse",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-sink",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-store-ccp",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-store-copy-prop",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-reorder-functions",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-ident",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-early-inlining",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-inline-functions",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-inline-functions-called-once",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-branch-count-reg",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-defer-pop",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-align-functions",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-align-jumps",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-align-labels",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-align-loops",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-rename-registers",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-web",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fweb",
+    "size": 532,
+    "distance": 401,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-frename-registers",
+    "size": 532,
+    "distance": 448,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop -fno-tree-loop-ivcanon",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop -fno-tree-ter",
+    "size": 536,
+    "distance": 448,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop -fno-ivopts",
+    "size": 532,
+    "distance": 383,
+    "function_match": false
+  },
+  {
+    "compiler": "r20",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop -fno-tree-copyrename",
+    "size": 524,
+    "distance": 442,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-fre",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-pre",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-ccp",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-dce",
+    "size": 632,
+    "distance": 551,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-ch",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-sra",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-copyrename",
+    "size": 524,
+    "distance": 442,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-loop-optimize",
+    "size": 532,
+    "distance": 383,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-loop-im",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-vrp",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-unit-at-a-time",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-merge-constants",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-ipa-pure-const",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-ipa-reference",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-common",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-strict-aliasing",
+    "size": 536,
+    "distance": 447,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-inline",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-gcse",
+    "size": 532,
+    "distance": 442,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-cse-follow-jumps",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-cse-skip-blocks",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-regmove",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-optimize-sibling-calls",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-schedule-insns",
+    "size": 536,
+    "distance": 469,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-schedule-insns2",
+    "size": 536,
+    "distance": 459,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-reorder-blocks",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-caller-saves",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-guess-branch-probability",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-salias",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-copy-prop",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-loop-ivcanon",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-ter",
+    "size": 536,
+    "distance": 448,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-dominator-opts",
+    "size": 596,
+    "distance": 489,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-ivopts",
+    "size": 532,
+    "distance": 383,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-expensive-optimizations",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-crossjumping",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-delete-null-pointer-checks",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-if-conversion",
+    "size": 536,
+    "distance": 453,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-if-conversion2",
+    "size": 536,
+    "distance": 456,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-function-cse",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-peephole2",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-dse",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-sink",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-store-ccp",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-store-copy-prop",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-reorder-functions",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-ident",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-early-inlining",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-inline-functions",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-inline-functions-called-once",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-branch-count-reg",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-defer-pop",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-align-functions",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-align-jumps",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-align-labels",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-align-loops",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-rename-registers",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-web",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fweb",
+    "size": 532,
+    "distance": 401,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-frename-registers",
+    "size": 532,
+    "distance": 448,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop -fno-tree-loop-ivcanon",
+    "size": 536,
+    "distance": 452,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop -fno-tree-ter",
+    "size": 536,
+    "distance": 448,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop -fno-ivopts",
+    "size": 532,
+    "distance": 383,
+    "function_match": false
+  },
+  {
+    "compiler": "r21",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop -fno-tree-copyrename",
+    "size": 524,
+    "distance": 442,
+    "function_match": false
+  }
+]

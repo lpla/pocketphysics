@@ -1,0 +1,16 @@
+{
+  "schema": 2,
+  "protocol": "runtime-fat",
+  "git_commit": "368df8e0d352f63c2bdd4b59973709cd53c969ed",
+  "working_tree_dirty": false,
+  "emulator": "melonds",
+  "repeats": 3,
+  "duration_limit_seconds": 50,
+  "docker_image": "sha256:942c05af699988f1749c573b1d92b4121deb08fe891ae3c94000baa8e4ceb10d",
+  "docker_image_id": "sha256:942c05af699988f1749c573b1d92b4121deb08fe891ae3c94000baa8e4ceb10d",
+  "configuration_seed_sha256": "6973221b3a0f77b5d146d30715c0eeae79e30a0789f69dde40956e4205af90e4",
+  "rom_sha256": "a41930a1a071da004cbb59f5362d84dea7c98653ffacaa61e5a947d94510973c",
+  "rom_size_bytes": 802816,
+  "configuration": "Independent FAT image and fully seeded DLDI configuration per repetition; no folder synchronization.",
+  "termination": "SIGINT requests normal Qt frontend shutdown; Xvfb remains alive until the emulator exits; SIGKILL fallback after ten seconds is rejected."
+}

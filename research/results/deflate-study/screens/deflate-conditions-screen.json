@@ -1,0 +1,962 @@
+[
+  {
+    "source": "original",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "original",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "split-1",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "split-2",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "split-3",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end1 -> register int scan_end1",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "register Byte scan_end -> register int scan_end",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "IPos limit -> uInt limit",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "register Bytef *scan -> Bytef *scan",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "register Bytef *strend -> Bytef *strend",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-1",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-2",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-3",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-4",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-5",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-6",
+    "flags": "-fno-tree-dce",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-tree-salias",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-tree-salias -fno-tree-copy-prop",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-tree-ter",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-tree-copyrename",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-tree-dominator-opts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-ivopts",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-gcse",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-tree-ch",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-tree-loop-ivcanon",
+    "match": false
+  },
+  {
+    "source": "unsigned-int-7",
+    "flags": "-fno-tree-dce",
+    "match": false
+  }
+]

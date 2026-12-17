@@ -1,0 +1,3917 @@
+[
+  {
+    "name": "original",
+    "flags": [],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "7ff4d7b215310275f9ff681bae540f3d4fb1c434cb9fe0902bfbe878ec8a1e83",
+    "source": "0.c",
+    "object": "0.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "9be7007accd32f86bb4fd15286e7228179e6596c08c2d4e8820bcc091693e600",
+    "source": "1.c",
+    "object": "1.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "0432cc7fced7ba54a56ba70d37fc5973fb2f3bfb2e96f5a2d8836c3d2d978e7e",
+    "source": "2.c",
+    "object": "2.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "7ff4d7b215310275f9ff681bae540f3d4fb1c434cb9fe0902bfbe878ec8a1e83",
+    "source": "3.c",
+    "object": "3.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse"
+    ],
+    "size": 532,
+    "differences": 442,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6b88b50200db7aa8a94a5ea113b08b6dc830b45d8fc238eefdf61419d48f6747",
+    "source": "4.c",
+    "object": "4.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-crossjumping"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3aa83911b9a793bdbb9b4e74ad4baf7481f6ca45232a5a42937048b0cbaa5cb6",
+    "source": "5.c",
+    "object": "5.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-reorder-blocks"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "7ff4d7b215310275f9ff681bae540f3d4fb1c434cb9fe0902bfbe878ec8a1e83",
+    "source": "8.c",
+    "object": "8.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 401,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "d5d90171f5c3c1b553b5870887ef04349272dd26459a55e089be7b49ba851f9f",
+    "source": "9.c",
+    "object": "9.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-frename-registers"
+    ],
+    "size": 532,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6a1e6e67de654dbcbe1489e07a3be5e23acfeab274001f7931f2ad55b78b255c",
+    "source": "10.c",
+    "object": "10.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-mno-sched-prolog"
+    ],
+    "size": 536,
+    "differences": 472,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "ec6c4b741f778e5e2fef7359bd795cddee2dc3adc9725455e05621d27b24a69f",
+    "source": "11.c",
+    "object": "11.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-strict-aliasing"
+    ],
+    "size": 536,
+    "differences": 447,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "893a6b1fc8dd9ac53d31544685c5ba6ab4e20abbef508040f7c46cdf15f3402f",
+    "source": "12.c",
+    "object": "12.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3e477871a2dae01d25793e55ab871f3ba2819a46f6e3d7a57fd9140a1a17a647",
+    "source": "13.c",
+    "object": "13.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-tree-sra"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "7ff4d7b215310275f9ff681bae540f3d4fb1c434cb9fe0902bfbe878ec8a1e83",
+    "source": "14.c",
+    "object": "14.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fno-cprop-registers"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "4c876ba1da5cd39dc5e41198e0636e8510abf9083511172dc2f63d645c9d1f42",
+    "source": "15.c",
+    "object": "15.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fno-caller-saves"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "9be7007accd32f86bb4fd15286e7228179e6596c08c2d4e8820bcc091693e600",
+    "source": "16.c",
+    "object": "16.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fno-gcse"
+    ],
+    "size": 532,
+    "differences": 442,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "4c74efec637742f9f094dc4bb1a4bf961416e0e3442dde74cc3f4f82ec906837",
+    "source": "17.c",
+    "object": "17.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fno-crossjumping"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "69f955c5467c19addf5f7c92736813a6cbe86fe79d025776b9d5f21352c50aa3",
+    "source": "18.c",
+    "object": "18.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fno-reorder-blocks"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "9be7007accd32f86bb4fd15286e7228179e6596c08c2d4e8820bcc091693e600",
+    "source": "21.c",
+    "object": "21.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 401,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "653d3fbaedd69bff5e3a460e2fde6690ea9acdb9121b131f5503a7295152bd83",
+    "source": "22.c",
+    "object": "22.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-frename-registers"
+    ],
+    "size": 532,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "447074fddace42a5904f5ac8a440f40f8860c5958dc9d93f86c9dc8885803781",
+    "source": "23.c",
+    "object": "23.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-mno-sched-prolog"
+    ],
+    "size": 536,
+    "differences": 472,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c3acaf11a19cc7cb33cf16f3cdf34a2538216685a94bc29cb2939b5febfa9776",
+    "source": "24.c",
+    "object": "24.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fno-strict-aliasing"
+    ],
+    "size": 536,
+    "differences": 447,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "592b328643c4425f4767248118045aaad6f2e1bdfd98bc28fa04eabc151ce286",
+    "source": "25.c",
+    "object": "25.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "e7854ab408b8dc428dc93953736effcae3bb9bebc7ca357a9d22aae4024536fa",
+    "source": "26.c",
+    "object": "26.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-regmove",
+      "-fno-tree-sra"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "9be7007accd32f86bb4fd15286e7228179e6596c08c2d4e8820bcc091693e600",
+    "source": "27.c",
+    "object": "27.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-caller-saves"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "0432cc7fced7ba54a56ba70d37fc5973fb2f3bfb2e96f5a2d8836c3d2d978e7e",
+    "source": "28.c",
+    "object": "28.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-gcse"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "47da1a9ec089e7da004c7743ae80567dcfcd2491032b544211d3a88676c33178",
+    "source": "29.c",
+    "object": "29.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-crossjumping"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "446687fb6817c888e8abf43d9558b2eb2943f3f9688c5884df3f12c20c7b586d",
+    "source": "30.c",
+    "object": "30.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-reorder-blocks"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "0432cc7fced7ba54a56ba70d37fc5973fb2f3bfb2e96f5a2d8836c3d2d978e7e",
+    "source": "33.c",
+    "object": "33.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 401,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "25d1f620dbc0cb85ad82c85eb897304adbe5c359956492152f48c61eb48bf084",
+    "source": "34.c",
+    "object": "34.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-frename-registers"
+    ],
+    "size": 532,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "8e0f3ceb9bdc76c168d29555bce9c592f6d23ce7f92dd7ad2b866966bd64dcbb",
+    "source": "35.c",
+    "object": "35.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-mno-sched-prolog"
+    ],
+    "size": 536,
+    "differences": 472,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "a6acb0a371d8d9480dbeae680533fb5e48062de5db411d3b055a7955a63cf64e",
+    "source": "36.c",
+    "object": "36.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-strict-aliasing"
+    ],
+    "size": 536,
+    "differences": 447,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b238009f7fc1c6e63a8cce6ce06667df9cacbdbaa28aa2b65f5fe7bea483d4d5",
+    "source": "37.c",
+    "object": "37.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "60355ec67350f6103d82dd149226c331821d93d180619253e98c7f0551694a2d",
+    "source": "38.c",
+    "object": "38.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-tree-sra"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "0432cc7fced7ba54a56ba70d37fc5973fb2f3bfb2e96f5a2d8836c3d2d978e7e",
+    "source": "39.c",
+    "object": "39.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-gcse"
+    ],
+    "size": 532,
+    "differences": 442,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6b88b50200db7aa8a94a5ea113b08b6dc830b45d8fc238eefdf61419d48f6747",
+    "source": "40.c",
+    "object": "40.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-crossjumping"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3aa83911b9a793bdbb9b4e74ad4baf7481f6ca45232a5a42937048b0cbaa5cb6",
+    "source": "41.c",
+    "object": "41.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-reorder-blocks"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "7ff4d7b215310275f9ff681bae540f3d4fb1c434cb9fe0902bfbe878ec8a1e83",
+    "source": "44.c",
+    "object": "44.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 401,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "d5d90171f5c3c1b553b5870887ef04349272dd26459a55e089be7b49ba851f9f",
+    "source": "45.c",
+    "object": "45.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-frename-registers"
+    ],
+    "size": 532,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6a1e6e67de654dbcbe1489e07a3be5e23acfeab274001f7931f2ad55b78b255c",
+    "source": "46.c",
+    "object": "46.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-mno-sched-prolog"
+    ],
+    "size": 536,
+    "differences": 472,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "ec6c4b741f778e5e2fef7359bd795cddee2dc3adc9725455e05621d27b24a69f",
+    "source": "47.c",
+    "object": "47.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-strict-aliasing"
+    ],
+    "size": 536,
+    "differences": 447,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "893a6b1fc8dd9ac53d31544685c5ba6ab4e20abbef508040f7c46cdf15f3402f",
+    "source": "48.c",
+    "object": "48.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3e477871a2dae01d25793e55ab871f3ba2819a46f6e3d7a57fd9140a1a17a647",
+    "source": "49.c",
+    "object": "49.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-tree-sra"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "7ff4d7b215310275f9ff681bae540f3d4fb1c434cb9fe0902bfbe878ec8a1e83",
+    "source": "50.c",
+    "object": "50.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse",
+      "-fno-crossjumping"
+    ],
+    "size": 536,
+    "differences": 454,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "90b12c028231e752ec744cf9f1ab148f9be9d50adc75223a010fe9bb0f0c18f6",
+    "source": "51.c",
+    "object": "51.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse",
+      "-fno-reorder-blocks"
+    ],
+    "size": 532,
+    "differences": 442,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6b88b50200db7aa8a94a5ea113b08b6dc830b45d8fc238eefdf61419d48f6747",
+    "source": "54.c",
+    "object": "54.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 410,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "8d32126eaf25594fd3de717c08445d42d113f7214cfb6f3827c264d6d61a70db",
+    "source": "55.c",
+    "object": "55.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse",
+      "-frename-registers"
+    ],
+    "size": 532,
+    "differences": 441,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "9bcc5d47007ae11364f55a2d6e88da19b20d751626f6d391e722ecccf63b16e4",
+    "source": "56.c",
+    "object": "56.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse",
+      "-mno-sched-prolog"
+    ],
+    "size": 532,
+    "differences": 463,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7364d1e746dd2ab939e0d36cceaa7594d311bf96dbfe588ad5fec5f66726c75",
+    "source": "57.c",
+    "object": "57.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse",
+      "-fno-strict-aliasing"
+    ],
+    "size": 532,
+    "differences": 439,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "5795a31b6bff9301f9fa81202598d794bb85786ea1e260a56ed8d9c4d0ad1836",
+    "source": "58.c",
+    "object": "58.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse",
+      "-fno-tree-ter"
+    ],
+    "size": 532,
+    "differences": 443,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "8f33234e6ed32b305a592fbb2077b943fdb74deb9850d8115115e3b7fb705d3e",
+    "source": "59.c",
+    "object": "59.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-gcse",
+      "-fno-tree-sra"
+    ],
+    "size": 532,
+    "differences": 442,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6b88b50200db7aa8a94a5ea113b08b6dc830b45d8fc238eefdf61419d48f6747",
+    "source": "60.c",
+    "object": "60.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-reorder-blocks"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3aa83911b9a793bdbb9b4e74ad4baf7481f6ca45232a5a42937048b0cbaa5cb6",
+    "source": "63.c",
+    "object": "63.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-crossjumping",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 401,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "38a3f6d4d37e7927a98661445e98d122b983e4670dba4a948329987d19c10d94",
+    "source": "64.c",
+    "object": "64.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-crossjumping",
+      "-frename-registers"
+    ],
+    "size": 532,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "1c027de38021042c9762cdeae2dd95023a3171aa9ae3638ea5102434b4236497",
+    "source": "65.c",
+    "object": "65.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-crossjumping",
+      "-mno-sched-prolog"
+    ],
+    "size": 536,
+    "differences": 472,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "0d37e2714743565f56a70a4854db86fb1a698ae45528a316c1fa20e53b42450f",
+    "source": "66.c",
+    "object": "66.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-strict-aliasing"
+    ],
+    "size": 536,
+    "differences": 447,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "13e19e2bf4e2467647048cc14022196ca3182d354f75168cc6f90c36757fa314",
+    "source": "67.c",
+    "object": "67.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "7bd755c977b2b3d15be90eb2601abc3c4ac364c9c88707e95ecd20953d59428a",
+    "source": "68.c",
+    "object": "68.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-tree-sra"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3aa83911b9a793bdbb9b4e74ad4baf7481f6ca45232a5a42937048b0cbaa5cb6",
+    "source": "69.c",
+    "object": "69.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\ncc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-reorder-blocks"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fweb"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-forward-propagate",
+      "-frename-registers"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-forward-propagate",
+      "-mno-sched-prolog"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-strict-aliasing"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-tree-ter"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-tree-sra"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-reorder-blocks"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fweb"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-split-wide-types",
+      "-frename-registers"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-split-wide-types",
+      "-mno-sched-prolog"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-strict-aliasing"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-tree-ter"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-tree-sra"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 401,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "d5d90171f5c3c1b553b5870887ef04349272dd26459a55e089be7b49ba851f9f",
+    "source": "85.c",
+    "object": "85.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-frename-registers"
+    ],
+    "size": 532,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6a1e6e67de654dbcbe1489e07a3be5e23acfeab274001f7931f2ad55b78b255c",
+    "source": "86.c",
+    "object": "86.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-mno-sched-prolog"
+    ],
+    "size": 536,
+    "differences": 472,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "ec6c4b741f778e5e2fef7359bd795cddee2dc3adc9725455e05621d27b24a69f",
+    "source": "87.c",
+    "object": "87.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fno-strict-aliasing"
+    ],
+    "size": 536,
+    "differences": 447,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "893a6b1fc8dd9ac53d31544685c5ba6ab4e20abbef508040f7c46cdf15f3402f",
+    "source": "88.c",
+    "object": "88.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3e477871a2dae01d25793e55ab871f3ba2819a46f6e3d7a57fd9140a1a17a647",
+    "source": "89.c",
+    "object": "89.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fno-tree-sra"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "7ff4d7b215310275f9ff681bae540f3d4fb1c434cb9fe0902bfbe878ec8a1e83",
+    "source": "90.c",
+    "object": "90.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fweb",
+      "-frename-registers"
+    ],
+    "size": 532,
+    "differences": 462,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "5d3b1db6c4f30e462c91c2ef5d4a4bd2cbe09c27a191d435deaad8b69de89757",
+    "source": "91.c",
+    "object": "91.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fweb",
+      "-mno-sched-prolog"
+    ],
+    "size": 532,
+    "differences": 455,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "169bff3c7ffbd110b58d941658c2964682181b94dc5b3ea1cf955897e9058fa7",
+    "source": "92.c",
+    "object": "92.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fweb",
+      "-fno-strict-aliasing"
+    ],
+    "size": 532,
+    "differences": 433,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "635021107fdc28902716927111b9a60b5ab8dd8cd2959ad845590d46fbd8a53a",
+    "source": "93.c",
+    "object": "93.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fweb",
+      "-fno-tree-ter"
+    ],
+    "size": 532,
+    "differences": 402,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "d38d0095c5b2fa04ac6f6a9ce1ed777f21f0f0ed48cbac8361de5a2dd37de6d8",
+    "source": "94.c",
+    "object": "94.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fweb",
+      "-fno-tree-sra"
+    ],
+    "size": 532,
+    "differences": 401,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "d5d90171f5c3c1b553b5870887ef04349272dd26459a55e089be7b49ba851f9f",
+    "source": "95.c",
+    "object": "95.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-frename-registers",
+      "-mno-sched-prolog"
+    ],
+    "size": 532,
+    "differences": 463,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "f3718647350afe026cba09c87b8b174d4d082f5aea106a7f45edf4736427c84b",
+    "source": "96.c",
+    "object": "96.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-frename-registers",
+      "-fno-strict-aliasing"
+    ],
+    "size": 532,
+    "differences": 451,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "05a800ccc4c6788508d64678d063569b638cbe424218c8e79ccb34f18a03e163",
+    "source": "97.c",
+    "object": "97.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-frename-registers",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 450,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "45685d0d890ee3cc15292d8c4c9bd2d0aeb44719053cb728b2ae26577e13328e",
+    "source": "98.c",
+    "object": "98.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-frename-registers",
+      "-fno-tree-sra"
+    ],
+    "size": 532,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6a1e6e67de654dbcbe1489e07a3be5e23acfeab274001f7931f2ad55b78b255c",
+    "source": "99.c",
+    "object": "99.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-mno-sched-prolog",
+      "-fno-strict-aliasing"
+    ],
+    "size": 536,
+    "differences": 457,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "e0d7fd72f19c7f0c3b00c8b220bcf461a407a74f6d0439dcbfbbc61245b46797",
+    "source": "100.c",
+    "object": "100.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-mno-sched-prolog",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 468,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "8ec36f75ebb9d686ad136bb87b00cfedb1144cff78fc583e2e41c88b282e4a82",
+    "source": "101.c",
+    "object": "101.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-mno-sched-prolog",
+      "-fno-tree-sra"
+    ],
+    "size": 536,
+    "differences": 472,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "ec6c4b741f778e5e2fef7359bd795cddee2dc3adc9725455e05621d27b24a69f",
+    "source": "102.c",
+    "object": "102.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-strict-aliasing",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 445,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "e49a2586314b68660201470e4742e62931bacf1473e9b26b3bbfb0a227925d9d",
+    "source": "103.c",
+    "object": "103.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-strict-aliasing",
+      "-fno-tree-sra"
+    ],
+    "size": 536,
+    "differences": 447,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "893a6b1fc8dd9ac53d31544685c5ba6ab4e20abbef508040f7c46cdf15f3402f",
+    "source": "104.c",
+    "object": "104.o"
+  },
+  {
+    "name": "original",
+    "flags": [
+      "-fno-tree-ter",
+      "-fno-tree-sra"
+    ],
+    "size": 536,
+    "differences": 448,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3e477871a2dae01d25793e55ab871f3ba2819a46f6e3d7a57fd9140a1a17a647",
+    "source": "105.c",
+    "object": "105.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7be8ba911a2812523e50fc4c1750016bfc3d931bb4ae28ec8c1863418aef15c",
+    "source": "106.c",
+    "object": "106.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6a51a3e49575654d8344fdee31ddfabc18e2137f212fcccd9660243a332e9d3a",
+    "source": "107.c",
+    "object": "107.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c1780c36b0c6083697265bc7abc4d984b88643fa663bef14e289bd042b1389eb",
+    "source": "108.c",
+    "object": "108.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7be8ba911a2812523e50fc4c1750016bfc3d931bb4ae28ec8c1863418aef15c",
+    "source": "109.c",
+    "object": "109.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse"
+    ],
+    "size": 528,
+    "differences": 373,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "0b0f9a7fea76043436cc92d72d091593eef0e2452b6d80aacbceb1c7ea39b13e",
+    "source": "110.c",
+    "object": "110.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-crossjumping"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "69e0bd8bc376ca3b4c0a294b0847b92af5045fdfe37e684258a276067f5ebbee",
+    "source": "111.c",
+    "object": "111.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-reorder-blocks"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7be8ba911a2812523e50fc4c1750016bfc3d931bb4ae28ec8c1863418aef15c",
+    "source": "114.c",
+    "object": "114.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 406,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "a936bac172cb0f814d9ef9798b096ddfc341a0805e840d0583225ff234a05ad5",
+    "source": "115.c",
+    "object": "115.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-frename-registers"
+    ],
+    "size": 528,
+    "differences": 455,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "5978e32e115d7f95e1b42fe0b76be1bf91b1a315def73324673d8592473dd532",
+    "source": "116.c",
+    "object": "116.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-mno-sched-prolog"
+    ],
+    "size": 528,
+    "differences": 457,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "92ab0bbff8cde1a78db0fe1b44ac97afcfc87e4f14f39a1d4573ed49e4509750",
+    "source": "117.c",
+    "object": "117.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-strict-aliasing"
+    ],
+    "size": 528,
+    "differences": 408,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "62cab1bf6af2e2b09322ebb7171dc0201b1c2faafa472c9ad5ec171eb653d163",
+    "source": "118.c",
+    "object": "118.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-tree-ter"
+    ],
+    "size": 540,
+    "differences": 371,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "22a6bda075d7b0e77bd833a33332eed959bd76468a0d6d9afdbe60936535ca79",
+    "source": "119.c",
+    "object": "119.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-tree-sra"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7be8ba911a2812523e50fc4c1750016bfc3d931bb4ae28ec8c1863418aef15c",
+    "source": "120.c",
+    "object": "120.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fno-cprop-registers"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "531a8bd1307de11657e62bff31d89967e4105501fb821374924067292ce40120",
+    "source": "121.c",
+    "object": "121.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fno-caller-saves"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6a51a3e49575654d8344fdee31ddfabc18e2137f212fcccd9660243a332e9d3a",
+    "source": "122.c",
+    "object": "122.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fno-gcse"
+    ],
+    "size": 528,
+    "differences": 373,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b85e2ca3bd9ca08da384400284692936155a6c0e060e902d41a4dac47bf0624e",
+    "source": "123.c",
+    "object": "123.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fno-crossjumping"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "60a789cfcca4583e1c84d7de96a7efe4a7e83c181c783152fea5502a415f173b",
+    "source": "124.c",
+    "object": "124.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fno-reorder-blocks"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6a51a3e49575654d8344fdee31ddfabc18e2137f212fcccd9660243a332e9d3a",
+    "source": "127.c",
+    "object": "127.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 406,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "08479f12c736a1d1c23e6568c046e37047c912fca5f340f0c1060ee8a2b0bbfe",
+    "source": "128.c",
+    "object": "128.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-frename-registers"
+    ],
+    "size": 528,
+    "differences": 455,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "407e40589d156242a6f10736d1d6791b7f804b7dd13328b37bd3e6a3e2e45be8",
+    "source": "129.c",
+    "object": "129.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-mno-sched-prolog"
+    ],
+    "size": 528,
+    "differences": 457,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "a87ece69a5ae3caa1da149fa2b2c12163b8e32cbae1af08c5f502da30973f330",
+    "source": "130.c",
+    "object": "130.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fno-strict-aliasing"
+    ],
+    "size": 528,
+    "differences": 408,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "7d81e3b40ded4db2760dc10ff9e4c44b1807e3eb0a29cf28a9043e4dbb28dbd1",
+    "source": "131.c",
+    "object": "131.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fno-tree-ter"
+    ],
+    "size": 540,
+    "differences": 371,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "add45fac9495d1797a11ac18a5cfb676781b12b5c3ac9d273d77dc5a9de7dd9c",
+    "source": "132.c",
+    "object": "132.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-regmove",
+      "-fno-tree-sra"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6a51a3e49575654d8344fdee31ddfabc18e2137f212fcccd9660243a332e9d3a",
+    "source": "133.c",
+    "object": "133.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-caller-saves"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c1780c36b0c6083697265bc7abc4d984b88643fa663bef14e289bd042b1389eb",
+    "source": "134.c",
+    "object": "134.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-gcse"
+    ],
+    "size": 532,
+    "differences": 424,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "31e030e7995ce3ac92236637abf74f367044c5e690ca3e0de980c35a95994c3f",
+    "source": "135.c",
+    "object": "135.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-crossjumping"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "296a7a227adbb434e4ac03cb4feda150976488ba57172b7962c3f02135adacbd",
+    "source": "136.c",
+    "object": "136.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-reorder-blocks"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c1780c36b0c6083697265bc7abc4d984b88643fa663bef14e289bd042b1389eb",
+    "source": "139.c",
+    "object": "139.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 406,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "8169d43e265a2f51f933401565e59f727242e9736eb4c5ccf24ffa282c65c514",
+    "source": "140.c",
+    "object": "140.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-frename-registers"
+    ],
+    "size": 528,
+    "differences": 455,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c6c0c7b4fcb8e4e0f12f2139c941a964c142ce3839b3213fa64c6e02ec990a61",
+    "source": "141.c",
+    "object": "141.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-mno-sched-prolog"
+    ],
+    "size": 528,
+    "differences": 457,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "92f0f381fb8c4d33e24f9133f0d7b84147dc5a72ef2ee0e1f464e197933daca1",
+    "source": "142.c",
+    "object": "142.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-strict-aliasing"
+    ],
+    "size": 528,
+    "differences": 408,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "e6e37bb68fd2ccbed33a45f728be683dc7b7d798ed7829bd2bfa0c38cbf46e60",
+    "source": "143.c",
+    "object": "143.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-tree-ter"
+    ],
+    "size": 540,
+    "differences": 371,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "2a493076c257a76c837150c365535261668dc2fe3f5c96f1b3f12e07963016a6",
+    "source": "144.c",
+    "object": "144.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-tree-sra"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c1780c36b0c6083697265bc7abc4d984b88643fa663bef14e289bd042b1389eb",
+    "source": "145.c",
+    "object": "145.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-gcse"
+    ],
+    "size": 528,
+    "differences": 373,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "0b0f9a7fea76043436cc92d72d091593eef0e2452b6d80aacbceb1c7ea39b13e",
+    "source": "146.c",
+    "object": "146.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-crossjumping"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "69e0bd8bc376ca3b4c0a294b0847b92af5045fdfe37e684258a276067f5ebbee",
+    "source": "147.c",
+    "object": "147.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-reorder-blocks"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7be8ba911a2812523e50fc4c1750016bfc3d931bb4ae28ec8c1863418aef15c",
+    "source": "150.c",
+    "object": "150.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 406,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "a936bac172cb0f814d9ef9798b096ddfc341a0805e840d0583225ff234a05ad5",
+    "source": "151.c",
+    "object": "151.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-frename-registers"
+    ],
+    "size": 528,
+    "differences": 455,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "5978e32e115d7f95e1b42fe0b76be1bf91b1a315def73324673d8592473dd532",
+    "source": "152.c",
+    "object": "152.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-mno-sched-prolog"
+    ],
+    "size": 528,
+    "differences": 457,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "92ab0bbff8cde1a78db0fe1b44ac97afcfc87e4f14f39a1d4573ed49e4509750",
+    "source": "153.c",
+    "object": "153.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-strict-aliasing"
+    ],
+    "size": 528,
+    "differences": 408,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "62cab1bf6af2e2b09322ebb7171dc0201b1c2faafa472c9ad5ec171eb653d163",
+    "source": "154.c",
+    "object": "154.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-tree-ter"
+    ],
+    "size": 540,
+    "differences": 371,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "22a6bda075d7b0e77bd833a33332eed959bd76468a0d6d9afdbe60936535ca79",
+    "source": "155.c",
+    "object": "155.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-tree-sra"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7be8ba911a2812523e50fc4c1750016bfc3d931bb4ae28ec8c1863418aef15c",
+    "source": "156.c",
+    "object": "156.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse",
+      "-fno-crossjumping"
+    ],
+    "size": 528,
+    "differences": 373,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "17bd3f66ef5882f7e222343b05f2e68eb3b9243ee735e15246021749b5ce0d10",
+    "source": "157.c",
+    "object": "157.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse",
+      "-fno-reorder-blocks"
+    ],
+    "size": 528,
+    "differences": 373,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "0b0f9a7fea76043436cc92d72d091593eef0e2452b6d80aacbceb1c7ea39b13e",
+    "source": "160.c",
+    "object": "160.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 408,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "eaa447aba2d59cf18c37afb5642a0227420ab6603a3b1eb8b9351bc87f8b0cba",
+    "source": "161.c",
+    "object": "161.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse",
+      "-frename-registers"
+    ],
+    "size": 528,
+    "differences": 440,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3bf73c2530a3bbbcea7a794fc266c6b08cf157bb67c26cd5abc502b956ad750a",
+    "source": "162.c",
+    "object": "162.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse",
+      "-mno-sched-prolog"
+    ],
+    "size": 528,
+    "differences": 432,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c7996bbb0f8286d394ed2f7be1c939eed7ba6a1c6396cf675e443f0aa0fe9c7a",
+    "source": "163.c",
+    "object": "163.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse",
+      "-fno-strict-aliasing"
+    ],
+    "size": 528,
+    "differences": 383,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "82edd19a18b744ab800fcc87fdea16784a92d8cbfab1556fc1039c8d0357f1ae",
+    "source": "164.c",
+    "object": "164.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 452,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "21073ea55db7142b5c30f30cca82382bf597f8288921f84501ca98858358852f",
+    "source": "165.c",
+    "object": "165.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-gcse",
+      "-fno-tree-sra"
+    ],
+    "size": 528,
+    "differences": 373,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "0b0f9a7fea76043436cc92d72d091593eef0e2452b6d80aacbceb1c7ea39b13e",
+    "source": "166.c",
+    "object": "166.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-reorder-blocks"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "69e0bd8bc376ca3b4c0a294b0847b92af5045fdfe37e684258a276067f5ebbee",
+    "source": "169.c",
+    "object": "169.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-crossjumping",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 406,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "a08211f1f0042b334e06ca0ebe0c9293ebd57ddf3b34936d296dcc177c4f0544",
+    "source": "170.c",
+    "object": "170.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-crossjumping",
+      "-frename-registers"
+    ],
+    "size": 528,
+    "differences": 455,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "cdc1636af50c64b39ed290b4a173e8a7727ddf886322ea1a4bb9543619aeae57",
+    "source": "171.c",
+    "object": "171.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-crossjumping",
+      "-mno-sched-prolog"
+    ],
+    "size": 528,
+    "differences": 457,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3bf44a045298ec1acd327cbe28a22c3216244b386dfc375b5ab55955d56c5627",
+    "source": "172.c",
+    "object": "172.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-strict-aliasing"
+    ],
+    "size": 528,
+    "differences": 408,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "2d27db6448de50e62ddb33c12a85261f9eec742971b218950d86af8a71c884c7",
+    "source": "173.c",
+    "object": "173.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-tree-ter"
+    ],
+    "size": 540,
+    "differences": 371,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "9deb86f83f20ce4b63598fdf88d5fa00581bfd86e39208f90358f85e70210c99",
+    "source": "174.c",
+    "object": "174.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-tree-sra"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "69e0bd8bc376ca3b4c0a294b0847b92af5045fdfe37e684258a276067f5ebbee",
+    "source": "175.c",
+    "object": "175.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\ncc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-reorder-blocks"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fweb"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-forward-propagate",
+      "-frename-registers"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-forward-propagate",
+      "-mno-sched-prolog"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-strict-aliasing"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-tree-ter"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-tree-sra"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-reorder-blocks"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fweb"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-split-wide-types",
+      "-frename-registers"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-split-wide-types",
+      "-mno-sched-prolog"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-strict-aliasing"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-tree-ter"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-tree-sra"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 406,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "a936bac172cb0f814d9ef9798b096ddfc341a0805e840d0583225ff234a05ad5",
+    "source": "191.c",
+    "object": "191.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-frename-registers"
+    ],
+    "size": 528,
+    "differences": 455,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "5978e32e115d7f95e1b42fe0b76be1bf91b1a315def73324673d8592473dd532",
+    "source": "192.c",
+    "object": "192.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-mno-sched-prolog"
+    ],
+    "size": 528,
+    "differences": 457,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "92ab0bbff8cde1a78db0fe1b44ac97afcfc87e4f14f39a1d4573ed49e4509750",
+    "source": "193.c",
+    "object": "193.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fno-strict-aliasing"
+    ],
+    "size": 528,
+    "differences": 408,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "62cab1bf6af2e2b09322ebb7171dc0201b1c2faafa472c9ad5ec171eb653d163",
+    "source": "194.c",
+    "object": "194.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fno-tree-ter"
+    ],
+    "size": 540,
+    "differences": 371,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "22a6bda075d7b0e77bd833a33332eed959bd76468a0d6d9afdbe60936535ca79",
+    "source": "195.c",
+    "object": "195.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fno-tree-sra"
+    ],
+    "size": 528,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7be8ba911a2812523e50fc4c1750016bfc3d931bb4ae28ec8c1863418aef15c",
+    "source": "196.c",
+    "object": "196.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fweb",
+      "-frename-registers"
+    ],
+    "size": 532,
+    "differences": 458,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "f3a4c9ac1b69e3f01464377743ba219517b1f68532288c39ffe9ef564482b59c",
+    "source": "197.c",
+    "object": "197.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fweb",
+      "-mno-sched-prolog"
+    ],
+    "size": 532,
+    "differences": 462,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "f0e3004230345a65fa7671dbb6f915934847352e7f73617fe2f965a0d28519ab",
+    "source": "198.c",
+    "object": "198.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fweb",
+      "-fno-strict-aliasing"
+    ],
+    "size": 532,
+    "differences": 416,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "05db982f7c5609006eeee1e0c496a066017e91a3957ae2f536fee6fb57dd57d7",
+    "source": "199.c",
+    "object": "199.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fweb",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 406,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c33d980ec6a334c605513dac10c3459d5fa3fe4fa7c73e213417e2bb449a3966",
+    "source": "200.c",
+    "object": "200.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fweb",
+      "-fno-tree-sra"
+    ],
+    "size": 532,
+    "differences": 406,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "a936bac172cb0f814d9ef9798b096ddfc341a0805e840d0583225ff234a05ad5",
+    "source": "201.c",
+    "object": "201.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-frename-registers",
+      "-mno-sched-prolog"
+    ],
+    "size": 528,
+    "differences": 461,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "40d4ee4c34bfbadd225e63ab1357653f1b320850b774ebc3b89e1c1aca7d5c34",
+    "source": "202.c",
+    "object": "202.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-frename-registers",
+      "-fno-strict-aliasing"
+    ],
+    "size": 528,
+    "differences": 461,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "a106114beeed876227c58285ab055ddc13e1330b0d97a979519e952b138083ba",
+    "source": "203.c",
+    "object": "203.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-frename-registers",
+      "-fno-tree-ter"
+    ],
+    "size": 540,
+    "differences": 379,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c8c31e7453ccd1d396e1aaf7f075bf7043178a707c48d5299c0ebe412d186a1b",
+    "source": "204.c",
+    "object": "204.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-frename-registers",
+      "-fno-tree-sra"
+    ],
+    "size": 528,
+    "differences": 455,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "5978e32e115d7f95e1b42fe0b76be1bf91b1a315def73324673d8592473dd532",
+    "source": "205.c",
+    "object": "205.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-mno-sched-prolog",
+      "-fno-strict-aliasing"
+    ],
+    "size": 528,
+    "differences": 457,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "4bf4813866aa67e6a1a0bd0176494d7056550c9ee676365a4f1a0c71ed3812dc",
+    "source": "206.c",
+    "object": "206.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-mno-sched-prolog",
+      "-fno-tree-ter"
+    ],
+    "size": 540,
+    "differences": 391,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "1b5d2ad0b810a9c446b6e0965038986792619835468d38ec3cb2855309f70852",
+    "source": "207.c",
+    "object": "207.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-mno-sched-prolog",
+      "-fno-tree-sra"
+    ],
+    "size": 528,
+    "differences": 457,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "92ab0bbff8cde1a78db0fe1b44ac97afcfc87e4f14f39a1d4573ed49e4509750",
+    "source": "208.c",
+    "object": "208.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-strict-aliasing",
+      "-fno-tree-ter"
+    ],
+    "size": 540,
+    "differences": 368,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "94a1aae5d88de32901a7dc45d7b1815a2180ab09519c4affa863f98b1b353a70",
+    "source": "209.c",
+    "object": "209.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-strict-aliasing",
+      "-fno-tree-sra"
+    ],
+    "size": 528,
+    "differences": 408,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "62cab1bf6af2e2b09322ebb7171dc0201b1c2faafa472c9ad5ec171eb653d163",
+    "source": "210.c",
+    "object": "210.o"
+  },
+  {
+    "name": "integer-cache",
+    "flags": [
+      "-fno-tree-ter",
+      "-fno-tree-sra"
+    ],
+    "size": 540,
+    "differences": 371,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "22a6bda075d7b0e77bd833a33332eed959bd76468a0d6d9afdbe60936535ca79",
+    "source": "211.c",
+    "object": "211.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7c9e1d332a7195862da3926131d9c21b40c3c1f0157302b0bb277e4c4499aa9",
+    "source": "212.c",
+    "object": "212.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6acd785de3ca6d0391f832400e037ec257ad913f360c13f2aeddcc8cff0eb0a5",
+    "source": "213.c",
+    "object": "213.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "483c868efface742e2c3bd11712b5ef71ecd0cb1a0d360f266a2b9ebd0cc7704",
+    "source": "214.c",
+    "object": "214.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7c9e1d332a7195862da3926131d9c21b40c3c1f0157302b0bb277e4c4499aa9",
+    "source": "215.c",
+    "object": "215.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse"
+    ],
+    "size": 532,
+    "differences": 471,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c0c9e46b73ad532e5eca52927d96943fc9e9b144a2833954372c028a74d485e9",
+    "source": "216.c",
+    "object": "216.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-crossjumping"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6603df93fd2dd456974d161faa7178b8c1947d47879a1ea75b419f4680ed44ba",
+    "source": "217.c",
+    "object": "217.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-reorder-blocks"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7c9e1d332a7195862da3926131d9c21b40c3c1f0157302b0bb277e4c4499aa9",
+    "source": "220.c",
+    "object": "220.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fweb"
+    ],
+    "size": 524,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3b539a42c4cc9e8f7f64eafe5410de0ee7ce9ddd3182766f697a52c7e6fc72c7",
+    "source": "221.c",
+    "object": "221.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-frename-registers"
+    ],
+    "size": 524,
+    "differences": 463,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "965a6e1f26712a34c17f0582352cd3cd6c2d05474fc7a82266ae836f5269fd26",
+    "source": "222.c",
+    "object": "222.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-mno-sched-prolog"
+    ],
+    "size": 520,
+    "differences": 163,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "bac4302b494d324293b2dd7a505e52f1b5d4556e666dfa4195e533ee995d0da6",
+    "source": "223.c",
+    "object": "223.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-strict-aliasing"
+    ],
+    "size": 524,
+    "differences": 437,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6462e4069c59224817619503d1166865bc8cf8b8e1563b1d190e5133b380bece",
+    "source": "224.c",
+    "object": "224.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 439,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "e3781a8ea800b2b976f9d7bac54e52d4694d916e456e4bc90e5933aac7f95d0b",
+    "source": "225.c",
+    "object": "225.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-tree-sra"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7c9e1d332a7195862da3926131d9c21b40c3c1f0157302b0bb277e4c4499aa9",
+    "source": "226.c",
+    "object": "226.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fno-cprop-registers"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3580cd187f7780f4077805f7e1a5d77adfbd8382e648c8f6d34b57e39f9d8a01",
+    "source": "227.c",
+    "object": "227.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fno-caller-saves"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6acd785de3ca6d0391f832400e037ec257ad913f360c13f2aeddcc8cff0eb0a5",
+    "source": "228.c",
+    "object": "228.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fno-gcse"
+    ],
+    "size": 532,
+    "differences": 471,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "0eb9df0e1c7633afa72db1c2120a66ee11f88ac2f953e39e6a33eb09ab6fbf0f",
+    "source": "229.c",
+    "object": "229.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fno-crossjumping"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "63a7680d57779608bef79da7df4db36c35239e9fc37be499e59a1850cca56707",
+    "source": "230.c",
+    "object": "230.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fno-reorder-blocks"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6acd785de3ca6d0391f832400e037ec257ad913f360c13f2aeddcc8cff0eb0a5",
+    "source": "233.c",
+    "object": "233.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fweb"
+    ],
+    "size": 524,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c74307887be9d460829cfeb3f1658440eb10f23b30c89027c9b6cc0b23276cbb",
+    "source": "234.c",
+    "object": "234.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-frename-registers"
+    ],
+    "size": 524,
+    "differences": 463,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "a7e6491d1a83bd8024aef5a92138cfe886e6e5f28394da14034f37074494185f",
+    "source": "235.c",
+    "object": "235.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-mno-sched-prolog"
+    ],
+    "size": 520,
+    "differences": 163,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "427961ce31dd97830a396e7d759feca8c8fadd12b23a7fccc863976004ad9e33",
+    "source": "236.c",
+    "object": "236.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fno-strict-aliasing"
+    ],
+    "size": 524,
+    "differences": 437,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3feb3acbf459656ee9860df09493dc648fc204cb8aab8355445a49e7538f2ed3",
+    "source": "237.c",
+    "object": "237.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 439,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "83148c1ad261442ef309e65b3aedcf528897df747d0312cd1995786c7aabfe6e",
+    "source": "238.c",
+    "object": "238.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-regmove",
+      "-fno-tree-sra"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6acd785de3ca6d0391f832400e037ec257ad913f360c13f2aeddcc8cff0eb0a5",
+    "source": "239.c",
+    "object": "239.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-caller-saves"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "483c868efface742e2c3bd11712b5ef71ecd0cb1a0d360f266a2b9ebd0cc7704",
+    "source": "240.c",
+    "object": "240.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-gcse"
+    ],
+    "size": 536,
+    "differences": 457,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "2c6e6dcbfc1ac0de6e2d79098566b526717ff2f25a23d0494b1373b0c81f5196",
+    "source": "241.c",
+    "object": "241.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-crossjumping"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "a3b337c4cd1aa124734c3f045598b4bd80d1225b768bd20dbd58d26b86fa1f4c",
+    "source": "242.c",
+    "object": "242.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-reorder-blocks"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "483c868efface742e2c3bd11712b5ef71ecd0cb1a0d360f266a2b9ebd0cc7704",
+    "source": "245.c",
+    "object": "245.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fweb"
+    ],
+    "size": 524,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "939c427835d868b4b71fb8fc1c94c9b118225188d0ea8f14d2a7e8fdf5a8a1f6",
+    "source": "246.c",
+    "object": "246.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-frename-registers"
+    ],
+    "size": 524,
+    "differences": 463,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "8f30e4158aeeb592e1390dd30786bdc88f6e47e579850a430c71d94cf452ec15",
+    "source": "247.c",
+    "object": "247.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-mno-sched-prolog"
+    ],
+    "size": 520,
+    "differences": 163,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "00dfb8c4e8266578984fb614f81a4dc99df86f3da8b8e3a421a67726c3cc99c0",
+    "source": "248.c",
+    "object": "248.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-strict-aliasing"
+    ],
+    "size": 524,
+    "differences": 437,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "056b56a3ebebb5f1ecfdadb685b518e1e9e37f5c350060cedb092e8e1786c099",
+    "source": "249.c",
+    "object": "249.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 439,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "16365a9fdf67961717a28aea58792c78496b026f1990e146d98732f602a35b3b",
+    "source": "250.c",
+    "object": "250.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-cprop-registers",
+      "-fno-tree-sra"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "483c868efface742e2c3bd11712b5ef71ecd0cb1a0d360f266a2b9ebd0cc7704",
+    "source": "251.c",
+    "object": "251.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-gcse"
+    ],
+    "size": 532,
+    "differences": 471,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c0c9e46b73ad532e5eca52927d96943fc9e9b144a2833954372c028a74d485e9",
+    "source": "252.c",
+    "object": "252.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-crossjumping"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6603df93fd2dd456974d161faa7178b8c1947d47879a1ea75b419f4680ed44ba",
+    "source": "253.c",
+    "object": "253.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-reorder-blocks"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7c9e1d332a7195862da3926131d9c21b40c3c1f0157302b0bb277e4c4499aa9",
+    "source": "256.c",
+    "object": "256.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-fweb"
+    ],
+    "size": 524,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3b539a42c4cc9e8f7f64eafe5410de0ee7ce9ddd3182766f697a52c7e6fc72c7",
+    "source": "257.c",
+    "object": "257.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-frename-registers"
+    ],
+    "size": 524,
+    "differences": 463,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "965a6e1f26712a34c17f0582352cd3cd6c2d05474fc7a82266ae836f5269fd26",
+    "source": "258.c",
+    "object": "258.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-mno-sched-prolog"
+    ],
+    "size": 520,
+    "differences": 163,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "bac4302b494d324293b2dd7a505e52f1b5d4556e666dfa4195e533ee995d0da6",
+    "source": "259.c",
+    "object": "259.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-strict-aliasing"
+    ],
+    "size": 524,
+    "differences": 437,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6462e4069c59224817619503d1166865bc8cf8b8e1563b1d190e5133b380bece",
+    "source": "260.c",
+    "object": "260.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 439,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "e3781a8ea800b2b976f9d7bac54e52d4694d916e456e4bc90e5933aac7f95d0b",
+    "source": "261.c",
+    "object": "261.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-caller-saves",
+      "-fno-tree-sra"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7c9e1d332a7195862da3926131d9c21b40c3c1f0157302b0bb277e4c4499aa9",
+    "source": "262.c",
+    "object": "262.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse",
+      "-fno-crossjumping"
+    ],
+    "size": 536,
+    "differences": 459,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "283459ee302ddbf6c126e6f67ef72e1427ba66ff672b9a77ddf50e7908fefb2c",
+    "source": "263.c",
+    "object": "263.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse",
+      "-fno-reorder-blocks"
+    ],
+    "size": 532,
+    "differences": 471,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c0c9e46b73ad532e5eca52927d96943fc9e9b144a2833954372c028a74d485e9",
+    "source": "266.c",
+    "object": "266.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse",
+      "-fweb"
+    ],
+    "size": 532,
+    "differences": 407,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "d07ed2efd562d0f098e4027d3877135c224115100076bcd9dcac605da1f70b3f",
+    "source": "267.c",
+    "object": "267.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse",
+      "-frename-registers"
+    ],
+    "size": 532,
+    "differences": 468,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "764107dad56143f294a1e5eda79694c0f603bda61356eec3a6764c8e8732067a",
+    "source": "268.c",
+    "object": "268.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse",
+      "-mno-sched-prolog"
+    ],
+    "size": 532,
+    "differences": 492,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "752e595e3fbb336b689cee4b6aba7081be91e64943c42ce03c4ae5bae5a5d88f",
+    "source": "269.c",
+    "object": "269.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse",
+      "-fno-strict-aliasing"
+    ],
+    "size": 532,
+    "differences": 469,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "4cbd608addc812defa8f0c46f051b9aab35b4cbb248952bfd03f00afb96d750c",
+    "source": "270.c",
+    "object": "270.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse",
+      "-fno-tree-ter"
+    ],
+    "size": 532,
+    "differences": 472,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "98de5309f4b451cc36ac50e97636d8d3f62dbdf7cfb3656484d041921165201f",
+    "source": "271.c",
+    "object": "271.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-gcse",
+      "-fno-tree-sra"
+    ],
+    "size": 532,
+    "differences": 471,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "c0c9e46b73ad532e5eca52927d96943fc9e9b144a2833954372c028a74d485e9",
+    "source": "272.c",
+    "object": "272.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-forward-propagate"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-reorder-blocks"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6603df93fd2dd456974d161faa7178b8c1947d47879a1ea75b419f4680ed44ba",
+    "source": "275.c",
+    "object": "275.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-crossjumping",
+      "-fweb"
+    ],
+    "size": 524,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "86b2e2d18bf1385ac005c79be28cc2c569ea974cd27ec1a6aaf14d561af17b7a",
+    "source": "276.c",
+    "object": "276.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-crossjumping",
+      "-frename-registers"
+    ],
+    "size": 524,
+    "differences": 463,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "72ccd643f050cc912398e0296bc0f6d0e2c3d173b9bb0fe68a56dad6b47a75bf",
+    "source": "277.c",
+    "object": "277.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-crossjumping",
+      "-mno-sched-prolog"
+    ],
+    "size": 520,
+    "differences": 163,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "730112c84c92a86c05500ac8f9a8f89a781b91a92f3a44be8ac31475ff80f73c",
+    "source": "278.c",
+    "object": "278.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-strict-aliasing"
+    ],
+    "size": 524,
+    "differences": 437,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "39fd1f0cd185368caaa690bcd857f88ba59a79d2d99e2c7a822ea792d5182a95",
+    "source": "279.c",
+    "object": "279.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 439,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "62e852a857e9d3d3bce14416e0a60038e10a3f7fbce505a24c341743d13f322c",
+    "source": "280.c",
+    "object": "280.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-crossjumping",
+      "-fno-tree-sra"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6603df93fd2dd456974d161faa7178b8c1947d47879a1ea75b419f4680ed44ba",
+    "source": "281.c",
+    "object": "281.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-split-wide-types"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\ncc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-reorder-blocks"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fweb"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-forward-propagate",
+      "-frename-registers"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-forward-propagate",
+      "-mno-sched-prolog"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-strict-aliasing"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-tree-ter"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-forward-propagate",
+      "-fno-tree-sra"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-forward-propagate\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-reorder-blocks"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fweb"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-split-wide-types",
+      "-frename-registers"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-split-wide-types",
+      "-mno-sched-prolog"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-strict-aliasing"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-tree-ter"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-split-wide-types",
+      "-fno-tree-sra"
+    ],
+    "error": "cc1: error: unrecognized command line option \"-fno-split-wide-types\"\n"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fweb"
+    ],
+    "size": 524,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3b539a42c4cc9e8f7f64eafe5410de0ee7ce9ddd3182766f697a52c7e6fc72c7",
+    "source": "297.c",
+    "object": "297.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-frename-registers"
+    ],
+    "size": 524,
+    "differences": 463,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "965a6e1f26712a34c17f0582352cd3cd6c2d05474fc7a82266ae836f5269fd26",
+    "source": "298.c",
+    "object": "298.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-mno-sched-prolog"
+    ],
+    "size": 520,
+    "differences": 163,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "bac4302b494d324293b2dd7a505e52f1b5d4556e666dfa4195e533ee995d0da6",
+    "source": "299.c",
+    "object": "299.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fno-strict-aliasing"
+    ],
+    "size": 524,
+    "differences": 437,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6462e4069c59224817619503d1166865bc8cf8b8e1563b1d190e5133b380bece",
+    "source": "300.c",
+    "object": "300.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 439,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "e3781a8ea800b2b976f9d7bac54e52d4694d916e456e4bc90e5933aac7f95d0b",
+    "source": "301.c",
+    "object": "301.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-reorder-blocks",
+      "-fno-tree-sra"
+    ],
+    "size": 520,
+    "differences": 96,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b7c9e1d332a7195862da3926131d9c21b40c3c1f0157302b0bb277e4c4499aa9",
+    "source": "302.c",
+    "object": "302.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fweb",
+      "-frename-registers"
+    ],
+    "size": 528,
+    "differences": 468,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b1ccaf8755b3b64e3436bb4d10594fb8f9202949be30c7a9021709adaf4846b5",
+    "source": "303.c",
+    "object": "303.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fweb",
+      "-mno-sched-prolog"
+    ],
+    "size": 524,
+    "differences": 462,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "202c2d29e54e3f21ec9e3daa57d2d2237d00e1996688e6efcb960c1a9efd2fe3",
+    "source": "304.c",
+    "object": "304.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fweb",
+      "-fno-strict-aliasing"
+    ],
+    "size": 528,
+    "differences": 444,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "efde1c75e23a5e0088f23873bcded79816d0c309032d7260d7f660ffd8f0d414",
+    "source": "305.c",
+    "object": "305.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fweb",
+      "-fno-tree-ter"
+    ],
+    "size": 532,
+    "differences": 417,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "d7b6b235536b87d2b0ace38b7f7bbfb85c1ce5667122846a4460122fd2e66a75",
+    "source": "306.c",
+    "object": "306.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fweb",
+      "-fno-tree-sra"
+    ],
+    "size": 524,
+    "differences": 398,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "3b539a42c4cc9e8f7f64eafe5410de0ee7ce9ddd3182766f697a52c7e6fc72c7",
+    "source": "307.c",
+    "object": "307.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-frename-registers",
+      "-mno-sched-prolog"
+    ],
+    "size": 524,
+    "differences": 468,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "25424cfeb0410cfbb865eb20bfd12eb476701e3c5d1753c2ea59b6e8dc29e4c9",
+    "source": "308.c",
+    "object": "308.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-frename-registers",
+      "-fno-strict-aliasing"
+    ],
+    "size": 524,
+    "differences": 469,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "2a9e63f101879ef46fd1b11cad46b8de31da05e2822b571f859521e27664dd05",
+    "source": "309.c",
+    "object": "309.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-frename-registers",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 440,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "b2983cf5217233c8a3b527674c108cec5143f74c4833e33edac56d7b0f5abfc6",
+    "source": "310.c",
+    "object": "310.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-frename-registers",
+      "-fno-tree-sra"
+    ],
+    "size": 524,
+    "differences": 463,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "965a6e1f26712a34c17f0582352cd3cd6c2d05474fc7a82266ae836f5269fd26",
+    "source": "311.c",
+    "object": "311.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-mno-sched-prolog",
+      "-fno-strict-aliasing"
+    ],
+    "size": 524,
+    "differences": 469,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "1a7d04bfdb31170093a7e952386ace36c2ab73f9ce220bfd53887b0c5c10939a",
+    "source": "312.c",
+    "object": "312.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-mno-sched-prolog",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 459,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "fefacc7875264cad6bc3dd29e969a6432b4f17a71d98803312a7827997a5447e",
+    "source": "313.c",
+    "object": "313.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-mno-sched-prolog",
+      "-fno-tree-sra"
+    ],
+    "size": 520,
+    "differences": 163,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "bac4302b494d324293b2dd7a505e52f1b5d4556e666dfa4195e533ee995d0da6",
+    "source": "314.c",
+    "object": "314.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-strict-aliasing",
+      "-fno-tree-ter"
+    ],
+    "size": 536,
+    "differences": 435,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "154eba8928b7c2e3460d11952b6e06eff678f16b7315f66ef4b279b30fbe3d07",
+    "source": "315.c",
+    "object": "315.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-strict-aliasing",
+      "-fno-tree-sra"
+    ],
+    "size": 524,
+    "differences": 437,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "6462e4069c59224817619503d1166865bc8cf8b8e1563b1d190e5133b380bece",
+    "source": "316.c",
+    "object": "316.o"
+  },
+  {
+    "name": "closest-cache-order",
+    "flags": [
+      "-fno-tree-ter",
+      "-fno-tree-sra"
+    ],
+    "size": 536,
+    "differences": 439,
+    "function_match": false,
+    "complete_identity_match": false,
+    "normalized_identity": "e3781a8ea800b2b976f9d7bac54e52d4694d916e456e4bc90e5933aac7f95d0b",
+    "source": "317.c",
+    "object": "317.o"
+  }
+]

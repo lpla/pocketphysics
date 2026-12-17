@@ -1,0 +1,4 @@
+runtime-improved-libnds-trig 1: complete GUI/lifecycle/dragging replay, raw-state SHA256 f52496229b092db1e576166cca04d2d2d87c6f51c6153a950b0a979916072ad3
+runtime-improved-libnds-trig 2: complete GUI/lifecycle/dragging replay, raw-state SHA256 f52496229b092db1e576166cca04d2d2d87c6f51c6153a950b0a979916072ad3
+runtime-improved-libnds-trig 3: complete GUI/lifecycle/dragging replay, raw-state SHA256 f52496229b092db1e576166cca04d2d2d87c6f51c6153a950b0a979916072ad3
+All repeated timing records and raw traces match within each binary.

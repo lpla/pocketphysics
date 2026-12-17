@@ -16,6 +16,8 @@ cmp "$BASE/first/pocketphysics.base.arm9.elf" "$BASE/second/pocketphysics.base.a
 cmp "$BASE/first/pocketphysics.arm7.elf" "$BASE/second/pocketphysics.arm7.elf"
 
 for role in first second; do
+    python3 -B "$ROOT/tools/repro/verify_recovered_objects.py" \
+        "$ROOT/research/results/deflate-study/assembly-identity.json" "$BASE/$role/build/zlib"
     PYTHONPYCACHEPREFIX="$BASE/pycache" python3 "$ROOT/tools/repro/audit_executable_provenance.py" \
         "$BASE/$role" "$BASE/$role/executable-provenance.json"
 done

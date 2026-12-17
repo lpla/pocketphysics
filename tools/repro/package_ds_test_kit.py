@@ -79,6 +79,10 @@ def package(rom, output):
             "Expected the current improved game ROM. Check test_v06_perf.sh."
         )
     files = {
+        "gpl-3.0.txt": (ROOT / "gpl-3.0.txt").read_bytes(),
+        "SOURCE.txt": (b"Pocket Physics by 0xtob, modified by the lpla fork (GPLv3).\n"
+                       b"https://github.com/lpla/pocketphysics - see docs/build-guide.md\n"
+                       b"Use the full history and the tag accompanying your download.\n"),
         GAME: data,
         "optional/gravity.pp": GRAVITY,
         "START-HERE.txt": GUIDE.format(digest=digest(data)).encode(),
