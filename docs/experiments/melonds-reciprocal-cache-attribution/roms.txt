@@ -1,0 +1,4 @@
+baseline-improved=REPO/.codex-artifacts/build/bench-improved/pocketphysics-v0.6-blocksds.nds
+reciprocal-cache=REPO/.codex-artifacts/build/bench-render-reciprocal-cache/pocketphysics-v0.6-blocksds.nds
+combined-lto-canvas-arm-o2=REPO/.codex-artifacts/build/bench-backport-combined-lto-canvas-arm-o2/pocketphysics-v0.6-blocksds.nds
+final-candidate=REPO/.codex-artifacts/build/bench-final-candidate/pocketphysics-v0.6-blocksds.nds

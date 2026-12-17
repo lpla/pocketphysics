@@ -1,0 +1,13 @@
+{
+  "docker_image": "pocketphysics-desmume:0.9.11",
+  "docker_image_id": "sha256:2a7c5d5e2132d24423be63fceb79b94af12167ef52a9e7c413be30c433b6a868",
+  "docker_platform": "linux/amd64",
+  "duration_limit_seconds": 45,
+  "emulator": "desmume",
+  "emulator_version": "0.9.11-4.1 (Debian bookworm)",
+  "git_commit": "3023c09daffd9e75226b25a478b6fa7eb1fe6e4d",
+  "max_timing_spread_percent": 0.0,
+  "repeats": 3,
+  "schema": 1,
+  "working_tree_dirty": false
+}

@@ -9,7 +9,7 @@ and its evidence separately.
 
 ## Remaining Source Recovery
 
-The unused zlib `deflate` archive member remains an assembly reconstruction.
+The [unused zlib `deflate` archive member](../research/results/deflate-study/) remains an assembly reconstruction.
 It contributes no executable bytes to the ROM. Replacing it requires complete
 normalized archive-object identity from C, including data, relocations, symbols,
 alignment, and ELF attributes. Matching function size or most instructions is
@@ -39,17 +39,15 @@ insufficient. This target is separate from the accepted linked-ROM identity.
   must exercise that domain through the real mouse-joint/touch path, preserve
   state and render-work evidence, and separate operation attribution from
   timing instrumentation.
-- **Malformed sketches:** direct polygon API crashes have reproducible host
-  controls, but their reachability through pen debounce, closure, simplification,
-  triangulation, and shape insertion is not established. Short strokes,
-  duplicate samples, intersecting paths, zero area, and narrow shapes need
-  independent touch-to-physics regression cases.
-- **Per-frame physics equivalence:** current aggregate checksums and integer
-  position bounds did not establish complete cross-role trajectories. The
-  normal-loop protocol now records raw body transforms/velocities and contact/
-  joint counts; it exposed the [length-threshold regression](length-threshold-study.md).
-  Aligned trajectory equivalence, complete manifolds/joint parameters, and
-  declared tolerances remain necessary.
+- **Malformed sketches** — A [GUI regression](../research/results/stroke-validation/)
+  reproduced a crossed loop that saved but failed to reload. The improved
+  game now rejects it on creation. Seven stroke traces cover examples of
+  duplicate corners, long, tiny, flat, fast, narrow and self-crossing input.
+  Raw hardware samples and other stroke speeds remain open.
+- **Per-frame physics equivalence** — The [length correction](length-threshold-study.md)
+  and [angle lookup swap](../research/results/angle-trajectory/) explain
+  two specific differences in the recorded workload. Complete contact
+  manifolds, joint parameters, more scenes and tolerances remain open.
 - **Lifecycle and storage:** repeated creation/deletion, pin removal, reset,
   save/load, missing or damaged files, and allocation failures require dedicated
   correctness and heap-lifetime tests. These must include the application's

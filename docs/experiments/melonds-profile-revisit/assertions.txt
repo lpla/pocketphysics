@@ -1,0 +1,5 @@
+melonds baseline-improved: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds float-arm: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds lto: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds mixed: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds thumb-o2: complete touch/physics/render workload; timing spread <= 0.000000%

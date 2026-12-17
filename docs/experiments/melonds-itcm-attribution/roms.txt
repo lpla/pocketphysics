@@ -1,0 +1,6 @@
+baseline-improved=REPO/.codex-artifacts/build/bench-improved/pocketphysics-v0.6-blocksds.nds
+hot-itcm=REPO/.codex-artifacts/build/bench-hot-itcm/pocketphysics-v0.6-blocksds.nds
+combined=REPO/.codex-artifacts/build/bench-backport-combined-v2/pocketphysics-v0.6-blocksds.nds
+combined-itcm=REPO/.codex-artifacts/build/bench-backport-combined-itcm/pocketphysics-v0.6-blocksds.nds
+combined-lto=REPO/.codex-artifacts/build/bench-backport-combined-lto/pocketphysics-v0.6-blocksds.nds
+combined-lto-itcm=REPO/.codex-artifacts/build/bench-backport-combined-lto-itcm/pocketphysics-v0.6-blocksds.nds

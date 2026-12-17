@@ -1,0 +1,2 @@
+label,sha256,size_bytes
+touch-stress-screen,b374d62bcde8bfa45c184d454aaff34c002e8b9e0d62d4542da3a44abc2d5038,737280

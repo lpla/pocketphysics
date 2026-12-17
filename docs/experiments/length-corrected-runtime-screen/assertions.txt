@@ -1,0 +1,2 @@
+runtime-improved 1: complete GUI/lifecycle/dragging replay, raw-state SHA256 427e8f4eee4d000f7fa55a3554d18bb8401028c1d3e5197b50a0316325d71af5
+All repeated timing records and raw traces match within each binary.

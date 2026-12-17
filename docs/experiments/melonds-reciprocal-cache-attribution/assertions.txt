@@ -1,0 +1,4 @@
+melonds baseline-improved: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds combined-lto-canvas-arm-o2: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds final-candidate: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds reciprocal-cache: complete touch/physics/render workload; timing spread <= 0.000000%

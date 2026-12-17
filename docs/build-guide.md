@@ -7,14 +7,18 @@ checkpoints, not alternative names for the selected release.
 
 ## Requirements
 
-Builds require full Git history, Docker with `linux/amd64` support, Python 3.11
+Builds require full Git history, Bash 4.4 or newer, Docker with `linux/amd64` support, Python 3.11
 or later, `curl`, `unzip`, and a host GCC/Clang with AddressSanitizer support
 for regression tests. Target SDKs and tools are downloaded and hash-verified.
 
 ```sh
 git clone https://github.com/lpla/pocketphysics.git
 cd pocketphysics
+git switch --detach research-2026-12-17  # omit for current master
 ```
+
+On macOS put a current Bash first on PATH. The system Bash 3.2 lacks the
+parameter expansion used by benchmark scripts. Use `bash --version` to check.
 
 ## Historical 2008 Reconstruction
 
@@ -104,6 +108,7 @@ the [bounded world-save corrections](world-save-study.md),
 the [transactional sketch loader and gravity round trip](world-load-study.md),
 the [removal and deferred-ownership repair](world-removal-study.md),
 the preview capture and pen loop in the [storage and emulator results](../research/results/storage-roundtrip/),
+the [crossed-loop guard](../research/results/stroke-validation/),
 the half-limit velocity gate, batched rendering, physics ITCM, and
 `Canvas::drawLine` ITCM. The wider velocity gate and `World::getThingsAt` ITCM
 candidate remain experimental and are not enabled. See the

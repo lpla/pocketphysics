@@ -1,0 +1,5 @@
+baseline-improved=REPO/.codex-artifacts/build/bench-improved/pocketphysics-v0.6-blocksds.nds
+thumb-o2=REPO/.codex-artifacts/build/bench-improved-thumb-o2-revisit/pocketphysics-v0.6-blocksds.nds
+float-arm=REPO/.codex-artifacts/build/bench-improved-float-arm-revisit/pocketphysics-v0.6-blocksds.nds
+mixed=REPO/.codex-artifacts/build/bench-improved-mixed-revisit/pocketphysics-v0.6-blocksds.nds
+lto=REPO/.codex-artifacts/build/bench-improved-lto-revisit/pocketphysics-v0.6-blocksds.nds

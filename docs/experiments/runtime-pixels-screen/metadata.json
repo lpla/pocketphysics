@@ -1,0 +1,23 @@
+{
+  "configuration": {
+    "portable_state": "isolated per run",
+    "seed_path": "tools/repro/emulators/melonds/melonDS.toml",
+    "seed_sha256": "262bd969d66f7e3deb085b61c67642133eed5d4f2f6c30d746ef4dce4e05ed23",
+    "snapshots": "runs/<label>.<iteration>/melonDS.{input,final}.toml"
+  },
+  "different_state_labels": [],
+  "docker_image": "pocketphysics-melonds:1.1",
+  "docker_image_id": "sha256:35b1662c75db351609812711f1c4722d6cbadb358e081a22bd025a029abf9c7b",
+  "docker_platform": "linux/amd64",
+  "duration_limit_seconds": 30,
+  "emulator": "melonds",
+  "emulator_version": "1.1 (official AppImage x86_64)",
+  "equivalent_to": null,
+  "git_commit": "103fb2b3effba947764a8cded84a037900590b6c",
+  "max_timing_spread_percent": 0.0,
+  "protocol": "runtime",
+  "repeats": 1,
+  "require_correctness": false,
+  "schema": 1,
+  "working_tree_dirty": true
+}

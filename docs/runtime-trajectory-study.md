@@ -58,5 +58,8 @@ The [clean twelve-run comparison](../research/results/trajectory-factors/)
 now retains the complete acceptance records. Both isolated controls preserve
 all 3,528 recorded baseline body states; the selected port still differs in
 2,374 records beginning at step 26. Thus neither factor individually reproduces
-the selected trajectory in this workload. Broader fix/optimization combinations,
-compiler/link options, full manifolds, and joint parameters remain to isolate.
+the selected trajectory in this workload. The [follow-up crossover](../research/results/angle-trajectory/)
+reproduces both paths by switching the angle lookup alone. The quarter-wave
+lookup matches all historical sine and cosine entries. libnds differs by
+one unit in 236 entries per table. This is a result for the recorded replay.
+Full manifolds, joint parameters and other scenes remain open.

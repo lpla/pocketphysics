@@ -52,3 +52,6 @@ research/results/angle-trajectory/** -text -whitespace
 research/results/angle-trajectory/README.md text whitespace
 research/results/deflate-study/** -text -whitespace
 research/results/deflate-study/README.md text whitespace
+docs/experiments/** -text -whitespace
+docs/experiments/**/README.md text whitespace
+docs/experiments/README.md text whitespace

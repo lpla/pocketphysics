@@ -1,0 +1,9 @@
+base=REPO/.codex-artifacts/build/bench-nds-hw-arm/pocketphysics-v0.6-blocksds.nds
+canvas-o2=REPO/.codex-artifacts/build/bench-nds-hw-arm-canvas-o2/pocketphysics-v0.6-blocksds.nds
+canvas-thumb-o2=REPO/.codex-artifacts/build/bench-nds-hw-arm-canvas-thumb-o2/pocketphysics-v0.6-blocksds.nds
+reciprocal=REPO/.codex-artifacts/build/bench-nds-hw-arm-reciprocal/pocketphysics-v0.6-blocksds.nds
+length=REPO/.codex-artifacts/build/bench-nds-hw-arm-backport-length/pocketphysics-v0.6-blocksds.nds
+gate=REPO/.codex-artifacts/build/bench-nds-hw-arm-backport-gate/pocketphysics-v0.6-blocksds.nds
+combined=REPO/.codex-artifacts/build/bench-nds-hw-arm-backport-combined/pocketphysics-v0.6-blocksds.nds
+physics-itcm=REPO/.codex-artifacts/build/bench-nds-hw-arm-physics-itcm/pocketphysics-v0.6-blocksds.nds
+combined-physics-itcm=REPO/.codex-artifacts/build/bench-nds-hw-arm-combined-physics-itcm/pocketphysics-v0.6-blocksds.nds

@@ -1,0 +1,4 @@
+desmume baseline-improved: complete touch/physics/render workload; timing spread <= 0.000000%
+desmume combined-itcm: complete touch/physics/render workload; timing spread <= 0.000000%
+desmume combined-lto-itcm: complete touch/physics/render workload; timing spread <= 0.000000%
+desmume hot-itcm: complete touch/physics/render workload; timing spread <= 0.000000%

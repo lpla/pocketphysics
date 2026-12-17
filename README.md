@@ -1,14 +1,32 @@
-# Pocket Physics
+# Pocket Physics for Nintendo DS
+
+Draw a floor, drop a ball on it, then change the drawing and try again.
+[0xtob](https://github.com/0xtob/pocketphysics) made Pocket Physics in 2008.
+This independent fork preserves v0.6 and experiments with fixes for the DS.
+
+**[Download the improved game and five-minute test](https://github.com/lpla/pocketphysics/releases/download/research-2026-12-17/PocketPhysics-DS-test-kit.zip)**
+· [How to play](docs/play.md)
+· [All downloads and checksums](https://github.com/lpla/pocketphysics/releases/tag/research-2026-12-17)
+
+This is a research snapshot. Physical DS validation is pending. Keep a backup
+of your sketches and use a new name for each test. No build tools are needed
+to play.
 
 ![Original Pocket Physics on Nintendo DS](screenshots/pp.png)
 
-Pocket Physics is a 2008 Nintendo DS drawing and physics sandbox by 0xtob.
-This fork preserves the original history and publishes source reconstruction,
-reproducible builds, bug-fix experiments, and in-ROM performance research.
+## Which version should I choose?
 
-For a quick [Nintendo DS play test](docs/real-hardware.md), use the improved
-game. The [latest storage and emulator comparison](research/results/storage-roundtrip/)
-covers sketch previews, overwrite recovery, pen sound and virtual-card tests.
+| Download | Who it is for | What changes |
+| --- | --- | --- |
+| **Improved** (in the kit) | Players and testers | More reliable sketch loading, overwrite recovery, colored previews, corrected pen sound and selected physics and drawing changes. Invalid crossed loops can be discarded. |
+| **Historical v0.6** | Anyone wanting the 2008 game or checking the reconstruction | Rebuilds the exact release, including its original bugs. |
+| **Modern** | Developers measuring the cost of porting | Keeps a fixed set of newer dependencies and floating-point physics for comparison. Motion can differ. |
+
+The minimal modern **fixed-point** port is a control for comparing the math.
+Names beginning with `bench-` or `runtime-` identify measuring instruments.
+They can play scripted scenes or write logs. Older downloads labeled
+“inputs” supply materials for builds. The [project map](docs/project-map.md)
+explains where the code lives, which findings changed the game, and what is open.
 
 ## Build Roles
 
@@ -31,17 +49,18 @@ the ordinary ARM9 link and complete ARM7/ROM match the 2008 release without
 executable transcriptions or post-link replacements. The
 [source inventory](docs/executable-source-coverage.md) attributes 99.99% of
 executable-section bytes to source-built implementations and 80 bytes to linker
-output. Unused archive-only zlib `deflate` recovery remains open. Byte identity
+output. The [unused zlib member](research/results/deflate-study/) matches in assembly. Its C form is still unresolved. Byte identity
 does not establish the author's exact original expressions or bug-free behavior.
 
 ## Reproduce
 
-Requirements: full Git history, Docker with `linux/amd64` support, Python 3.11
+Requirements include full Git history, Bash 4.4 or newer, Docker with `linux/amd64` support, Python 3.11
 or later, `curl`, `unzip`, and a host GCC/Clang with AddressSanitizer support.
 
 ```sh
 git clone https://github.com/lpla/pocketphysics.git
 cd pocketphysics
+git switch --detach research-2026-12-17
 tools/repro/test_all.sh
 ```
 
@@ -55,10 +74,11 @@ DeSmuME is supplemental and does not determine optimization selection.
 
 [Published results](research/results/README.md) bind measurements to clean
 source revisions, emulator configuration, ROM hashes, raw records, and
-machine-checked assertions. The selected improved specimen removes the
+machine-checked assertions. The improved build measured in the [four-role study](research/results/world-removal/) removes the
 reproduced hit-test leak and reduces measured physics time relative to both
-controls in the tested sketch. These are in-ROM timer measurements, not host
-wall-clock benchmarks.
+controls in the tested sketch. These figures are in-ROM timings for that checkpoint. The downloadable game
+has since received additional fixes. Its [latest tests](research/results/stroke-validation/)
+cover sketch handling and replay, without a new speed claim.
 
 The original benchmark directly sequences touch, physics, and canvas operations.
 A separate [normal-loop study](docs/runtime-loop-study.md) adds actual GUI

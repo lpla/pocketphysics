@@ -1,0 +1,3 @@
+bench-historical=REPO/.codex-artifacts/build/bench-historical/pocketphysics-bench-historical.nds
+bench-modern=REPO/.codex-artifacts/build/bench-modern/pocketphysics-v0.6-blocksds.nds
+bench-improved=REPO/.codex-artifacts/build/bench-improved/pocketphysics-v0.6-blocksds.nds

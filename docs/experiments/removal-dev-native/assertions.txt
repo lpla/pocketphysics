@@ -1,0 +1,2 @@
+runtime-improved-removal 1: complete GUI/lifecycle/dragging replay, raw-state SHA256 0e51443fd2e985125b6b5824f4fa14d0416876806650909d79b1ed679e49fab3
+All repeated timing records and raw traces match within each binary.

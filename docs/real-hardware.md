@@ -2,12 +2,13 @@
 
 ## Start with one short play test
 
-Unzip `PocketPhysics-DS-test-kit.zip` and open `START-HERE.txt`. A five-minute
+Unzip the [DS test kit](https://github.com/lpla/pocketphysics/releases/download/research-2026-12-17/PocketPhysics-DS-test-kit.zip) and open `START-HERE.txt`. A five-minute
 play test is enough for the first report. Use a DS and a flashcart or launcher
 that already runs homebrew. Back up the card. Copy only
 `PocketPhysics-improved.nds` to it, eject it and launch that game as usual.
 The [build guide](build-guide.md#selected-improved-port) gives the checksum
-and the packaging command.
+and the packaging command. See the [control guide and sample report](play.md)
+if you have never played before.
 
 1. Draw a long, slow line. Listen for a steady sound until you lift the
    stylus. Make a solid platform and a movable shape above it. Press **Play**,

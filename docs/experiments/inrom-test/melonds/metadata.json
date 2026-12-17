@@ -1,0 +1,13 @@
+{
+  "docker_image": "pocketphysics-melonds:1.1",
+  "docker_image_id": "sha256:ec07953d38b1c197c29c8ae2d42bb16d42f7571190db7b08a1a93b503493a137",
+  "docker_platform": "linux/amd64",
+  "duration_limit_seconds": 12,
+  "emulator": "melonds",
+  "emulator_version": "1.1 (official AppImage x86_64)",
+  "git_commit": "2dce568bfa311b8357d0705146ca3a2f531c9305",
+  "max_timing_spread_percent": 0.0,
+  "repeats": 1,
+  "schema": 1,
+  "working_tree_dirty": true
+}

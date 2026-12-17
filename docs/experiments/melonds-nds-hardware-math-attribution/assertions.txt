@@ -1,0 +1,5 @@
+melonds baseline-improved: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds nds-hw-arm: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds nds-hw-arm-fast: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds nds-hw-thumb-fast: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds nds-hw-thumb-fast-nolto: complete touch/physics/render workload; timing spread <= 0.000000%

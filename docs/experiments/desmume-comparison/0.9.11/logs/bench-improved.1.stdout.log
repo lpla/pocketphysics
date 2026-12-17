@@ -1,0 +1,62 @@
+Microphone init failed.
+DeSmuME 0.9.11 svn0 dev+ x64-JIT
+Slot 2: MPCF Flash Card Device
+Using CFlash directory: /workspace/research-artifacts/test/dec17/desmume/runs/bench-improved.1/cflash
+cflash added .
+cflash added ..
+Trying with 1 sectors/cluster:
+FAT12: #clu=73266, fatlen=215, maxclu=4080, limit=4080
+FAT12: too much clusters
+FAT16: #clu=73124, fatlen=286, maxclu=65520, limit=65520
+FAT16: too much clusters
+FAT16: would be misdetected as FAT12
+FAT32: #clu=72562, fatlen=567, maxclu=72576, limit=268435440
+Using sector 6 as backup boot sector (0 = none)
+cflash added .
+cflash added ..
+SoftRast Initialized with cores=16
+
+ROM game code: ####
+ROM crc: 11597F16
+ROM serial: TWL-####-???
+ROM chipID: 000000C2
+ROM internal name: HOMEBREW
+ROM DSi Enhanced
+ROM developer: Unknown
+
+Slot1 auto-selected device type: Retail MC+ROM
+Using CFlash directory: /workspace/research-artifacts/test/dec17/desmume/runs/bench-improved.1/cflash
+cflash added .
+cflash added ..
+Trying with 1 sectors/cluster:
+FAT12: #clu=73266, fatlen=215, maxclu=4080, limit=4080
+FAT12: too much clusters
+FAT16: #clu=73124, fatlen=286, maxclu=65520, limit=65520
+FAT16: too much clusters
+FAT16: would be misdetected as FAT12
+FAT32: #clu=72562, fatlen=567, maxclu=72576, limit=268435440
+Using sector 6 as backup boot sector (0 = none)
+cflash added .
+cflash added ..
+BackupDevice: DeSmuME .dsv save file not found. Trying to load a .sav file.
+CPU mode: Interpreter
+File doesn't appear to have a secure area.
+MMU9 write16 to undefined register 04000058h = 00000000h (PC:0206E3B2)
+MMU9 write16 to undefined register 0400005Ah = 00000000h (PC:0206E3B2)
+MMU9 write16 to undefined register 0400005Ch = 00000000h (PC:0206E3B2)
+MMU9 write16 to undefined register 0400005Eh = 00000000h (PC:0206E3B2)
+Changing master brightness outside of vblank
+MMU9 write16 to undefined register 04001004h = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 04001006h = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 04001058h = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 0400105Ah = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 0400105Ch = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 0400105Eh = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 04001060h = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 04001062h = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 04001064h = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 04001066h = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 04001068h = 00000000h (PC:0206E3CE)
+MMU9 write16 to undefined register 0400106Ah = 00000000h (PC:0206E3CE)
+Changing master brightness outside of vblank
+tag,build,metric,count,total_ticks,mean_ticks,min_ticks,max_ticks,budget_ticks,over_budget,checksum,passPPBENCH,bench-improved,benchmark_started,1,1,1,1,1,0,0,00000000,1PPBENCH,bench-improved,file_output_ready,1,0,0,0,0,0,0,00000000,1PPBENCH,bench-improved,timer_read_overhead_ticks,1,14,14,14,14,0,0,00000000,1PPBENCH,bench-improved,scene_things_created,1,27,27,27,27,0,0,d8635f64,1PPBENCH,bench-improved,scene_position_sum_x,1,2995,2995,2995,2995,0,0,d8635f64,1PPBENCH,bench-improved,scene_position_sum_y,1,1943,1943,1943,1943,0,0,d8635f64,1PPBENCH,bench-improved,hit_test_heap_delta_bytes,1,0,0,0,0,0,0,d82df0ac,1PPBENCH,bench-improved,touch_create_and_drag,225,2361129,10493,26,142246,0,0,d8635f64,1PPBENCH,bench-improved,hit_test,600,1068631,1781,1314,3959,0,0,d82df0ac,1PPBENCH,bench-improved,physics_step,240,43170995,179879,137306,264909,558566,0,8c4d9050,1PPBENCH,bench-improved,render_frame,240,90420256,376751,41578,421458,558566,0,8c4d9050,1PPBENCH,bench-improved,render_begin,240,238685,994,994,995,558566,0,8c4d9050,1PPBENCH,bench-improved,render_canvas,240,90071708,375298,40121,420002,558566,0,8c4d9050,1PPBENCH,bench-improved,render_end,240,34628,144,129,149,558566,0,8c4d9050,1PPBENCH,bench-improved,frame_total,240,133743097,557262,183048,559368,558566,228,8c4d9050,1PPBENCH,bench-improved,frame_over_1pct_count,1,0,0,0,0,0,0,8c4d9050,1PPBENCH,bench-improved,frame_over_2x_count,1,0,0,0,0,0,0,8c4d9050,1PPBENCH,bench-improved,visible_things_rendered,1,5166,5166,5166,5166,0,0,8c4d9050,1PPBENCH,bench-improved,line_quads_rendered,1,22549,22549,22549,22549,0,0,8c4d9050,1PPBENCH,bench-improved,things_final,1,27,27,27,27,0,0,8c4d9050,1PPBENCH,bench-improved,behavior_pass,1,1,1,1,1,0,0,8c4d9050,1PPBENCH,bench-improved,hit_test_heap_fixed_pass,1,1,1,1,1,0,0,d82df0ac,1PPBENCH,bench-improved,overall_pass,1,1,1,1,1,0,0,8c4d9050,1

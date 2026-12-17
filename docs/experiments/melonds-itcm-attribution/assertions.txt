@@ -1,0 +1,6 @@
+melonds baseline-improved: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds combined: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds combined-itcm: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds combined-lto: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds combined-lto-itcm: complete touch/physics/render workload; timing spread <= 0.000000%
+melonds hot-itcm: complete touch/physics/render workload; timing spread <= 0.000000%
