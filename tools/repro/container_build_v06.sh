@@ -45,8 +45,8 @@ COMMON_WARN=(-Wall -Wno-deprecated-declarations -Wno-write-strings -Wno-unused-v
 PROFILE_KIND="$BUILD_PROFILE"
 case "$BUILD_PROFILE" in
     runtime-modern) PROFILE_KIND=bench-modern ;;
-    runtime-modern-fixed-ds|runtime-modern-fixed-ds-arm|runtime-modern-fixed-ds-picking|runtime-modern-fixed-ds-signed) PROFILE_KIND=bench-modern-fixed-ds ;;
-    runtime-improved|runtime-improved-irq-control|runtime-improved-length-control|runtime-improved-world-load|runtime-improved-signed|runtime-improved-signed-control|runtime-improved-removal) PROFILE_KIND=bench-improved ;;
+    runtime-modern-fixed-ds|runtime-modern-fixed-ds-trig|runtime-modern-fixed-ds-arm|runtime-modern-fixed-ds-picking|runtime-modern-fixed-ds-lto|runtime-modern-fixed-ds-backports|runtime-modern-fixed-ds-fixes|runtime-modern-fixed-ds-signed) PROFILE_KIND=bench-modern-fixed-ds ;;
+    runtime-improved-libnds-trig|runtime-improved|runtime-improved-irq-control|runtime-improved-length-control|runtime-improved-world-load|runtime-improved-signed|runtime-improved-signed-control|runtime-improved-removal) PROFILE_KIND=bench-improved ;;
 esac
 case "$PROFILE_KIND" in
     repro)
@@ -470,8 +470,30 @@ case "$PROFILE_KIND" in
         ;;
 esac
 
-# Single-factor trajectory controls retain the fixed-point modernization stack.
+# Trajectory controls vary one option or one named group on a fixed-point stack.
 case "$BUILD_PROFILE" in
+    runtime-modern-fixed-ds-trig)
+        PROFILE_DEFS+=(-DPP_PERF_PROFILE)
+        BOX2D_MODE="fixed-point DS hardware math/Thumb/O3 with quarter-wave lookup"
+        ;;
+    runtime-improved-libnds-trig)
+        PROFILE_DEFS+=(-UPP_PERF_PROFILE)
+        BOX2D_MODE="selected improved runtime with libnds trigonometry"
+        ;;
+    runtime-modern-fixed-ds-lto)
+        AR=arm-none-eabi-gcc-ar
+        PROFILE_OPT+=(-flto)
+        PROFILE_LINK=(-flto)
+        BOX2D_MODE="fixed-point DS hardware math/Thumb/O3 with LTO"
+        ;;
+    runtime-modern-fixed-ds-backports)
+        PROFILE_DEFS+=(-DPP_BOX2D_LENGTH_FIXED_ESTIMATE -DPP_BOX2D_VELOCITY_GATE)
+        BOX2D_MODE="fixed-point DS hardware math/Thumb/O3 with length and velocity backports"
+        ;;
+    runtime-modern-fixed-ds-fixes)
+        PROFILE_DEFS+=(-DPP_RUNTIME_FIXES)
+        BOX2D_MODE="fixed-point DS hardware math/Thumb/O3 with runtime fixes"
+        ;;
     runtime-modern-fixed-ds-arm)
         ARCH9=(-marm -mcpu=arm946e-s+nofp)
         BOX2D_MODE="fixed-point DS hardware math/ARM/O3 modernization control"
